@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "id": "github-sqlite-vec",
+      "provider": "github",
+      "query": "sqlite-vec incremental vector index",
+      "expectedUrlIncludes": ["github.com/asg017/sqlite-vec"]
+    },
+    {
+      "id": "npm-task-board",
+      "provider": "npm",
+      "query": "dsh-client-ui-task-board",
+      "expectedUrlIncludes": ["npmjs.com/package/@linxin666/dsh-client-ui-task-board"]
+    },
+    {
+      "id": "arxiv-beyond-goldfish",
+      "provider": "arxiv",
+      "query": "Beyond Goldfish Memory",
+      "expectedUrlIncludes": ["arxiv.org/abs/2107.07567"]
+    },
+    {
+      "id": "docs-install",
+      "provider": "docs",
+      "query": "install",
+      "expectedUrlIncludes": ["/guide/install"]
+    },
+    {
+      "id": "security-cve-2024-3400",
+      "provider": "security",
+      "query": "CVE-2024-3400",
+      "expectedUrlIncludes": ["CVE-2024-3400"]
+    },
+    {
+      "id": "news-rss-match",
+      "provider": "news",
+      "query": "local search release",
+      "expectedTitleIncludes": ["local search release"]
+    },
+    {
+      "id": "site-docs-example",
+      "provider": "site",
+      "query": "install",
+      "expectedUrlIncludes": ["docs.example.com/guide/install"],
+      "offlineExpectedUrlIncludes": ["/site/guide/install"]
+    },
+    {
+      "id": "knowledge-rollback",
+      "provider": "knowledge",
+      "query": "rollback",
+      "expectedTitleIncludes": ["Rollback"]
+    }
+  ]
+}
