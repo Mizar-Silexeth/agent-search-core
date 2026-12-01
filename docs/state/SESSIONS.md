@@ -47,3 +47,4 @@
 | 2026-12-01 | v0.3 最终验收 | lead | build/test/eval/benchmark/demo | PASS | `v0.3-final-acceptance.md` |
 | 2026-12-01 | v0.3 分发准备 | lead | screenshots/community/launch/discussions | PASS | commit `dbcf20c`；discussions #1/#2 |
 | 2026-12-02 | npm/MCP 分发入口 | lead | bin/server.json/examples/publish workflow | PASS | symlink bin test 10/10 |
+| 2026-12-02 | v0.3.1 发布 | lead | pack/release/CI | PASS | 274/274；release `v0.3.1` |
