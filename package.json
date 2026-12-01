@@ -1,6 +1,6 @@
 {
   "name": "agent-search-core",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": false,
   "publishConfig": {
     "access": "public"
@@ -27,7 +27,9 @@
     "dist",
     "README.md",
     "LICENSE",
-    "server.json"
+    "server.json",
+    "CITATION.cff",
+    "CHANGELOG.md"
   ],
   "engines": {
     "node": ">=24.0.0"
@@ -39,6 +41,7 @@
     "eval": "node scripts/eval.mjs",
     "demo": "node dist/src/demo-server.js",
     "benchmark": "node scripts/benchmark-v3.mjs",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run build && npm test && npm run typecheck"
   },
   "devDependencies": {

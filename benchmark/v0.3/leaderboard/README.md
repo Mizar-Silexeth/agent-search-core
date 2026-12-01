@@ -1,5 +1,14 @@
 # Public leaderboard rules
 
+Regenerate the static page from `benchmark/v0.3/runs/*.json`:
+
+```bash
+node scripts/render-leaderboard.mjs
+node scripts/render-leaderboard.mjs --self-test
+```
+
+The generator writes `data.json` and `index.html` in this directory. It uses only Node standard-library modules and embeds all CSS, so the page has no external assets.
+
 The leaderboard compares evidence retrieval quality, not marketing claims.
 
 ## Eligibility

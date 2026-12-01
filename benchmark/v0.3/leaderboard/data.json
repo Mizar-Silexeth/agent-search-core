@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T22:13:53.115Z",
+  "runCount": 5,
+  "runs": [
+    {
+      "file": "ablation-matrix-smoke.json",
+      "runId": "live-1796136926986",
+      "track": "live",
+      "generatedAt": null,
+      "datasetSha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+      "options": {
+        "mode": "both",
+        "repeat": 1,
+        "ablation": "matrix",
+        "split": "all",
+        "k": [
+          1,
+          3,
+          5,
+          10,
+          20
+        ],
+        "timeoutMs": 20000,
+        "maxVariants": 4
+      },
+      "entries": [
+        {
+          "key": "base",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 15,
+            "p95Ms": 15,
+            "p99Ms": 15
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A1-rewrite",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 2,
+            "p95Ms": 2,
+            "p99Ms": 2
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A2-multi-query",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 2,
+            "p95Ms": 2,
+            "p99Ms": 2
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A3-rrf",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 1,
+            "p95Ms": 1,
+            "p99Ms": 1
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A4-dedupe",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 2,
+            "p95Ms": 2,
+            "p99Ms": 2
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A5-enrich",
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 6,
+            "p95Ms": 6,
+            "p99Ms": 6
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 1,
+            "valid": 1
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "A6-planner",
+          "total": 1,
+          "pass": 0,
+          "fail": 0,
+          "unver": 1,
+          "recall10": null,
+          "mrr10": null,
+          "ndcg10": null,
+          "latency": {
+            "p50Ms": 0,
+            "p95Ms": 0,
+            "p99Ms": 0
+          },
+          "citation": {
+            "precision": null,
+            "coverage": null,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": null,
+            "timeoutRate": 0,
+            "zeroResultRate": null
+          },
+          "stability": {
+            "variantSuccessRate": null,
+            "variantErrorRate": null
+          }
+        },
+        {
+          "key": "A7-hybrid",
+          "total": 1,
+          "pass": 0,
+          "fail": 0,
+          "unver": 1,
+          "recall10": null,
+          "mrr10": null,
+          "ndcg10": null,
+          "latency": {
+            "p50Ms": 0,
+            "p95Ms": 0,
+            "p99Ms": 0
+          },
+          "citation": {
+            "precision": null,
+            "coverage": null,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": null,
+            "timeoutRate": 0,
+            "zeroResultRate": null
+          },
+          "stability": {
+            "variantSuccessRate": null,
+            "variantErrorRate": null
+          }
+        },
+        {
+          "key": "A8-rerank",
+          "total": 1,
+          "pass": 0,
+          "fail": 0,
+          "unver": 1,
+          "recall10": null,
+          "mrr10": null,
+          "ndcg10": null,
+          "latency": {
+            "p50Ms": 0,
+            "p95Ms": 0,
+            "p99Ms": 0
+          },
+          "citation": {
+            "precision": null,
+            "coverage": null,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": null,
+            "timeoutRate": 0,
+            "zeroResultRate": null
+          },
+          "stability": {
+            "variantSuccessRate": null,
+            "variantErrorRate": null
+          }
+        },
+        {
+          "key": "A9-research",
+          "total": 1,
+          "pass": 0,
+          "fail": 0,
+          "unver": 1,
+          "recall10": null,
+          "mrr10": null,
+          "ndcg10": null,
+          "latency": {
+            "p50Ms": 0,
+            "p95Ms": 0,
+            "p99Ms": 0
+          },
+          "citation": {
+            "precision": null,
+            "coverage": null,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": null,
+            "timeoutRate": 0,
+            "zeroResultRate": null
+          },
+          "stability": {
+            "variantSuccessRate": null,
+            "variantErrorRate": null
+          }
+        }
+      ]
+    },
+    {
+      "file": "demo-smoke.json",
+      "runId": "demo-1796136985696",
+      "track": "demo",
+      "generatedAt": null,
+      "datasetSha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+      "options": {
+        "mode": "both",
+        "repeat": 1,
+        "ablation": "none",
+        "split": "all",
+        "k": [
+          1,
+          3,
+          5,
+          10,
+          20
+        ],
+        "timeoutMs": 20000,
+        "maxVariants": 4
+      },
+      "entries": [],
+      "demo": {
+        "requests": 4,
+        "authFailureRate": 0.25,
+        "rateLimitRate": 0.25,
+        "serverErrorRate": 0,
+        "latency": {
+          "p50Ms": 2,
+          "p95Ms": 240,
+          "p99Ms": 240
+        },
+        "citation": {
+          "precision": 0.6666666666666666,
+          "coverage": 0.25
+        },
+        "claims": {
+          "unsupportedRate": 0.2,
+          "uncitedRate": 0.2
+        },
+        "reliability": {
+          "providerFailureRate": 0.25
+        }
+      }
+    },
+    {
+      "file": "live-knowledge-smoke.json",
+      "runId": "live-1796136890910",
+      "track": "live",
+      "generatedAt": null,
+      "datasetSha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+      "options": {
+        "mode": "both",
+        "repeat": 2,
+        "ablation": "none",
+        "split": "dev",
+        "k": [
+          1,
+          3,
+          5,
+          10,
+          20
+        ],
+        "timeoutMs": 20000,
+        "maxVariants": 4
+      },
+      "entries": [
+        {
+          "key": "base",
+          "total": 8,
+          "pass": 8,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 1,
+            "p95Ms": 9,
+            "p99Ms": 9
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 8,
+            "valid": 8
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "enhanced",
+          "total": 8,
+          "pass": 8,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 2,
+            "p95Ms": 5,
+            "p99Ms": 5
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 1,
+            "total": 8,
+            "valid": 8
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "offline-smoke.json",
+      "runId": "offline-1796136808958",
+      "track": "offline",
+      "generatedAt": null,
+      "datasetSha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+      "options": {
+        "mode": "both",
+        "repeat": 1,
+        "ablation": "none",
+        "split": "all",
+        "k": [
+          1,
+          3,
+          5,
+          10,
+          20
+        ],
+        "timeoutMs": 20000,
+        "maxVariants": 4
+      },
+      "entries": [
+        {
+          "key": "base",
+          "total": 8,
+          "pass": 8,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 3,
+            "p95Ms": 11,
+            "p99Ms": 11
+          },
+          "citation": {
+            "precision": 0.6666666666666666,
+            "coverage": 0.5,
+            "total": 6,
+            "valid": 4
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "enhanced",
+          "total": 8,
+          "pass": 8,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 2,
+            "p95Ms": 6,
+            "p99Ms": 6
+          },
+          "citation": {
+            "precision": 1,
+            "coverage": 0.5,
+            "total": 4,
+            "valid": 4
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "replay-knowledge.json",
+      "runId": "replay-1796136825614",
+      "track": "replay",
+      "generatedAt": null,
+      "datasetSha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+      "options": {
+        "mode": "both",
+        "repeat": 1,
+        "ablation": "none",
+        "split": "all",
+        "k": [
+          1,
+          3,
+          5,
+          10,
+          20
+        ],
+        "timeoutMs": 20000,
+        "maxVariants": 4
+      },
+      "entries": [
+        {
+          "key": "base",
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 4,
+            "p95Ms": 148,
+            "p99Ms": 148
+          },
+          "citation": {
+            "precision": null,
+            "coverage": 0,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        },
+        {
+          "key": "enhanced",
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "unver": 0,
+          "recall10": 1,
+          "mrr10": 1,
+          "ndcg10": 1,
+          "latency": {
+            "p50Ms": 3,
+            "p95Ms": 67,
+            "p99Ms": 67
+          },
+          "citation": {
+            "precision": null,
+            "coverage": 0,
+            "total": 0,
+            "valid": 0
+          },
+          "claims": {
+            "unsupportedRate": null,
+            "uncitedRate": null
+          },
+          "reliability": {
+            "providerFailureRate": 0,
+            "timeoutRate": 0,
+            "zeroResultRate": 0
+          },
+          "stability": {
+            "variantSuccessRate": 1,
+            "variantErrorRate": 0
+          }
+        }
+      ]
+    }
+  ]
+}

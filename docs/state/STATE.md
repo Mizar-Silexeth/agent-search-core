@@ -8,7 +8,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 
 - v0.2.0 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0
 - v0.3.1 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.1
-- v0.3 工作树当前：274/274 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
+- v0.3 工作树当前：278/278 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
 - 官方 MCP SDK 互操作 PASS。
 - DSH 真实安装链与 GUI 安装 PASS。
 - 带 Bearer 鉴权的托管服务已上线。
@@ -31,13 +31,17 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 | MCP Research 修复 | pass | bench-ai-search | task-29；MCP 8/8 |
 | Demo Answer 集成 | pass | agent-4 | task-32；demo 15/15 |
 | Observability | pass | bench-current-gap | task-33；8/8，已接入 `/api/metrics` |
+| GitHub Pages 落地页 | pass | agent-4 | task-34；Pages built，全部资产 200 |
+| Benchmark Leaderboard | pass | bench-current-gap | task-35；4/4，5 runs 渲染 |
 
 ## 分发状态
 
 - GitHub v0.3.0 release 已发布，CI success。
 - 公开 demo 与 `/api/metrics` 已上线并验证。
 - README 已加入 search/answer 截图。
-- GitHub topics、homepage、Discussions 已启用；已创建 announcement 与 feedback discussion。
+- GitHub Pages 已启用：https://mizar-silexeth.github.io/agent-search-core/ ，并设为仓库 homepage。
+- Benchmark leaderboard 已生成并提交。
+- GitHub topics、homepage、Discussions 已启用；已创建 announcement、feedback 与 roadmap discussion。
 - CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
 - `agent-search` npm bin、MCP Registry manifest、examples、npm publish workflow 已加入。
 - HN/Reddit/X launch 文案已准备，尚未代表主人发布。
@@ -52,6 +56,6 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 
 ## 下一步
 
-1. 添加 `NPM_TOKEN` 或本地登录，发布 `agent-search-core@0.3.1`。
+1. 添加 `NPM_TOKEN` 或本地登录，发布 `agent-search-core@0.3.2`。
 2. 审核并发布 HN/Reddit/X launch 文案。
 3. 根据 Discussions 外部反馈继续迭代。

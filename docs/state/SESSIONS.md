@@ -48,3 +48,6 @@
 | 2026-12-01 | v0.3 分发准备 | lead | screenshots/community/launch/discussions | PASS | commit `dbcf20c`；discussions #1/#2 |
 | 2026-12-02 | npm/MCP 分发入口 | lead | bin/server.json/examples/publish workflow | PASS | symlink bin test 10/10 |
 | 2026-12-02 | v0.3.1 发布 | lead | pack/release/CI | PASS | 274/274；release `v0.3.1` |
+| 2026-12-02 | GitHub Pages 落地页 | agent-4 | task-34 | PASS | Pages built，资产 200 |
+| 2026-12-02 | Benchmark Leaderboard | bench-current-gap | task-35 | PASS | 4/4，5 runs |
+| 2026-12-02 | Roadmap 反馈 | lead | docs/ROADMAP.md + discussion | PASS | discussion #3 |

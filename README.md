@@ -6,6 +6,8 @@ Local-first, evidence-backed search core for AI agents.
 
 [![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/agent-search-core)](https://github.com/Mizar-Silexeth/agent-search-core/releases)
 [![Tests](https://github.com/Mizar-Silexeth/agent-search-core/actions/workflows/test.yml/badge.svg)](https://github.com/Mizar-Silexeth/agent-search-core/actions)
+[![Offline benchmark](https://img.shields.io/badge/benchmark-8%2F8%20offline-brightgreen)](docs/BENCHMARKS.md)
+[![Website](https://img.shields.io/badge/website-live-brightgreen)](https://mizar-silexeth.github.io/agent-search-core/)
 
 | Search ledger | Grounded answer |
 |---|---|
@@ -94,6 +96,8 @@ The default answerer is deterministic and extractive. An optional local OpenAI-c
 
 ```bash
 npx -y agent-search search "sqlite-vec" --provider github --limit 5
+# Before npm publication, run directly from the tagged GitHub release:
+npx -y github:Mizar-Silexeth/agent-search-core#v0.3.1 search "sqlite-vec" --provider github --limit 5
 node dist/src/cli.js --help
 node dist/src/cli.js search "sqlite-vec" --provider github --limit 5
 node dist/src/cli.js crawl https://example.com --max-pages 20
@@ -174,11 +178,19 @@ See [`examples/`](examples/) for basic search, grounded answers, conversation-aw
 - [v0.3 gap analysis](docs/research/v0.3-gap.md)
 - [Answer engine](docs/research/answer-engine.md)
 - [Public benchmark](benchmark/v0.3/README.md)
+- [Benchmark snapshot](docs/BENCHMARKS.md)
 - [Star strategy](docs/research/star-strategy.md)
+- [Roadmap](docs/ROADMAP.md)
+- [MCP Registry guide](docs/MCP_REGISTRY.md)
+- [Changelog](CHANGELOG.md)
 - [Prior-art and license decisions](docs/research/prior-art.md)
 - [Project state](docs/state/STATE.md)
 - [Provider research and verification](docs/research/providers/)
 - [Qrels and evaluation](docs/research/qrels.md)
+
+## Citation
+
+See [`CITATION.cff`](CITATION.cff).
 
 ## License
 

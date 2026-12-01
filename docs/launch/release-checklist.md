@@ -9,7 +9,9 @@
 - [x] Issue forms and PR template
 - [x] Enable GitHub Discussions
 - [x] Add repository topics and demo homepage
-- [ ] Pin a stable demo URL or document quick-tunnel rotation
+- [x] GitHub Pages landing page published at https://mizar-silexeth.github.io/agent-search-core/
+- [x] Static benchmark leaderboard generated
+- [ ] Document quick-tunnel rotation or replace it with a named tunnel
 
 ## Package distribution
 
@@ -18,7 +20,7 @@
 - [x] MCP Registry `server.json` manifest
 - [x] Usage examples and MCP client snippet
 - [x] npm publish workflow
-- [ ] Add `NPM_TOKEN` repository secret and publish `agent-search-core@0.3.1` through the release workflow, or authenticate locally with `npm login`.
+- [ ] Add `NPM_TOKEN` repository secret and publish `agent-search-core@0.3.2` through the release workflow, or authenticate locally with `npm login`.
 - [ ] Verify npm install and CLI/MCP entry points from the published tarball
 - [ ] Add npm badge and `npx` quick start after publication
 
