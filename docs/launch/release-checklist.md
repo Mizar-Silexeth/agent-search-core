@@ -31,6 +31,7 @@
 - [ ] Post to relevant subreddits
 - [ ] Post X/LinkedIn launch thread
 - [ ] Submit to relevant awesome lists
+- [x] Submitted to TensorBlock MCP directory: https://github.com/TensorBlock/awesome-mcp-servers/pull/7604
 - [ ] Share in MCP and local-agent communities
 
 ## Feedback loop
