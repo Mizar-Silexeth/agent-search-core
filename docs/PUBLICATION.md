@@ -36,7 +36,7 @@ This document records the public-release audit for `agent-search-core`. Version 
 | Evaluation evidence | `eval/qrels.json`, sanitized history, targeted smoke runs | Publish as reproducibility evidence, not as a claim of full live coverage. |
 | Changelog/tag | `v0.2.0` source tag | Published; GitHub release includes `agent-search-core-0.2.0.tgz`. |
 
-Current `package.json` has `"private": true`. This intentionally blocks accidental npm publication. Changing it is a release-owner decision and was not done here.
+Current `package.json` is public (`private: false`) and `npm publish --dry-run` passes. Actual npm publication is pending an authenticated `npm login`; the GitHub release already contains both the npm tarball and a source archive.
 
 ## 4. Verification performed for this audit
 
@@ -79,6 +79,6 @@ node scripts/eval-v2.mjs --replay eval/runs/security-smoke.json
 - [x] Run `npm pack --dry-run` and inspect packaged files.
 - [x] Confirm qrels/history metadata remains sanitized after any regeneration.
 - [x] Parameterize the workstation-specific default in `deploy/cloudflared.sh`.
-- [x] Decide whether to set `private: false` for npm; it remains `private: true` to prevent accidental npm publication.
+- [x] Decide whether to set `private: false` for npm; it is now public and dry-run verified.
 - [x] Tag `v0.2.0` after approval.
 - [ ] Enable repository secret scanning and review public visibility settings.

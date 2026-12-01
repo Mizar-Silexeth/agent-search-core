@@ -1,7 +1,10 @@
 {
   "name": "agent-search-core",
   "version": "0.2.0",
-  "private": true,
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Local-first, evidence-backed search core for AI agents",
   "type": "module",
   "main": "./dist/src/index.js",
@@ -29,7 +32,8 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "node --test tests/*.test.mjs tests/**/*.test.mjs",
-    "eval": "node scripts/eval.mjs"
+    "eval": "node scripts/eval.mjs",
+    "prepublishOnly": "npm run build && npm test && npm run typecheck"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
