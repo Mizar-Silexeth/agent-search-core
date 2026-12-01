@@ -52,3 +52,4 @@
 | 2026-12-02 | Benchmark Leaderboard | bench-current-gap | task-35 | PASS | 4/4，5 runs |
 | 2026-12-02 | Roadmap 反馈 | lead | docs/ROADMAP.md + discussion | PASS | discussion #3 |
 | 2026-12-02 | v0.3.2 发布 | lead | Pages/leaderboard/prepare/pack/release | PASS | 278/278；GitHub npx 验证 |
+| 2026-12-02 | MCP Directory 提交 | lead | TensorBlock awesome-mcp-servers PR | OPEN | PR #7604 |
