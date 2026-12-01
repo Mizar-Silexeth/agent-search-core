@@ -45,3 +45,4 @@
 | 2026-12-01 | Demo Answer | agent-4 | task-32 | PASS | demo 15/15 |
 | 2026-12-01 | Observability | bench-current-gap | task-33 | PASS | 8/8，全量 273/273 |
 | 2026-12-01 | v0.3 最终验收 | lead | build/test/eval/benchmark/demo | PASS | `v0.3-final-acceptance.md` |
+| 2026-12-01 | v0.3 分发准备 | lead | screenshots/community/launch/discussions | PASS | commit `dbcf20c`；discussions #1/#2 |
