@@ -1,6 +1,6 @@
 # Publication checklist
 
-This document records the public-release audit for `agent-search-core`. Version `v0.2.0` is published at https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0.
+This document records the public-release audit for `agent-search-core`. Version `v0.3.0` is published at https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.0.
 
 ## 1. Public hygiene
 
@@ -9,7 +9,7 @@ This document records the public-release audit for `agent-search-core`. Version 
 | Repository license present | PASS | `LICENSE` is MIT; `package.json` declares `MIT`. |
 | Runtime dependencies | PASS | Zero runtime dependencies. Development-only dependencies are not part of the runtime package. |
 | Local absolute paths in `README.md` / `docs/**` | PASS | Workstation-specific absolute paths were removed or converted to repository-relative paths. |
-| Repository-wide local paths | REVIEW | `deploy/cloudflared.sh` still has a workstation-specific default binary path. It falls back to `PATH`, but should be parameterized before public release; this file was outside the docs-only edit scope. |
+| Repository-wide local paths | PASS | Workstation-specific defaults were parameterized; public scan finds no `/Users/mac` paths. |
 | Internal prompt paths | PASS | Prompt acceptance commands now say “Run from the repository root” instead of embedding a workstation path. |
 | Session/call/evidence identifiers | PASS | No identifier values remain in public qrels metadata. Field names may appear in sanitation instructions, but no values are published. |
 | Credentials/private keys | PASS | No real API keys, tokens, passwords, private-key blocks, or bearer credentials were found. Examples use environment variables or empty placeholders. |
@@ -34,7 +34,7 @@ This document records the public-release audit for `agent-search-core`. Version 
 | npm tarball | `dist/`, `README.md`, `LICENSE` per `package.json.files` | Run `npm run build`, then `npm pack --dry-run`; inspect the tarball file list before publishing. |
 | DSH bundle adapter | `dsh-adapter/` when populated | Review manifest and patch separately; it is not included in the npm `files` list. |
 | Evaluation evidence | `eval/qrels.json`, sanitized history, targeted smoke runs | Publish as reproducibility evidence, not as a claim of full live coverage. |
-| Changelog/tag | `v0.2.0` source tag | Published; GitHub release includes `agent-search-core-0.2.0.tgz`. |
+| Changelog/tag | `v0.3.0` source tag | Published; GitHub release includes `agent-search-core-0.3.0.tgz` and source archive. |
 
 Current `package.json` is public (`private: false`) and `npm publish --dry-run` passes. Actual npm publication is pending an authenticated `npm login`; the GitHub release already contains both the npm tarball and a source archive.
 
