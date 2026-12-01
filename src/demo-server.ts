@@ -24,7 +24,7 @@ import type {
 } from './types.js'
 import { stableId } from './util.js'
 
-const DEMO_VERSION = '0.3.1'
+const DEMO_VERSION = '0.3.2'
 const MAX_BODY_BYTES = 16_384
 const ALL_KINDS: readonly SearchKind[] = [
   'web', 'github', 'npm', 'arxiv', 'docs', 'security', 'news', 'site', 'knowledge',
