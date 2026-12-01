@@ -6,10 +6,10 @@ You are the owner of one provider line in `agent-search-core`. Implement a real,
 
 ## Read first
 
-1. `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/state/STATE.md`
-2. `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/01-架构与契约.md`
-3. `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/types.ts`
-4. `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/research/prior-art.md`
+1. `docs/state/STATE.md`
+2. `docs/01-架构与契约.md`
+3. `src/types.ts`
+4. `docs/research/prior-art.md`
 
 ## Hard boundaries
 
@@ -51,7 +51,7 @@ Tests must import from `dist/src/providers/<id>/index.js` after build. Do not us
 ## Acceptance commands
 
 ```bash
-cd /Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core
+# Run from the repository root.
 npm run build
 node --test tests/providers/<id>.test.mjs
 npm run typecheck

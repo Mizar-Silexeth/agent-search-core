@@ -57,12 +57,12 @@ SearchQuery
 
 **证据**
 
-- GitHub 仓库基础分约 1000，issue 约 800，code 约 600，精确仓库名再加 1000：[`src/providers/github/index.ts:533`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L533>)、[`:582`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L582>)、[`:619`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L619>)。
-- security 单项可因精确 CVE、KEV、CVSS 得到上百分：[`src/providers/security/index.ts:276-300`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/index.ts#L276-L300>)。
-- arXiv 使用 `1/(index+1)`：[`src/providers/arxiv/index.ts:201-215`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/arxiv/index.ts#L201-L215>)。
-- npm 使用上游 0–1 分：[`src/providers/npm/normalize.ts:197-210`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/npm/normalize.ts#L197-L210>)。
-- knowledge 把当前结果归一化到 0–1：[`src/providers/knowledge/index.ts:333-341`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L333-L341>)。
-- 编排器直接按原始分数排序并切片：[`src/orchestrator.ts:57-60`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L57-L60>)、[`src/util.ts:64-71`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/util.ts#L64-L71>)。
+- GitHub 仓库基础分约 1000，issue 约 800，code 约 600，精确仓库名再加 1000：[`src/providers/github/index.ts:533`](<../../src/providers/github/index.ts#L533>)、[`:582`](<../../src/providers/github/index.ts#L582>)、[`:619`](<../../src/providers/github/index.ts#L619>)。
+- security 单项可因精确 CVE、KEV、CVSS 得到上百分：[`src/providers/security/index.ts:276-300`](<../../src/providers/security/index.ts#L276-L300>)。
+- arXiv 使用 `1/(index+1)`：[`src/providers/arxiv/index.ts:201-215`](<../../src/providers/arxiv/index.ts#L201-L215>)。
+- npm 使用上游 0–1 分：[`src/providers/npm/normalize.ts:197-210`](<../../src/providers/npm/normalize.ts#L197-L210>)。
+- knowledge 把当前结果归一化到 0–1：[`src/providers/knowledge/index.ts:333-341`](<../../src/providers/knowledge/index.ts#L333-L341>)。
+- 编排器直接按原始分数排序并切片：[`src/orchestrator.ts:57-60`](<../../src/orchestrator.ts#L57-L60>)、[`src/util.ts:64-71`](<../../src/util.ts#L64-L71>)。
 
 **影响**
 
@@ -78,16 +78,16 @@ SearchQuery
 
 **证据**
 
-[`src/util.ts:28-59`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/util.ts#L28-L59>) 仅按 canonical URL 合并：
+[`src/util.ts:28-59`](<../../src/util.ts#L28-L59>) 仅按 canonical URL 合并：
 
 - 选最长的 `content`；
 - 拼接所有 `citations`，最多 8 条；
 - 保留 `existing` 的 `kind/title/provider/id`；
 - 不检查 citation 的 `start/end` 是否能在所选 `content` 中还原 quote。
 
-编排器在全局排序前调用该函数：[`src/orchestrator.ts:57`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L57>)。
+编排器在全局排序前调用该函数：[`src/orchestrator.ts:57`](<../../src/orchestrator.ts#L57>)。
 
-news 自己还有一层相同问题的去重：[`src/providers/news/index.ts:454-484`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L454-L484>)，独立验收已复现。
+news 自己还有一层相同问题的去重：[`src/providers/news/index.ts:454-484`](<../../src/providers/news/index.ts#L454-L484>)，独立验收已复现。
 
 **影响**
 
@@ -106,19 +106,19 @@ news 自己还有一层相同问题的去重：[`src/providers/news/index.ts:454
 
 当 provider 没有配置 domains/urls/sitemaps 时，site 直接把 `query.filters.domains` 当作 allowlist：
 
-[`src/providers/site/index.ts:455-465`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/index.ts#L455-L465>)
+[`src/providers/site/index.ts:455-465`](<../../src/providers/site/index.ts#L455-L465>)
 
 随后自动访问该域的 `/sitemap.xml` 与 `/robots.txt`：
 
-[`src/providers/site/index.ts:412-432`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/index.ts#L412-L432>)、[`:490`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/index.ts#L490>)
+[`src/providers/site/index.ts:412-432`](<../../src/providers/site/index.ts#L412-L432>)、[`:490`](<../../src/providers/site/index.ts#L490>)
 
 allowlist 只校验 hostname/port/path，不校验 IP 类型：
 
-[`src/providers/site/allowlist.ts:31-65`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/allowlist.ts#L31-L65>)
+[`src/providers/site/allowlist.ts:31-65`](<../../src/providers/site/allowlist.ts#L31-L65>)
 
 对 localhost 还专门使用 HTTP：
 
-[`src/providers/site/index.ts:418-425`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/index.ts#L418-L425>)
+[`src/providers/site/index.ts:418-425`](<../../src/providers/site/index.ts#L418-L425>)
 
 **影响**
 
@@ -135,16 +135,16 @@ allowlist 只校验 hostname/port/path，不校验 IP 类型：
 
 **证据**
 
-- news 手动跟随任意 HTTP(S) 重定向，无目标域/私网限制：[`src/providers/news/index.ts:226-269`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L226-L269>)。
-- security 使用默认 redirect 行为：[`src/providers/security/http.ts:60-68`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/http.ts#L60-L68>)。
-- GitHub 使用默认 redirect 行为：[`src/providers/github/index.ts:347-352`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L347-L352>)。
-- arXiv 使用默认 redirect 行为：[`src/providers/arxiv/index.ts:125-132`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/arxiv/index.ts#L125-L132>)。
-- npm 明确 `redirect: 'error'`：[`src/providers/npm/client.ts:30-38`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/npm/client.ts#L30-L38>)。
-- docs/site 手动逐跳校验 scope，是当前最接近安全策略的实现：[`src/providers/docs/http.ts:35-66`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/http.ts#L35-L66>)、[`src/providers/site/http.ts:78-120`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/http.ts#L78-L120>)。
+- news 手动跟随任意 HTTP(S) 重定向，无目标域/私网限制：[`src/providers/news/index.ts:226-269`](<../../src/providers/news/index.ts#L226-L269>)。
+- security 使用默认 redirect 行为：[`src/providers/security/http.ts:60-68`](<../../src/providers/security/http.ts#L60-L68>)。
+- GitHub 使用默认 redirect 行为：[`src/providers/github/index.ts:347-352`](<../../src/providers/github/index.ts#L347-L352>)。
+- arXiv 使用默认 redirect 行为：[`src/providers/arxiv/index.ts:125-132`](<../../src/providers/arxiv/index.ts#L125-L132>)。
+- npm 明确 `redirect: 'error'`：[`src/providers/npm/client.ts:30-38`](<../../src/providers/npm/client.ts#L30-L38>)。
+- docs/site 手动逐跳校验 scope，是当前最接近安全策略的实现：[`src/providers/docs/http.ts:35-66`](<../../src/providers/docs/http.ts#L35-L66>)、[`src/providers/site/http.ts:78-120`](<../../src/providers/site/http.ts#L78-L120>)。
 
 此外 GitHub、security、arXiv 的 endpoint 都允许 HTTP；配置错误时 token/API key 可能走明文。GitHub 只拒绝 URL 中的 userinfo，并不禁止 HTTP：
 
-[`src/providers/github/index.ts:242-257`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L242-L257>)
+[`src/providers/github/index.ts:242-257`](<../../src/providers/github/index.ts#L242-L257>)
 
 **影响**
 
@@ -160,10 +160,10 @@ allowlist 只校验 hostname/port/path，不校验 IP 类型：
 
 **证据**
 
-- `context.config.roots` 覆盖工厂 options：[`src/providers/knowledge/index.ts:221-247`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L221-L247>)。
-- 证据返回 `file://` URL，并在 metadata 中暴露 `filePath/rootPath/relativePath`：[`src/providers/knowledge/index.ts:303-329`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L303-L329>)。
-- 静态 symlink 会被跳过，最终 open 使用 `O_NOFOLLOW`：[`src/providers/knowledge/scan.ts:161-163`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/scan.ts#L161-L163>)、[`:205-233`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/scan.ts#L205-L233>)。
-- 但目录 containment 检查与后续 readdir/open 之间存在父目录替换竞态；独立验收也记录了该残留风险：[`docs/research/providers/knowledge-verify.md:57-61`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/research/providers/knowledge-verify.md#L57-L61>)。
+- `context.config.roots` 覆盖工厂 options：[`src/providers/knowledge/index.ts:221-247`](<../../src/providers/knowledge/index.ts#L221-L247>)。
+- 证据返回 `file://` URL，并在 metadata 中暴露 `filePath/rootPath/relativePath`：[`src/providers/knowledge/index.ts:303-329`](<../../src/providers/knowledge/index.ts#L303-L329>)。
+- 静态 symlink 会被跳过，最终 open 使用 `O_NOFOLLOW`：[`src/providers/knowledge/scan.ts:161-163`](<../../src/providers/knowledge/scan.ts#L161-L163>)、[`:205-233`](<../../src/providers/knowledge/scan.ts#L205-L233>)。
+- 但目录 containment 检查与后续 readdir/open 之间存在父目录替换竞态；独立验收也记录了该残留风险：[`docs/research/providers/knowledge-verify.md:57-61`](<../../docs/research/providers/knowledge-verify.md#L57-L61>)。
 
 **影响**
 
@@ -181,17 +181,17 @@ allowlist 只校验 hostname/port/path，不校验 IP 类型：
 
 文件大小来自 `handle.stat()`，随后直接 `handle.readFile()`，没有限制实际读取字节：
 
-[`src/providers/knowledge/scan.ts:230-251`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/scan.ts#L230-L251>)
+[`src/providers/knowledge/scan.ts:230-251`](<../../src/providers/knowledge/scan.ts#L230-L251>)
 
 如果在 stat 与 read 之间文件增长，`maxFileBytes/maxTotalBytes` 可被绕过。
 
 Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫描整篇内容：
 
-[`src/providers/knowledge/chunk.ts:140-176`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/chunk.ts#L140-L176>)、[`:194-199`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/chunk.ts#L194-L199>)
+[`src/providers/knowledge/chunk.ts:140-176`](<../../src/providers/knowledge/chunk.ts#L140-L176>)、[`:194-199`](<../../src/providers/knowledge/chunk.ts#L194-L199>)
 
 所有 chunks 生成后才按 `maxChunksPerFile` 截断：
 
-[`src/providers/knowledge/chunk.ts:42-55`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/chunk.ts#L42-L55>)
+[`src/providers/knowledge/chunk.ts:42-55`](<../../src/providers/knowledge/chunk.ts#L42-L55>)
 
 **影响**
 
@@ -208,11 +208,11 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 
 **证据**
 
-- news 最多 100 个 feed（默认 20）、单 feed 默认 10 秒、单响应默认 2 MB，并顺序抓取：[`src/providers/news/index.ts:128-147`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L128-L147>)、[`:518-523`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L518-L523>)。配置上限可到 100 × 20 MB，且没有总字节/总 item cap。
-- docs 顺序发现 sitemap，上限可到 64 个、单请求超时上限 120 秒：[`src/providers/docs/options.ts:103-112`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/options.ts#L103-L112>)、[`src/providers/docs/index.ts:257-322`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/index.ts#L257-L322>)。
-- site 类似，且 page fetch 有独立并发：[`src/providers/site/options.ts:160-187`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/options.ts#L160-L187>)、[`src/providers/site/index.ts:535-554`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/index.ts#L535-L554>)。
-- arXiv 的 3 秒间隔队列位于单请求 timeout 之前：[`src/providers/arxiv/index.ts:161-183`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/arxiv/index.ts#L161-L183>)。
-- 编排器只有 provider 并发数，没有总 deadline 或总 budget：[`src/orchestrator.ts:22-38`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L22-L38>)。
+- news 最多 100 个 feed（默认 20）、单 feed 默认 10 秒、单响应默认 2 MB，并顺序抓取：[`src/providers/news/index.ts:128-147`](<../../src/providers/news/index.ts#L128-L147>)、[`:518-523`](<../../src/providers/news/index.ts#L518-L523>)。配置上限可到 100 × 20 MB，且没有总字节/总 item cap。
+- docs 顺序发现 sitemap，上限可到 64 个、单请求超时上限 120 秒：[`src/providers/docs/options.ts:103-112`](<../../src/providers/docs/options.ts#L103-L112>)、[`src/providers/docs/index.ts:257-322`](<../../src/providers/docs/index.ts#L257-L322>)。
+- site 类似，且 page fetch 有独立并发：[`src/providers/site/options.ts:160-187`](<../../src/providers/site/options.ts#L160-L187>)、[`src/providers/site/index.ts:535-554`](<../../src/providers/site/index.ts#L535-L554>)。
+- arXiv 的 3 秒间隔队列位于单请求 timeout 之前：[`src/providers/arxiv/index.ts:161-183`](<../../src/providers/arxiv/index.ts#L161-L183>)。
+- 编排器只有 provider 并发数，没有总 deadline 或总 budget：[`src/orchestrator.ts:22-38`](<../../src/orchestrator.ts#L22-L38>)。
 
 **影响**
 
@@ -230,7 +230,7 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 
 契约用一组通用字段描述所有 provider：
 
-[`src/types.ts:55-72`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/types.ts#L55-L72>)
+[`src/types.ts:55-72`](<../../src/types.ts#L55-L72>)
 
 但实际行为差异明显：
 
@@ -244,7 +244,7 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 | `publishedAt` | GitHub repo 用 `pushed_at`；KEV 用 `dateAdded`；docs/site 只把 lastmod 放 metadata；npm 用 package date |
 | 空查询 | 有的 warn，有的 error，有的 info；security 允许 metadata-only 查询 |
 
-对应实现可见：[`src/providers/docs/options.ts:33-43`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/options.ts#L33-L43>)、[`src/providers/site/options.ts:48-61`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/options.ts#L48-L61>)、[`src/providers/news/index.ts:417`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L417>)、[`src/providers/news/index.ts:571-575`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L571-L575>)、[`src/providers/knowledge/index.ts:178`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L178>)。
+对应实现可见：[`src/providers/docs/options.ts:33-43`](<../../src/providers/docs/options.ts#L33-L43>)、[`src/providers/site/options.ts:48-61`](<../../src/providers/site/options.ts#L48-L61>)、[`src/providers/news/index.ts:417`](<../../src/providers/news/index.ts#L417>)、[`src/providers/news/index.ts:571-575`](<../../src/providers/news/index.ts#L571-L575>)、[`src/providers/knowledge/index.ts:178`](<../../src/providers/knowledge/index.ts#L178>)。
 
 **影响**
 
@@ -262,17 +262,17 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 
 | Provider | 缺陷 | 证据 |
 |---|---|---|
-| GitHub | repository/code 的 owner 被写成 `author` | [`src/providers/github/index.ts:532`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L532>)、[`:618`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L618>) |
-| GitHub | issue text-match citation 的 offset 恒为 0，可能不定位 quote | [`src/providers/github/index.ts:569-570`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L569-L570>)、[`:649-656`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L649-L656>) |
-| npm | publisher 被写成 `author` | [`src/providers/npm/normalize.ts:103-117`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/npm/normalize.ts#L103-L117>) |
-| arXiv | 非法日历日期被滚动成另一个合法日期 | [`src/providers/arxiv/atom.ts:332-336`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/arxiv/atom.ts#L332-L336>) |
-| security | `includeContent` 可生成零 citation 的正文 | [`src/providers/security/index.ts:319-337`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/index.ts#L319-L337>)、[`:403-425`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/index.ts#L403-L425>) |
-| security | 非法 datetime 滚动；KEV `dateAdded` 被当作 `publishedAt` | [`src/providers/security/parse.ts:57-80`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/parse.ts#L57-L80>)、[`:310-323`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/parse.ts#L310-L323>) |
-| news | 去重后 citations 可不属于所选 content | [`src/providers/news/index.ts:454-484`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/index.ts#L454-L484>) |
+| GitHub | repository/code 的 owner 被写成 `author` | [`src/providers/github/index.ts:532`](<../../src/providers/github/index.ts#L532>)、[`:618`](<../../src/providers/github/index.ts#L618>) |
+| GitHub | issue text-match citation 的 offset 恒为 0，可能不定位 quote | [`src/providers/github/index.ts:569-570`](<../../src/providers/github/index.ts#L569-L570>)、[`:649-656`](<../../src/providers/github/index.ts#L649-L656>) |
+| npm | publisher 被写成 `author` | [`src/providers/npm/normalize.ts:103-117`](<../../src/providers/npm/normalize.ts#L103-L117>) |
+| arXiv | 非法日历日期被滚动成另一个合法日期 | [`src/providers/arxiv/atom.ts:332-336`](<../../src/providers/arxiv/atom.ts#L332-L336>) |
+| security | `includeContent` 可生成零 citation 的正文 | [`src/providers/security/index.ts:319-337`](<../../src/providers/security/index.ts#L319-L337>)、[`:403-425`](<../../src/providers/security/index.ts#L403-L425>) |
+| security | 非法 datetime 滚动；KEV `dateAdded` 被当作 `publishedAt` | [`src/providers/security/parse.ts:57-80`](<../../src/providers/security/parse.ts#L57-L80>)、[`:310-323`](<../../src/providers/security/parse.ts#L310-L323>) |
+| news | 去重后 citations 可不属于所选 content | [`src/providers/news/index.ts:454-484`](<../../src/providers/news/index.ts#L454-L484>) |
 
 同类日期滚动风险也存在于 npm 与 news 的 `Date.parse` 归一化：
 
-[`src/providers/npm/normalize.ts:162-166`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/npm/normalize.ts#L162-L166>)、[`src/providers/news/feed.ts:64-68`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/feed.ts#L64-L68>)
+[`src/providers/npm/normalize.ts:162-166`](<../../src/providers/npm/normalize.ts#L162-L166>)、[`src/providers/news/feed.ts:64-68`](<../../src/providers/news/feed.ts#L64-L68>)
 
 **影响**
 
@@ -299,12 +299,12 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 **已出现的具体分叉**
 
 1. docs 的 hidden 元素只跳过开始标签，子文本仍会进入正文；site 会进入 skip 状态并跳过子树：
-   [`src/providers/docs/html.ts:147-152`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/html.ts#L147-L152>) 对比 [`src/providers/site/html.ts:149-155`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/html.ts#L149-L155>)。
+   [`src/providers/docs/html.ts:147-152`](<../../src/providers/docs/html.ts#L147-L152>) 对比 [`src/providers/site/html.ts:149-155`](<../../src/providers/site/html.ts#L149-L155>)。
 2. docs sitemap 使用正则扫描，可能把注释/CDATA 中的伪 `<url>` 当条目；site 使用 token/stack 校验：
-   [`src/providers/docs/sitemap.ts:35-71`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/docs/sitemap.ts#L35-L71>) 对比 [`src/providers/site/sitemap.ts:65-107`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/site/sitemap.ts#L65-L107>)。
+   [`src/providers/docs/sitemap.ts:35-71`](<../../src/providers/docs/sitemap.ts#L35-L71>) 对比 [`src/providers/site/sitemap.ts:65-107`](<../../src/providers/site/sitemap.ts#L65-L107>)。
 3. docs/site 都支持 namespace/CDATA，但错误恢复、深度限制和 hidden 处理不同。
 4. news Atom 嵌套 author 会把 name/email 直接拼成 `Bobbob@example.com`，因为 `xmlText()` 无分隔符递归拼接：
-   [`src/providers/news/xml.ts:213-215`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/news/xml.ts#L213-L215>)。
+   [`src/providers/news/xml.ts:213-215`](<../../src/providers/news/xml.ts#L213-L215>)。
 
 **建议**
 
@@ -318,11 +318,11 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 
 - 多数网络 provider 把 abort/timeout 转成 `ProviderDiagnostic`。
 - knowledge 在 pre-abort 和搜索中 abort 时直接 reject：
-  [`src/providers/knowledge/index.ts:43-47`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L43-L47>)、[`:204-205`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L204-L205>)。
+  [`src/providers/knowledge/index.ts:43-47`](<../../src/providers/knowledge/index.ts#L43-L47>)、[`:204-205`](<../../src/providers/knowledge/index.ts#L204-L205>)。
 - orchestrator 把所有 reject 统一变成 `provider_failed`，不保留 `ProviderError.code/retryable`：
-  [`src/orchestrator.ts:48-54`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L48-L54>)。
+  [`src/orchestrator.ts:48-54`](<../../src/orchestrator.ts#L48-L54>)。
 - security 的诊断码是 `http_error/timeout/aborted` 等通用词，其他 provider 多带 provider 前缀；调用方难以稳定路由：
-  [`src/providers/security/index.ts:124-163`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/index.ts#L124-L163>)。
+  [`src/providers/security/index.ts:124-163`](<../../src/providers/security/index.ts#L124-L163>)。
 
 **影响**
 
@@ -340,17 +340,17 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 
 `searchWithMemory()` 对每个文档调用 `tokenize()`：
 
-[`src/providers/knowledge/engines.ts:96-110`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/engines.ts#L96-L110>)
+[`src/providers/knowledge/engines.ts:96-110`](<../../src/providers/knowledge/engines.ts#L96-L110>)
 
 而 `tokenize()` 去重：
 
-[`src/providers/knowledge/chunk.ts:33-35`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/chunk.ts#L33-L35>)
+[`src/providers/knowledge/chunk.ts:33-35`](<../../src/providers/knowledge/chunk.ts#L33-L35>)
 
 因此同一 term 在文档中的频率永远是 1，标题重复三次的 boost 也被吃掉。独立验收已把它记为非阻塞残留，但它意味着 memory 与 SQLite 的排序并不等价。
 
 每次搜索都先全量扫描，再新建 `:memory:` SQLite 或倒排索引：
 
-[`src/providers/knowledge/index.ts:104-171`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/index.ts#L104-L171>)、[`src/providers/knowledge/engines.ts:41-48`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/knowledge/engines.ts#L41-L48>)
+[`src/providers/knowledge/index.ts:104-171`](<../../src/providers/knowledge/index.ts#L104-L171>)、[`src/providers/knowledge/engines.ts:41-48`](<../../src/providers/knowledge/engines.ts#L41-L48>)
 
 **建议**
 
@@ -363,9 +363,9 @@ Markdown 的每个章节区间都会重新调用 `buildLineStarts(content)` 扫�
 **证据**
 
 - security 每次精确 CVE 查询都下载完整 KEV catalog，再并行请求 NVD；非 CVE 查询也只搜索 KEV，但同样每次下载全量：
-  [`src/providers/security/index.ts:465-509`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/security/index.ts#L465-L509>)。
+  [`src/providers/security/index.ts:465-509`](<../../src/providers/security/index.ts#L465-L509>)。
 - GitHub 每次搜索固定发起 2–3 个并发请求，没有 rate limiter、缓存或 429 退避：
-  [`src/providers/github/index.ts:118-146`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/providers/github/index.ts#L118-L146>)。
+  [`src/providers/github/index.ts:118-146`](<../../src/providers/github/index.ts#L118-L146>)。
 
 **影响**
 
@@ -383,11 +383,11 @@ Agent 多轮搜索会重复下载同一 KEV、重复打 GitHub search API。未�
 
 orchestrator 构造时直接采用 options，没有校验正数/有限值：
 
-[`src/orchestrator.ts:22-28`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L22-L28>)
+[`src/orchestrator.ts:22-28`](<../../src/orchestrator.ts#L22-L28>)
 
 `maxConcurrency` 为 `NaN` 等值时，`Array.from({length: ...})` 可能不执行任何 provider；`maxChars <= 0` 时，`applyCharBudget` 仍可能返回一个带省略号的空 snippet 条目：
 
-[`src/orchestrator.ts:76-98`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/orchestrator.ts#L76-L98>)、[`src/util.ts:78-97`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/util.ts#L78-L97>)
+[`src/orchestrator.ts:76-98`](<../../src/orchestrator.ts#L76-L98>)、[`src/util.ts:78-97`](<../../src/util.ts#L78-L97>)
 
 **建议**
 
@@ -399,10 +399,10 @@ orchestrator 构造时直接采用 options，没有校验正数/有限值：
 **证据**
 
 - 包入口只导出 core/types/util，不导出八个 provider factory：
-  [`src/index.ts:1-4`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/src/index.ts#L1-L4>)。
+  [`src/index.ts:1-4`](<../../src/index.ts#L1-L4>)。
 - 所有 provider 测试都 deep import `dist/src/providers/...`，没有覆盖统一包入口。
 - core 测试只有 registry、失败隔离、简单去重、char budget 等少量用例：
-  [`tests/core.test.mjs:26-70`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/tests/core.test.mjs#L26-L70>)。
+  [`tests/core.test.mjs:26-70`](<../../tests/core.test.mjs#L26-L70>)。
 - 没有混合 provider 的排序、去重引用一致性、统一 filter、abort、总预算测试。
 
 **建议**
@@ -415,12 +415,12 @@ orchestrator 构造时直接采用 options，没有校验正数/有限值：
 **证据**
 
 - 架构契约写 provider 只能依赖 `src/types.ts` 和 Node 标准库：
-  [`docs/01-架构与契约.md:35-44`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/01-架构与契约.md#L35-L44>)。
+  [`docs/01-架构与契约.md:35-44`](<../../docs/01-架构与契约.md#L35-L44>)。
 - provider 任务书又要求使用共享 `stableId`：
-  [`docs/prompts/provider-line-v1.md:29-37`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/prompts/provider-line-v1.md#L29-L37>)。
+  [`docs/prompts/provider-line-v1.md:29-37`](<../../docs/prompts/provider-line-v1.md#L29-L37>)。
 - 实际八条线都依赖 `src/util.ts`。这是契约自相矛盾，不是 provider 单方违规。
 - `docs/state/RESEARCH.md` 仍写“待八线 agent 写入”，但八线笔记已存在：
-  [`docs/state/RESEARCH.md:14-16`](</Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core/docs/state/RESEARCH.md#L14-L16>)。
+  [`docs/state/RESEARCH.md:14-16`](<../../docs/state/RESEARCH.md#L14-L16>)。
 
 **建议**
 

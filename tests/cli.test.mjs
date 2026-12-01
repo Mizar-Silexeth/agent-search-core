@@ -24,6 +24,14 @@ test('CLI help lists search, crawl, eval, and serve', async () => {
   assert.match(capture.stdout, /crawl/)
   assert.match(capture.stdout, /eval/)
   assert.match(capture.stdout, /serve/)
+  assert.match(capture.stdout, /--api-token/)
+})
+
+test('CLI serve refuses non-loopback bind without an API token', async () => {
+  const capture = captureIo()
+  const code = await main(['serve', '--host', '0.0.0.0', '--port', '0'], capture.io)
+  assert.equal(code, 1)
+  assert.match(capture.stderr, /api-token|AGENT_SEARCH_API_TOKEN/)
 })
 
 test('CLI search delegates to an injected orchestrator', async () => {
@@ -78,6 +86,92 @@ test('HTTP serve endpoint exposes health and search', async () => {
     const body = await search.json()
     assert.equal(body.query.text, 'x')
     assert.equal(body.query.limit, 2)
+  } finally {
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
+test('HTTP serve keeps health public and requires Bearer auth for search when configured', async () => {
+  const orchestrator = {
+    search: async query => ({ query, items: [], diagnostics: [], truncated: false, stats: {} }),
+  }
+  const server = createHttpServer({ orchestrator, apiToken: 'test-secret' })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  const { port } = server.address()
+  try {
+    const health = await fetch(`http://127.0.0.1:${port}/health`)
+    assert.equal(health.status, 200)
+
+    const unauthorized = await fetch(`http://127.0.0.1:${port}/search`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ query: 'x' }),
+    })
+    assert.equal(unauthorized.status, 401)
+    assert.equal(unauthorized.headers.get('www-authenticate'), 'Bearer')
+
+    const wrongToken = await fetch(`http://127.0.0.1:${port}/search`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Bearer wrong' },
+      body: JSON.stringify({ query: 'x' }),
+    })
+    assert.equal(wrongToken.status, 401)
+
+    const authorized = await fetch(`http://127.0.0.1:${port}/search`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Bearer test-secret' },
+      body: JSON.stringify({ query: 'x', limit: 2 }),
+    })
+    assert.equal(authorized.status, 200)
+    const body = await authorized.json()
+    assert.equal(body.query.text, 'x')
+    assert.equal(body.query.limit, 2)
+  } finally {
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
+test('HTTP serve rate-limits authenticated API requests but not health', async () => {
+  const orchestrator = {
+    search: async query => ({ query, items: [], diagnostics: [], truncated: false, stats: {} }),
+  }
+  const server = createHttpServer({ orchestrator, apiToken: 'test-secret', rateLimitPerMinute: 1, rateLimitWindowMs: 60_000 })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  const { port } = server.address()
+  try {
+    for (let index = 0; index < 3; index += 1) {
+      const health = await fetch(`http://127.0.0.1:${port}/health`)
+      assert.equal(health.status, 200)
+    }
+    const request = () => fetch(`http://127.0.0.1:${port}/search`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Bearer test-secret' },
+      body: JSON.stringify({ query: 'x' }),
+    })
+    assert.equal((await request()).status, 200)
+    const limited = await request()
+    assert.equal(limited.status, 429)
+    assert.ok(Number(limited.headers.get('retry-after')) >= 1)
+  } finally {
+    await new Promise(resolve => server.close(resolve))
+  }
+})
+
+test('HTTP serve rejects oversized request bodies with 413', async () => {
+  const orchestrator = {
+    search: async query => ({ query, items: [], diagnostics: [], truncated: false, stats: {} }),
+  }
+  const server = createHttpServer({ orchestrator, apiToken: 'test-secret', maxBodyBytes: 64 })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  const { port } = server.address()
+  try {
+    const response = await fetch(`http://127.0.0.1:${port}/search`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Bearer test-secret' },
+      body: JSON.stringify({ query: 'x'.repeat(200) }),
+    })
+    assert.equal(response.status, 413)
+    assert.match((await response.json()).error, /exceeds 64 bytes/)
   } finally {
     await new Promise(resolve => server.close(resolve))
   }

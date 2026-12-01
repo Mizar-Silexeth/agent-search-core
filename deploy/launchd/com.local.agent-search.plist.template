@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.local.agent-search</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>{{NODE_BIN}}</string>
+    <string>{{PROJECT_ROOT}}/dist/src/cli.js</string>
+    <string>serve</string>
+    <string>--host</string>
+    <string>{{HOST}}</string>
+    <string>--port</string>
+    <string>{{PORT}}</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>{{PROJECT_ROOT}}</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/mac/.local/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>AGENT_SEARCH_API_TOKEN</key>
+    <string>{{API_TOKEN}}</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+  <key>StandardOutPath</key>
+  <string>{{LOG_DIR}}/agent-search.log</string>
+  <key>StandardErrorPath</key>
+  <string>{{LOG_DIR}}/agent-search.err.log</string>
+</dict>
+</plist>
