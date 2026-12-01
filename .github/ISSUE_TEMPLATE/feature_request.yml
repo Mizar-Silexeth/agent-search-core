@@ -1,0 +1,32 @@
+name: Feature request
+description: Propose a new agent search or answer capability
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What agent workflow is blocked or inefficient today?
+    validations:
+      required: true
+  - type: textarea
+    id: capability
+    attributes:
+      label: Proposed capability
+    validations:
+      required: true
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: Prior art
+      description: Open-source projects or public protocols inspected
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence contract
+      description: Sources, citations, diagnostics, and failure semantics to preserve
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
