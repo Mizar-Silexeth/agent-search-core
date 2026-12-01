@@ -1,0 +1,29 @@
+{
+  "name": "agent-search-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first, evidence-backed search core for AI agents",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "license": "MIT",
+  "keywords": ["agent", "search", "evidence", "local-first", "citations", "github", "arxiv", "npm"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/**/*.test.mjs",
+    "eval": "node scripts/eval.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "typescript": "5.9.3"
+  }
+}
