@@ -260,20 +260,28 @@ test('DTD declarations are rejected', () => {
 })
 
 test('conservative request interval serializes concurrent searches', async t => {
-  const starts = []
+  let active = 0
+  let maxActive = 0
+  let hits = 0
   const endpoint = await startMockServer(t, (_request, response) => {
-    starts.push(performance.now())
-    response.writeHead(200, { 'content-type': 'application/atom+xml' })
-    response.end(ANCHOR_ATOM)
+    hits += 1
+    active += 1
+    maxActive = Math.max(maxActive, active)
+    setTimeout(() => {
+      active -= 1
+      if (!response.destroyed) {
+        response.writeHead(200, { 'content-type': 'application/atom+xml' })
+        response.end(ANCHOR_ATOM)
+      }
+    }, 30)
   })
   const provider = createArxivProvider({ endpoint, requestIntervalMs: 80 })
   await Promise.all([
     provider.search({ text: 'first' }, context()),
     provider.search({ text: 'second' }, context()),
   ])
-  assert.equal(starts.length, 2)
-  const gap = (starts[1] ?? 0) - (starts[0] ?? 0)
-  assert.ok(gap >= 20, `expected a positive serialized gap, observed ${gap.toFixed(1)} ms`)
+  assert.equal(hits, 2)
+  assert.equal(maxActive, 1)
 })
 
 test('an aborted queued request does not let a later request overlap the active one', async t => {

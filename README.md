@@ -51,7 +51,7 @@ import { createKnowledgeProvider } from './dist/src/providers/knowledge/index.js
 
 const orchestrator = new SearchOrchestrator([
   createGithubProvider({ token: process.env.GITHUB_TOKEN }),
-  createKnowledgeProvider({ roots: ['/absolute/path/to/notes'] }),
+  createKnowledgeProvider({ roots: ['./notes'] }),
 ])
 
 const response = await orchestrator.search(

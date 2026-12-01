@@ -10,7 +10,7 @@ The required build, provider tests, typecheck, and a retried live CVE lookup all
 
 ## Required command evidence
 
-Commands were run from `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core`.
+Commands were run from the repository root.
 
 ```text
 $ npm run build

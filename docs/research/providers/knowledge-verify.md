@@ -8,7 +8,7 @@
 
 ## Command evidence
 
-Working directory: `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core`
+Working directory: repository root
 
 | Command | Exit | Observed result |
 |---|---:|---|

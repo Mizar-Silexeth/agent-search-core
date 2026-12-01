@@ -32,7 +32,7 @@ The follow-up fix is at the attribute-recognition root cause; it does not specia
 
 ## Fresh command evidence
 
-Working directory: `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core`
+Working directory: repository root
 
 ```text
 $ npm run build

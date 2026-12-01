@@ -33,7 +33,7 @@ You are fixing one verified defect in `agent-search-core`. This is not a greenfi
 ## Acceptance
 
 ```bash
-cd /Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core
+# Run from the repository root.
 npm run build
 node --test tests/providers/<id>.test.mjs   # or tests/core.test.mjs
 npm run typecheck

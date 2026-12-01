@@ -7,7 +7,16 @@
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
   "license": "MIT",
-  "keywords": ["agent", "search", "evidence", "local-first", "citations", "github", "arxiv", "npm"],
+  "keywords": [
+    "agent",
+    "search",
+    "evidence",
+    "local-first",
+    "citations",
+    "github",
+    "arxiv",
+    "npm"
+  ],
   "files": [
     "dist",
     "README.md",
@@ -23,6 +32,7 @@
     "eval": "node scripts/eval.mjs"
   },
   "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
     "@types/node": "24.13.3",
     "typescript": "5.9.3"
   }

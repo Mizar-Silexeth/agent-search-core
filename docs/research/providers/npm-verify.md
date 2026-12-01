@@ -7,7 +7,7 @@
 
 ## Command evidence
 
-Commands were run from `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core`.
+Commands were run from the repository root.
 
 ### `npm run build`
 
@@ -90,7 +90,7 @@ Relevant live package fields:
   "version": "0.4.22",
   "date": "2026-11-24T09:18:49.030Z",
   "publisher": {
-    "email": "linxin@linux.do",
+    "email": "publisher@example.invalid",
     "username": "linxin666"
   },
   "authorFieldPresent": false

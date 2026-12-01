@@ -27,7 +27,7 @@ The regression test verifies `content.slice(start, end) === quote`, not just quo
 
 ## Fresh command evidence
 
-Commands were run from `/Users/mac/难以分类的杂务事宜等/项目源码/agent-search-core`.
+Commands were run from the repository root.
 
 ### GitHub-only compile and tests
 
