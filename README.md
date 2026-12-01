@@ -8,6 +8,7 @@ Local-first, evidence-backed search core for AI agents.
 [![Tests](https://github.com/Mizar-Silexeth/agent-search-core/actions/workflows/test.yml/badge.svg)](https://github.com/Mizar-Silexeth/agent-search-core/actions)
 [![Offline benchmark](https://img.shields.io/badge/benchmark-8%2F8%20offline-brightgreen)](docs/BENCHMARKS.md)
 [![Website](https://img.shields.io/badge/website-live-brightgreen)](https://mizar-silexeth.github.io/agent-search-core/)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 
 | Search ledger | Grounded answer |
 |---|---|
