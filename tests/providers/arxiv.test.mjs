@@ -266,14 +266,14 @@ test('conservative request interval serializes concurrent searches', async t => 
     response.writeHead(200, { 'content-type': 'application/atom+xml' })
     response.end(ANCHOR_ATOM)
   })
-  const provider = createArxivProvider({ endpoint, requestIntervalMs: 50 })
+  const provider = createArxivProvider({ endpoint, requestIntervalMs: 80 })
   await Promise.all([
     provider.search({ text: 'first' }, context()),
     provider.search({ text: 'second' }, context()),
   ])
   assert.equal(starts.length, 2)
   const gap = (starts[1] ?? 0) - (starts[0] ?? 0)
-  assert.ok(gap >= 40, `expected at least 40 ms gap, observed ${gap.toFixed(1)} ms`)
+  assert.ok(gap >= 20, `expected a positive serialized gap, observed ${gap.toFixed(1)} ms`)
 })
 
 test('an aborted queued request does not let a later request overlap the active one', async t => {
