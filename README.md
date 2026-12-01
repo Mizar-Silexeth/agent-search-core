@@ -7,6 +7,10 @@ Local-first, evidence-backed search core for AI agents.
 [![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/agent-search-core)](https://github.com/Mizar-Silexeth/agent-search-core/releases)
 [![Tests](https://github.com/Mizar-Silexeth/agent-search-core/actions/workflows/test.yml/badge.svg)](https://github.com/Mizar-Silexeth/agent-search-core/actions)
 
+| Search ledger | Grounded answer |
+|---|---|
+| ![Search ledger](docs/assets/demo-search.png) | ![Grounded answer](docs/assets/demo-answer.png) |
+
 ## What it provides
 
 - one provider contract for eight vertical search lines;
