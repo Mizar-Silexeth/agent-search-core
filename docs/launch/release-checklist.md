@@ -19,6 +19,7 @@
 - [x] `agent-search` npm bin with symlink execution test
 - [x] MCP Registry `server.json` manifest
 - [x] Usage examples and MCP client snippet
+- [x] Direct GitHub `npx` install verified
 - [x] npm publish workflow
 - [ ] Add `NPM_TOKEN` repository secret and publish `agent-search-core@0.3.2` through the release workflow, or authenticate locally with `npm login`.
 - [ ] Verify npm install and CLI/MCP entry points from the published tarball
