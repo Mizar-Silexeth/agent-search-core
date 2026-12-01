@@ -53,3 +53,4 @@
 | 2026-12-02 | Roadmap 反馈 | lead | docs/ROADMAP.md + discussion | PASS | discussion #3 |
 | 2026-12-02 | v0.3.2 发布 | lead | Pages/leaderboard/prepare/pack/release | PASS | 278/278；GitHub npx 验证 |
 | 2026-12-02 | MCP Directory 提交 | lead | TensorBlock awesome-mcp-servers PR | OPEN | PR #7604 |
+| 2026-12-02 | MCP Directory 合并 | lead | Sagargupta16 awesome-mcp-servers PR | MERGED | PR #667，全部 checks PASS |

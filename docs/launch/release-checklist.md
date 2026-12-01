@@ -32,6 +32,7 @@
 - [ ] Post X/LinkedIn launch thread
 - [ ] Submit to relevant awesome lists
 - [x] Submitted to TensorBlock MCP directory: https://github.com/TensorBlock/awesome-mcp-servers/pull/7604
+- [x] Merged into Sagargupta16/awesome-mcp-servers: https://github.com/Sagargupta16/awesome-mcp-servers/pull/667
 - [ ] Share in MCP and local-agent communities
 
 ## Feedback loop
