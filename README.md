@@ -93,6 +93,7 @@ The default answerer is deterministic and extractive. An optional local OpenAI-c
 ## CLI
 
 ```bash
+npx -y agent-search search "sqlite-vec" --provider github --limit 5
 node dist/src/cli.js --help
 node dist/src/cli.js search "sqlite-vec" --provider github --limit 5
 node dist/src/cli.js crawl https://example.com --max-pages 20
@@ -121,7 +122,7 @@ The stdio MCP server exposes:
 node dist/src/mcp/server.js
 ```
 
-It uses newline-delimited JSON-RPC and has no runtime dependencies.
+It uses newline-delimited JSON-RPC and has no runtime dependencies. A MCP Registry manifest is provided at [`server.json`](server.json).
 
 ## DSH
 
@@ -161,6 +162,10 @@ The public benchmark includes 138 frozen qrels, a 100/38 development/public-test
 - Private, loopback, link-local, multicast, and cloud-metadata addresses are blocked by default.
 - Localhost HTTP is available only through an explicit test/operator option.
 - `knowledge` roots come from trusted factory configuration, not request configuration.
+
+## Examples
+
+See [`examples/`](examples/) for basic search, grounded answers, conversation-aware research, and an MCP client configuration snippet.
 
 ## Documentation
 
