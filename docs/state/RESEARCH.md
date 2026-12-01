@@ -26,3 +26,28 @@
 - 任务书：`docs/prompts/remediation-v1.md`。
 - 工作流：`workflow-aa248623adac4c7e`。
 - 输出：`docs/research/providers/*-fix.md`、`*-reverify.md`、`core-remediation.md`、`final-acceptance.md`。
+
+## v0.2 研究索引
+
+- `docs/02-v2架构与契约.md`：七模块边界与冻结接口。
+- `docs/research/ablation-matrix.md`：A0–A7 消融与判决规则。
+- `eval/qrels/history-queries.json`：150 条真实历史查询与溯源。
+- `docs/research/crawler.md`：待 agent-7。
+- `docs/research/index.md`：待 agent-8。
+- `docs/research/qrels.md`：待 bench-current-gap。
+- `docs/research/planner-retrieval.md`：待 bench-retrieval。
+- `docs/research/research-loop.md`：待 bench-ai-search。
+- `docs/research/claim-citation.md`：待 bench-agent-search。
+- `docs/research/interfaces.md`：待 search-stack-auditor。
+
+## v0.2 最终研究索引
+
+- `docs/research/crawler.md` / `crawler-index-independent.md`
+- `docs/research/index.md`
+- `docs/research/qrels.md` / `qrels-independent.md`
+- `docs/research/planner-retrieval.md` / `planner-retrieval-independent.md`
+- `docs/research/research-loop.md` / `research-independent.md`
+- `docs/research/claim-citation.md` / `claim-citation-independent.md`
+- `docs/research/interfaces.md` / `interfaces-independent.md`
+- `docs/research/v2-integration.md`
+- `docs/research/v2-final-acceptance.md`

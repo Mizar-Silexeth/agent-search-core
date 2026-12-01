@@ -1,0 +1,161 @@
+{
+  "generatedAt": "2026-12-01T03:33:53.771Z",
+  "qrels": {
+    "total": 138,
+    "byProvider": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 31,
+      "news": 13,
+      "npm": 11,
+      "site": 35,
+      "security": 3,
+      "knowledge": 5
+    },
+    "byMethod": {
+      "dsh_history_expected_domain": 130,
+      "provider_test_anchor": 8
+    }
+  },
+  "options": {
+    "mode": "base",
+    "config": "eval/provider-config.json",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "base": {
+      "total": 1,
+      "pass": 0,
+      "fail": 1,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 1,
+          "recall": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "@3": {
+          "evaluated": 1,
+          "recall": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "@5": {
+          "evaluated": 1,
+          "recall": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "@10": {
+          "evaluated": 1,
+          "recall": 0,
+          "mrr": 0,
+          "ndcg": 0
+        },
+        "@20": {
+          "evaluated": 1,
+          "recall": 0,
+          "mrr": 0,
+          "ndcg": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q-HQ-021",
+      "provider": "docs",
+      "query": "site:forums.developer.nvidia.com nvidia-smi -pl windows power limit",
+      "mode": "base",
+      "status": "FAIL",
+      "count": 0,
+      "durationMs": 7425,
+      "items": [],
+      "diagnostics": [
+        {
+          "level": "warn",
+          "code": "docs_sitemap_http_error",
+          "message": "HTTP 404 Not Found",
+          "provider": "docs",
+          "metadata": {
+            "url": "https://docs.searxng.org/sitemap.xml",
+            "durationMs": 7423,
+            "status": 404
+          }
+        },
+        {
+          "level": "info",
+          "code": "docs_no_matches",
+          "message": "No sitemap URLs matched all query terms",
+          "provider": "docs",
+          "metadata": {
+            "terms": [
+              "site",
+              "forums",
+              "developer",
+              "nvidia",
+              "com",
+              "smi",
+              "pl",
+              "windows",
+              "power",
+              "limit"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-021",
+        "query": "site:forums.developer.nvidia.com nvidia-smi -pl windows power limit",
+        "provider": "docs",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "forums.developer.nvidia.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "nvidia-smi",
+          "windows"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-021",
+          "time": "2026-11-29T03:00:22.740+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "explicit site:forums.developer.nvidia.com"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    }
+  ]
+}

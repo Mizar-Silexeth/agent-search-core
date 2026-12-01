@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent Search Core",
+    "description": "将本地优先、证据驱动的 agent-search-core 注册为 DSH 网页搜索 provider。",
+    "detail": "docs/DETAIL.md"
+  }
+}

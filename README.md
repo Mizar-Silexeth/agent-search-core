@@ -7,6 +7,12 @@ Local-first, evidence-backed search core for AI agents.
 ## What it provides
 
 - one provider contract for eight vertical search lines;
+- independent crawler, SQLite URL frontier, FTS5 index, and optional vector index;
+- deterministic and optional local-LLM query planning;
+- BM25 + cosine hybrid retrieval and optional local cross-encoder reranking;
+- multi-round research loop with coverage and stop conditions;
+- claim-level citation support assessment;
+- CLI, MCP stdio server, and DSH bundle adapter;
 - isolated provider failures with structured diagnostics;
 - canonical URL deduplication and evidence validation;
 - provider-aware fusion instead of comparing incompatible raw scores;
@@ -56,6 +62,44 @@ const response = await orchestrator.search(
 console.log(response.items)
 ```
 
+## CLI
+
+```bash
+node dist/src/cli.js --help
+node dist/src/cli.js search "sqlite-vec" --provider github --limit 5
+node dist/src/cli.js crawl https://example.com --max-pages 20
+node dist/src/cli.js eval --qrels eval/qrels.json
+node dist/src/cli.js serve --port 8787
+```
+
+## MCP
+
+The stdio MCP server exposes:
+
+- `search`
+- `fetch`
+- `research`
+- `crawl_status`
+
+```bash
+node dist/src/mcp/server.js
+```
+
+It uses newline-delimited JSON-RPC and has no runtime dependencies.
+
+## DSH
+
+The standalone Host bundle lives in [`dsh-adapter/`](dsh-adapter/) and registers the core as a DSH web search provider. Install it as a local bundle after reviewing its manifest and patch.
+
+## Evaluation
+
+- `npm run eval`: deterministic offline provider smoke, 8/8.
+- `node scripts/eval-v2.mjs --self-test`: metric self-check.
+- `eval/qrels.json`: 138 labeled cases across eight providers.
+- `eval/qrels/history-queries.json`: 150 real historical queries with sanitized provenance.
+- Historical top results are candidates only; they are not promoted to relevance labels.
+- Live mode reports `UNVER` for missing configuration or upstream failure instead of hiding it as an algorithm failure.
+
 ## Evidence rules
 
 - `author` is only emitted when the upstream explicitly identifies an author.
@@ -75,9 +119,11 @@ console.log(response.items)
 ## Documentation
 
 - [Architecture and contracts](docs/01-架构与契约.md)
+- [v0.2 architecture](docs/02-v2架构与契约.md)
 - [Prior-art and license decisions](docs/research/prior-art.md)
 - [Project state](docs/state/STATE.md)
 - [Provider research and verification](docs/research/providers/)
+- [Qrels and evaluation](docs/research/qrels.md)
 
 ## License
 

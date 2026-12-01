@@ -1,0 +1,4301 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T03:37:56.007Z",
+  "description": "Real web_search queries mined from DSH session history. Only literal query URLs and explicit expected domains are relevance labels; historical topResults are unscored candidates and call-scoped candidates are downgraded.",
+  "grading": {
+    "exactUrl": 3,
+    "urlIncludes": 2,
+    "domain": 1,
+    "title": 3,
+    "textIncludes": 3,
+    "candidate": 0
+  },
+  "stats": {
+    "total": 138,
+    "byProvider": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 31,
+      "news": 13,
+      "npm": 11,
+      "site": 35,
+      "security": 3,
+      "knowledge": 5
+    },
+    "byMethod": {
+      "dsh_history_expected_domain": 130,
+      "provider_test_anchor": 8
+    }
+  },
+  "cases": [
+    {
+      "id": "Q-HQ-001",
+      "query": "When \"A Helpful Assistant\" Is Not Really Helpful Personas in System Prompts Do Not Improve Performances of LLMs arXiv 2311.10054",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2311.10054",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "A Helpful Assistant",
+        "LLMs",
+        "2311.10054",
+        "performances"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-001",
+        "time": "2026-11-16T00:32:00.354+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-002",
+      "query": "Better Zero-Shot Reasoning with Role-Play Prompting arXiv 2308.07702",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2308.07702",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "2308.07702",
+        "zero-shot"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-002",
+        "time": "2026-11-16T00:32:00.354+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-003",
+      "query": "In-Context Impersonation Reveals Large Language Models Strengths and Biases arXiv 2309.02561",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2305.14930",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "2309.02561",
+        "impersonation",
+        "in-context"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-003",
+        "time": "2026-11-16T00:32:00.354+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-004",
+      "query": "MemoryScope Alibaba LLM agent memory framework arXiv github official",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/pdf/2502.12110",
+          "suggestedGrade": 2,
+          "scope": "query",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "MemoryScope",
+        "LLM",
+        "framework"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-004",
+        "time": "2026-11-16T13:41:06.372+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-005",
+      "query": "Lost in the Middle How Language Models Use Long Contexts original paper arxiv",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2307.03172?file=2307.03172",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "language",
+        "contexts"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-005",
+        "time": "2026-11-27T08:28:57.229+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-006",
+      "query": "arxiv 2410.10813 LongMemEval",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "2410.10813",
+        "LongMemEval"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-006",
+        "time": "2026-11-27T08:29:15.149+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-007",
+      "query": "MemoryBench 2510.17281 tasks metrics arxiv html",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2510.17281",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "MemoryBench",
+        "2510.17281"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-007",
+        "time": "2026-11-27T08:29:15.149+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-008",
+      "query": "Vaswani 2017 Attention Is All You Need arxiv scaled dot product multi head complexity",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "complexity",
+        "attention"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-008",
+        "time": "2026-11-27T08:38:33.352+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-009",
+      "query": "Noether theorem continuous symmetries conservation laws original paper English translation 1918 arxiv",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://arxiv.org/abs/2605.15148",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "conservation",
+        "translation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-009",
+        "time": "2026-11-27T08:46:46.333+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-010",
+      "query": "DiffRhythm arXiv end-to-end diffusion instrumental music generation",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "DiffRhythm",
+        "instrumental"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-010",
+        "time": "2026-11-27T16:54:27.978+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-011",
+      "query": "\"MuseCoFormer\" arxiv github",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MuseCoFormer"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-011",
+        "time": "2026-11-27T16:58:09.750+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-012",
+      "query": "MagNet audio generation arXiv 2025 minute-long music diffusion",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MagNet",
+        "minute-long",
+        "generation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-012",
+        "time": "2026-11-27T16:58:14.412+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-013",
+      "query": "DiffRhythm+ ASLP-lab arxiv 2025",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "DiffRhythm",
+        "ASLP-lab",
+        "diffrhythm+"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-013",
+        "time": "2026-11-27T16:58:43.901+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-014",
+      "query": "ChatMusician arxiv github Yi-Jie-Chen LLM music generation",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "ChatMusician",
+        "LLM",
+        "yi-jie-chen"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-014",
+        "time": "2026-11-27T17:02:31.360+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-015",
+      "query": "SongBuilder arxiv github LLM music generation Tsinghua",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "SongBuilder",
+        "LLM",
+        "generation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-015",
+        "time": "2026-11-27T17:02:31.360+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-016",
+      "query": "MuseCoFormer arxiv 2509 coarse-to-fine music",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MuseCoFormer",
+        "coarse-to-fine"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-016",
+        "time": "2026-11-27T17:02:31.360+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-017",
+      "query": "arxiv \"Fréchet Audio Distance\" audioset vggish music generation 2023",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Fréchet Audio Distance",
+        "generation",
+        "distance"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-017",
+        "time": "2026-11-27T17:36:42.052+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-018",
+      "query": "arXiv LLM ABC notation music generation evaluation",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "LLM",
+        "ABC",
+        "generation",
+        "evaluation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-018",
+        "time": "2026-11-27T18:35:19.723+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-019",
+      "query": "arXiv many-shot jailbreaking paper figures attack success rate",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "jailbreaking",
+        "many-shot"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-019",
+        "time": "2026-11-30T06:10:13.576+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-020",
+      "query": "arXiv API official documentation export.arxiv.org api query Atom",
+      "provider": "arxiv",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "arxiv.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "API",
+        "documentation",
+        "atom"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-020",
+        "time": "2026-12-01T08:23:16.646+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names arXiv"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-021",
+      "query": "site:forums.developer.nvidia.com nvidia-smi -pl windows power limit",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "forums.developer.nvidia.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "nvidia-smi",
+        "windows"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-021",
+        "time": "2026-11-29T03:00:22.740+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:forums.developer.nvidia.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-022",
+      "query": "site:docs.nvidia.com nvidia-smi Windows power limit GeForce",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "docs.nvidia.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "GeForce",
+        "nvidia-smi",
+        "windows"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-022",
+        "time": "2026-11-29T03:00:22.740+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:docs.nvidia.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-023",
+      "query": "site:developer.nvidia.com resizable bar enable bios above 4g decoding",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.nvidia.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "resizable",
+        "decoding"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-023",
+        "time": "2026-11-29T03:04:23.483+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.nvidia.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-024",
+      "query": "\"Resizable BAR\" site:support.nvidia.com",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.nvidia.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Resizable BAR",
+        "BAR",
+        "resizable"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-024",
+        "time": "2026-11-29T03:04:36.080+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.nvidia.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-025",
+      "query": "site:support.microsoft.com HAGS GPU scheduling",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "HAGS",
+        "GPU",
+        "scheduling"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-025",
+        "time": "2026-11-29T03:04:54.859+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-026",
+      "query": "site:support.microsoft.com \"GPU scheduling\"",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "GPU scheduling",
+        "GPU",
+        "scheduling"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-026",
+        "time": "2026-11-29T03:05:35.528+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-027",
+      "query": "site:rustdesk.com/docs \"terminal\" \"--terminal\"",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "rustdesk.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "terminal",
+        "--terminal"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-027",
+        "time": "2026-11-29T10:45:05.405+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:rustdesk.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-028",
+      "query": "site:developer.apple.com \"file-write-unlink\"",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "file-write-unlink"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-028",
+        "time": "2026-11-29T13:36:53.466+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-029",
+      "query": "site:electronjs.org docs asar integrity",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "electronjs.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "integrity",
+        "asar"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-029",
+        "time": "2026-11-29T20:19:18.464+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:electronjs.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-030",
+      "query": "site:electronjs.org docs v8 snapshot code cache",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "electronjs.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "snapshot",
+        "cache"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-030",
+        "time": "2026-11-29T20:19:18.464+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:electronjs.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-031",
+      "query": "site:electronjs.org docs fuses EmbeddedAsarIntegrityValidation",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "electronjs.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "EmbeddedAsarIntegrityValidation",
+        "fuses"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-031",
+        "time": "2026-11-29T20:19:18.464+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:electronjs.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-032",
+      "query": "site:restic.readthedocs.io restic diff restore check read-data snapshots documentation",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "restic.readthedocs.io",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "documentation",
+        "read-data"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-032",
+        "time": "2026-11-29T21:58:40.199+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:restic.readthedocs.io"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-033",
+      "query": "site:sqlite.org backup API online backup sqlite3_backup_init documentation",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "sqlite.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "API",
+        "sqlite3_backup_init",
+        "documentation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-033",
+        "time": "2026-11-29T21:58:40.199+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:sqlite.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-034",
+      "query": "site:kopia.io restore diff snapshot verification documentation",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "kopia.io",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "documentation",
+        "verification"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-034",
+        "time": "2026-11-29T21:58:40.199+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:kopia.io"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-035",
+      "query": "site:developer.apple.com clonefile(2) APFS",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "APFS",
+        "clonefile"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-035",
+        "time": "2026-11-29T21:59:21.908+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-036",
+      "query": "site:api-docs.deepseek.com V4.1-Flash",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "api-docs.deepseek.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "v4.1-flash"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-036",
+        "time": "2026-11-30T22:14:38.914+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:api-docs.deepseek.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-037",
+      "query": "site:developer.mozilla.org service worker offline cache manifest install PWA",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.mozilla.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "PWA",
+        "manifest",
+        "service"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-037",
+        "time": "2026-11-30T22:39:52.874+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.mozilla.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-038",
+      "query": "site:learn.chatgpt.com/docs/chrome-extension \"Browser history\" \"download\"",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.chatgpt.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Browser history",
+        "download",
+        "chrome-extension"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-038",
+        "time": "2026-12-01T08:05:04.847+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.chatgpt.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-039",
+      "query": "site:learn.chatgpt.com/docs/chrome-extension \"Allow for all sites\"",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.chatgpt.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Allow for all sites",
+        "chrome-extension",
+        "allow"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-039",
+        "time": "2026-12-01T08:05:04.847+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.chatgpt.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-040",
+      "query": "site:developer.chrome.com docs native messaging macOS NativeMessagingHosts path",
+      "provider": "docs",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.chrome.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "NativeMessagingHosts",
+        "messaging"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-040",
+        "time": "2026-12-01T08:49:30.218+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.chrome.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-041",
+      "query": "site:github.com wechat mobile UI clone profile settings favorites album",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "UI",
+        "favorites",
+        "settings"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-041",
+        "time": "2026-11-30T22:42:51.100+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-042",
+      "query": "site:github.com 微信 小程序 uniapp 我的 设置 组件",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "uniapp"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-042",
+        "time": "2026-11-30T22:42:51.100+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-043",
+      "query": "site:github.com WeChat mobile replica HTML CSS JavaScript me settings",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "WeChat",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-043",
+        "time": "2026-11-30T22:42:51.100+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-044",
+      "query": "site:github.com WeChat desktop clone HTML CSS chat UI",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "WeChat",
+        "HTML",
+        "CSS",
+        "UI"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-044",
+        "time": "2026-11-30T22:42:51.921+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-045",
+      "query": "site:github.com WeChat group voice call UI CSS mock",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "WeChat",
+        "UI",
+        "CSS",
+        "group"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-045",
+        "time": "2026-11-30T22:42:51.921+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-046",
+      "query": "site:github.com/nodejs/node \"code: 0\" \"signal\" \"macOS\" child_process exit",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "code: 0",
+        "signal",
+        "macOS",
+        "child_process"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-046",
+        "time": "2026-12-01T06:55:25.866+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-047",
+      "query": "site:github.com/nodejs/node \"exitCode\" \"SIGTERM\" \"macOS\" child process",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "exitCode",
+        "SIGTERM",
+        "macOS"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-047",
+        "time": "2026-12-01T06:55:25.866+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-048",
+      "query": "site:github.com wechat clone contacts sidebar HTML CSS",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "HTML",
+        "CSS",
+        "contacts",
+        "sidebar"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-048",
+        "time": "2026-12-01T07:45:46.959+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-049",
+      "query": "site:github.com WeChat desktop replica contacts view",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "WeChat",
+        "contacts",
+        "desktop"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-049",
+        "time": "2026-12-01T07:45:46.959+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-050",
+      "query": "site:github.com/openai/codex \"Browser Use\" \"node_repl\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Browser Use",
+        "node_repl",
+        "browser"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-050",
+        "time": "2026-12-01T07:57:36.674+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-051",
+      "query": "site:github.com/mozilla/readability",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "readability",
+        "mozilla"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-051",
+        "time": "2026-12-01T08:29:32.571+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-052",
+      "query": "site:github.com browserpass browserpass-native license native messaging host",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "browserpass-native",
+        "browserpass"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-052",
+        "time": "2026-12-01T08:34:27.487+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-053",
+      "query": "site:github.com Mozilla native messaging example license",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "messaging",
+        "mozilla"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-053",
+        "time": "2026-12-01T08:34:27.487+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-054",
+      "query": "site:github.com Chrome extension native messaging Unix socket peer authorization open source",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "authorization",
+        "extension"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-054",
+        "time": "2026-12-01T08:34:27.487+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-055",
+      "query": "site:github.com microsoft playwright-mcp license native messaging extension",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "playwright-mcp",
+        "messaging"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-055",
+        "time": "2026-12-01T08:34:27.488+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-056",
+      "query": "site:github.com ChromeDevTools chrome-devtools-mcp license",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "ChromeDevTools",
+        "chrome-devtools-mcp"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-056",
+        "time": "2026-12-01T08:34:27.488+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-057",
+      "query": "site:github.com manifest v3 native messaging host example MIT",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MIT",
+        "messaging",
+        "manifest"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-057",
+        "time": "2026-12-01T08:34:27.488+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-058",
+      "query": "site:github.com browser extension native host lease fencing browser automation TypeScript",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "TypeScript",
+        "automation"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-058",
+        "time": "2026-12-01T08:57:27.870+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-059",
+      "query": "site:github.com Playwright MCP browser extension native messaging provider",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MCP",
+        "playwright",
+        "extension"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-059",
+        "time": "2026-12-01T08:57:27.870+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-060",
+      "query": "site:github.com Chrome DevTools MCP extension native host",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "DevTools",
+        "MCP",
+        "extension"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-060",
+        "time": "2026-12-01T08:57:27.870+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-061",
+      "query": "site:github.com/yetone/magpie \"internal/access\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "internal/access",
+        "internal",
+        "yetone"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-061",
+        "time": "2026-12-01T09:54:17.671+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-062",
+      "query": "site:github.com/yetone/magpie \"internal/masking\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "internal/masking",
+        "internal",
+        "masking"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-062",
+        "time": "2026-12-01T09:54:17.671+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-063",
+      "query": "site:github.com/yetone/magpie \"internal/redact\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "internal/redact",
+        "internal",
+        "yetone"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-063",
+        "time": "2026-12-01T09:54:17.671+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-064",
+      "query": "site:github.com/yetone/magpie \"internal/netguard\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "internal/netguard",
+        "internal",
+        "netguard"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-064",
+        "time": "2026-12-01T09:54:17.671+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-065",
+      "query": "site:github.com/yetone/magpie \"mtls\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "mtls",
+        "yetone",
+        "magpie"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-065",
+        "time": "2026-12-01T09:54:17.671+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-066",
+      "query": "site:github.com/yetone/magpie \"type round\" \"gateway\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "type round",
+        "gateway",
+        "yetone"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-066",
+        "time": "2026-12-01T09:54:34.455+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-067",
+      "query": "site:github.com/yetone/magpie \"func (s *Server) round\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "func (s *Server) round",
+        "yetone",
+        "magpie"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-067",
+        "time": "2026-12-01T09:54:34.455+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-068",
+      "query": "site:github.com/yetone/magpie \"routes\" \"round.go\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "routes",
+        "round.go",
+        "yetone"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-068",
+        "time": "2026-12-01T09:54:34.455+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-069",
+      "query": "site:github.com/yetone/magpie \"candidate\" \"forwardOnce\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "candidate",
+        "forwardOnce"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-069",
+        "time": "2026-12-01T09:54:34.455+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-070",
+      "query": "site:github.com/yetone/magpie \"func (s *Server) handle\"",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "func (s *Server) handle",
+        "yetone",
+        "magpie"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-070",
+        "time": "2026-12-01T09:54:34.455+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-089",
+      "query": "\"Resizable BAR\" site:nvidia.com/en-us/geforce/news",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "nvidia.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Resizable BAR",
+        "BAR",
+        "resizable",
+        "geforce"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-089",
+        "time": "2026-11-29T03:04:36.080+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:nvidia.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-090",
+      "query": "site:ir.bilibili.com news and events results 2025",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "ir.bilibili.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "results",
+        "events"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-090",
+        "time": "2026-11-29T03:31:31.453+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:ir.bilibili.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-091",
+      "query": "site:z.ai/blog/glm-5.3 \"Today we are releasing GLM-5.3\"",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "z.ai",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Today we are releasing GLM-5.3",
+        "GLM-5.3",
+        "releasing"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-091",
+        "time": "2026-11-30T22:45:07.240+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:z.ai"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-092",
+      "query": "site:anthropic.com news claude memory across conversations",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "anthropic.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "conversations",
+        "claude"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-092",
+        "time": "2026-11-25T15:06:59.683+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:anthropic.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-093",
+      "query": "site:anthropic.com/news \"memory\" Claude 2026",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "anthropic.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "memory",
+        "claude"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-093",
+        "time": "2026-11-25T15:07:18.201+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:anthropic.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-094",
+      "query": "site:news.ycombinator.com AI API \"free credits\"",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "news.ycombinator.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "free credits",
+        "AI",
+        "API",
+        "credits"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-094",
+        "time": "2026-11-25T20:36:30.226+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:news.ycombinator.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-095",
+      "query": "site:mistral.ai/news student program free credits",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "mistral.ai",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "student",
+        "program"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-095",
+        "time": "2026-11-25T20:38:04.553+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:mistral.ai"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-096",
+      "query": "site:sqlite.org lang_with.html ROW_NUMBER latest revision JOIN SQLite",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "sqlite.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "ROW_NUMBER",
+        "JOIN",
+        "SQLite",
+        "lang_with.html"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-096",
+        "time": "2026-11-26T20:33:30.409+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:sqlite.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-097",
+      "query": "site:electronjs.org/docs/latest/api/global-shortcut",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "electronjs.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "global-shortcut",
+        "latest"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-097",
+        "time": "2026-11-28T00:17:59.328+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:electronjs.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-098",
+      "query": "site:youtube.com Anthropic \"Claude\" product announcement",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "youtube.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Claude",
+        "announcement",
+        "anthropic"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-098",
+        "time": "2026-11-29T12:50:46.448+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:youtube.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-099",
+      "query": "site:anthropic.com/news video Claude brand animation",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "anthropic.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "animation",
+        "claude"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-099",
+        "time": "2026-11-29T12:50:46.448+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:anthropic.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-100",
+      "query": "site:openbao.org \"min_decryption_version\" \"latest\"",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "openbao.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "min_decryption_version",
+        "latest"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-100",
+        "time": "2026-11-29T22:56:49.454+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:openbao.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-101",
+      "query": "site:sec.gov/newsroom/press-releases/2024-58 Regulation S-P 30 days incident response affected individuals",
+      "provider": "news",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "sec.gov",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "press-releases",
+        "individuals"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-101",
+        "time": "2026-11-29T23:23:29.544+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "explicit site:sec.gov"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-104",
+      "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "FFmpeg",
+        "GitHub",
+        "ffmpeg-installer",
+        "license"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-104",
+        "time": "2026-11-27T10:36:19.038+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-105",
+      "query": "site:github.com/remotion-dev/remotion renderFrames package.json LICENSE",
+      "provider": "github",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "github.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "LICENSE",
+        "remotion-dev",
+        "renderframes"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-105",
+        "time": "2026-11-27T11:13:20.931+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:github.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-106",
+      "query": "\"seekable zstd\" npm",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "seekable zstd",
+        "seekable",
+        "zstd"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-106",
+        "time": "2026-11-27T16:51:33.381+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-107",
+      "query": "canonicalize 5.1.0 npm source github license",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "canonicalize",
+        "license"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-107",
+        "time": "2026-11-29T03:19:23.451+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-108",
+      "query": "\"@oai/cua\" npm",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "@oai/cua",
+        "oai",
+        "cua"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-108",
+        "time": "2026-11-30T01:38:13.631+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-109",
+      "query": "\"npm shims exit 0\" \"mirrored child signal\"",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "npm shims exit 0",
+        "mirrored child signal",
+        "mirrored",
+        "signal"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-109",
+        "time": "2026-12-01T06:55:25.642+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-110",
+      "query": "\"wait status\" \"npm shims\" signal",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "wait status",
+        "npm shims",
+        "status",
+        "signal"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-110",
+        "time": "2026-12-01T06:55:25.642+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-111",
+      "query": "npm official registry search API documentation /-/v1/search",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "API",
+        "documentation",
+        "registry"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-111",
+        "time": "2026-12-01T08:11:33.741+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-112",
+      "query": "npm registry search API official -/v1/search documentation",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "API",
+        "documentation",
+        "registry"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-112",
+        "time": "2026-12-01T08:11:56.361+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-113",
+      "query": "npm cli search command source GitHub npm/cli lib/commands/search.js",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "GitHub",
+        "search.js",
+        "commands"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-113",
+        "time": "2026-12-01T07:52:47.408+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-114",
+      "query": "npm registry fetch GitHub npm-registry-fetch license MIT",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "GitHub",
+        "MIT",
+        "npm-registry-fetch",
+        "registry"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-114",
+        "time": "2026-12-01T07:52:47.408+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-115",
+      "query": "npm search library registry npmjs GitHub MIT",
+      "provider": "npm",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "npmjs.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "GitHub",
+        "MIT",
+        "registry",
+        "library"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-115",
+        "time": "2026-12-01T07:52:47.408+08:00",
+        "evidenceStrength": 2,
+        "expectedSourceBasis": "query explicitly names npm"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "medium",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-116",
+      "query": "site:snowflake.com security incident 2024 customer accounts",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "snowflake.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "security",
+        "incident"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-116",
+        "time": "2026-11-24T19:37:32.153+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:snowflake.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-117",
+      "query": "site:zscaler.com/blogs/security-research ARTEX South Korean financial institutions October 14 2026",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "zscaler.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean?src=WEB-APT",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "ARTEX",
+        "security-research",
+        "institutions"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-117",
+        "time": "2026-11-24T20:04:52.122+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:zscaler.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-118",
+      "query": "site:fsc.go.kr/eng/pr010101 \"Authorities Hold Meeting on Cybersecurity Management\" October 14 2026",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "fsc.go.kr",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://fsc.go.kr/eng/pr010101/87928?srchCtgry=&curPage=1&srchKey=sj&srchText=&srchBeginDt=2026-10-19&srchEndDt=",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        },
+        {
+          "url": "https://fsc.go.kr/eng/pr010101/22228?srchCtgry=2&curPage=10&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "Authorities Hold Meeting on Cybersecurity Management",
+        "cybersecurity",
+        "authorities"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-118",
+        "time": "2026-11-24T20:09:38.301+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:fsc.go.kr"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-119",
+      "query": "site:owasp.org crAPI vulnerable API lab",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "owasp.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "API",
+        "vulnerable",
+        "crapi"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-119",
+        "time": "2026-11-24T20:37:00.109+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:owasp.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-120",
+      "query": "site:support.apple.com/guide/security \"Protecting app access to user data\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Protecting app access to user data",
+        "protecting",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-120",
+        "time": "2026-11-28T01:15:01.682+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-121",
+      "query": "site:support.apple.com/guide/security \"Security of runtime process\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Security of runtime process",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-121",
+        "time": "2026-11-28T01:15:01.682+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-122",
+      "query": "site:support.apple.com/guide/security \"App security in macOS\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "App security in macOS",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-122",
+        "time": "2026-11-28T01:15:01.682+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-123",
+      "query": "site:learn.microsoft.com Remote Desktop Services clipboard drive redirection security",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "redirection",
+        "clipboard"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-123",
+        "time": "2026-11-28T23:15:53.856+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-124",
+      "query": "site:learn.microsoft.com Windows sandbox clipboard mapped folders",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "clipboard",
+        "windows"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-124",
+        "time": "2026-11-28T23:15:53.856+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-125",
+      "query": "site:support.microsoft.com public computer security tips",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "computer",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-125",
+        "time": "2026-11-28T23:15:53.858+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-126",
+      "query": "site:nist.gov public computer kiosk security",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "nist.gov",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "computer",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-126",
+        "time": "2026-11-28T23:15:53.858+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:nist.gov"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-127",
+      "query": "site:owasp.org client side security public computer",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "owasp.org",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "security",
+        "computer"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-127",
+        "time": "2026-11-28T23:15:53.858+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:owasp.org"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-128",
+      "query": "site:learn.microsoft.com \"public computer\" security",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "public computer",
+        "computer",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-128",
+        "time": "2026-11-28T23:17:00.823+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-129",
+      "query": "site:consumer.ftc.gov public computer security",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "consumer.ftc.gov",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "computer",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-129",
+        "time": "2026-11-28T23:17:00.823+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:consumer.ftc.gov"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-130",
+      "query": "site:cisa.gov public computers keylogging security tips",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "cisa.gov",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "keylogging",
+        "computers"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-130",
+        "time": "2026-11-28T23:21:37.351+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:cisa.gov"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-131",
+      "query": "site:support.microsoft.com \"public computer\" security",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "support.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "public computer",
+        "computer",
+        "security"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-131",
+        "time": "2026-11-28T23:22:00.517+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:support.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-132",
+      "query": "site:developer.apple.com SecKeychainCreate SecKeychainOpen Security framework deprecated macOS",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "SecKeychainCreate",
+        "SecKeychainOpen"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-132",
+        "time": "2026-11-29T08:09:34.827+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-133",
+      "query": "site:developer.apple.com sandbox profile file-write-unlink sandbox-exec",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "file-write-unlink",
+        "sandbox-exec"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-133",
+        "time": "2026-11-29T21:30:29.624+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-134",
+      "query": "site:opensource.apple.com sandbox-exec file-write-unlink",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "opensource.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "file-write-unlink",
+        "sandbox-exec"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-134",
+        "time": "2026-11-29T21:33:27.713+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:opensource.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-135",
+      "query": "site:developer.apple.com sandbox profiles network-outbound localhost",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "developer.apple.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "network-outbound",
+        "localhost"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-135",
+        "time": "2026-11-30T02:35:40.452+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:developer.apple.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-136",
+      "query": "site:hunyuan.tencent.com Hy4",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "hunyuan.tencent.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "hy4"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-136",
+        "time": "2026-11-30T22:21:08.275+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:hunyuan.tencent.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-137",
+      "query": "site:hunyuan.tencent.com/research \"Hy4 flash\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "hunyuan.tencent.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://hunyuan.tencent.com/research/hy4",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "Hy4 flash",
+        "research",
+        "flash"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-137",
+        "time": "2026-11-30T22:23:28.507+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:hunyuan.tencent.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-138",
+      "query": "site:minimax.io M3.1-Flash",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "minimax.io",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://code.minimax.io/tools/m3.1-flash",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "m3.1-flash"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-138",
+        "time": "2026-11-30T22:24:31.882+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:minimax.io"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-139",
+      "query": "site:platform.minimax.io M3.1-Flash",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "platform.minimax.io",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "m3.1-flash"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-139",
+        "time": "2026-11-30T22:24:31.882+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:platform.minimax.io"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-140",
+      "query": "site:huggingface.co/MiniMaxAI M3.1-Flash",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "huggingface.co",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MiniMaxAI",
+        "m3.1-flash"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-140",
+        "time": "2026-11-30T22:24:31.882+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:huggingface.co"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-141",
+      "query": "site:huggingface.co/Qwen Qwen3.8-Max",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "huggingface.co",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "qwen3.8-max",
+        "qwen"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-141",
+        "time": "2026-11-30T22:26:35.316+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:huggingface.co"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-142",
+      "query": "site:qwen.ai/blog Qwen4-Max",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "qwen.ai",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "qwen4-max",
+        "blog"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-142",
+        "time": "2026-11-30T22:31:09.534+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:qwen.ai"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-143",
+      "query": "site:qwen.ai \"2026-11-16\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "qwen.ai",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "2026-11-16"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-143",
+        "time": "2026-11-30T22:31:09.534+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:qwen.ai"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-144",
+      "query": "site:huggingface.co/XiaomiMiMo MiMo-V2.6",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "huggingface.co",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "XiaomiMiMo",
+        "MiMo",
+        "mimo-v2.6"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-144",
+        "time": "2026-11-30T22:32:12.816+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:huggingface.co"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-145",
+      "query": "site:mimo.xiaomi.com MiMo-V2.6",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "mimo.xiaomi.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "MiMo",
+        "mimo-v2.6"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-145",
+        "time": "2026-11-30T22:32:12.816+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:mimo.xiaomi.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-146",
+      "query": "site:hunyuan.tencent.com/research/hy4 \"November 4, 2026\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "hunyuan.tencent.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "November 4, 2026",
+        "research",
+        "november"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-146",
+        "time": "2026-11-30T22:45:07.240+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:hunyuan.tencent.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-147",
+      "query": "site:qwen.ai/blog?id=qwen4-max \"Qwen4-Max\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "qwen.ai",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "candidates": [
+        {
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "suggestedGrade": 1,
+          "scope": "call",
+          "scored": false
+        }
+      ],
+      "mustTitleTerms": [
+        "Qwen4-Max"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-147",
+        "time": "2026-11-30T22:45:07.240+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:qwen.ai"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-148",
+      "query": "site:openai.com codex app download mac",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "openai.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "download",
+        "codex"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-148",
+        "time": "2026-12-01T07:48:16.889+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:openai.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-149",
+      "query": "site:chromewebstore.google.com \"Codex\" \"OpenAI\"",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "chromewebstore.google.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "Codex",
+        "OpenAI"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-149",
+        "time": "2026-12-01T07:57:36.673+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:chromewebstore.google.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-HQ-150",
+      "query": "site:learn.microsoft.com Edge native messaging macOS NativeMessagingHosts path",
+      "provider": "site",
+      "relevant": [],
+      "relevantDomains": [
+        {
+          "domain": "learn.microsoft.com",
+          "grade": 1
+        }
+      ],
+      "relevantUrlIncludes": [],
+      "mustTitleTerms": [
+        "NativeMessagingHosts",
+        "messaging"
+      ],
+      "source": {
+        "type": "dsh_history",
+        "file": "eval/qrels/history-queries.json",
+        "id": "HQ-150",
+        "time": "2026-12-01T08:49:30.218+08:00",
+        "evidenceStrength": 3,
+        "expectedSourceBasis": "explicit site:learn.microsoft.com"
+      },
+      "annotation": {
+        "method": "dsh_history_expected_domain",
+        "confidence": "high",
+        "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+      }
+    },
+    {
+      "id": "Q-security-cve-2024-3400",
+      "query": "CVE-2024-3400",
+      "provider": "security",
+      "relevant": [
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/security.test.mjs",
+        "line": 265
+      },
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+      }
+    },
+    {
+      "id": "Q-security-pan-os",
+      "query": "PAN-OS",
+      "provider": "security",
+      "relevant": [
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/security.test.mjs",
+        "line": 141
+      },
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+      }
+    },
+    {
+      "id": "Q-security-vendor-product",
+      "query": "vendor:\"Palo Alto Networks\" product:\"PAN-OS\"",
+      "provider": "security",
+      "relevant": [
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/security.test.mjs",
+        "line": 165
+      },
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+      }
+    },
+    {
+      "id": "Q-local-knowledge-rollback",
+      "query": "rollback",
+      "provider": "knowledge",
+      "relevantTitles": [
+        {
+          "title": "Rollback",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/knowledge.test.mjs",
+        "line": 69
+      },
+      "relevant": [],
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+      }
+    },
+    {
+      "id": "Q-local-knowledge-roll-prefix",
+      "query": "roll",
+      "provider": "knowledge",
+      "relevantTitles": [
+        {
+          "title": "Rollback",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/knowledge.test.mjs",
+        "line": 113
+      },
+      "relevant": [],
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+      }
+    },
+    {
+      "id": "Q-local-knowledge-cjk",
+      "query": "回滚",
+      "provider": "knowledge",
+      "relevantTitles": [
+        {
+          "title": "回滚",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/knowledge.test.mjs",
+        "line": 158
+      },
+      "relevant": [],
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+      }
+    },
+    {
+      "id": "Q-local-knowledge-diacritic",
+      "query": "cafe",
+      "provider": "knowledge",
+      "relevantTitles": [
+        {
+          "title": "Café",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/knowledge.test.mjs",
+        "line": 308
+      },
+      "relevant": [],
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+      }
+    },
+    {
+      "id": "Q-local-knowledge-fenced",
+      "query": "fencedcanarytoken",
+      "provider": "knowledge",
+      "relevantTextIncludes": [
+        {
+          "text": "fencedcanarytoken",
+          "grade": 3
+        }
+      ],
+      "source": {
+        "type": "provider_test_anchor",
+        "file": "tests/providers/knowledge.test.mjs",
+        "line": 292
+      },
+      "relevant": [],
+      "relevantDomains": [],
+      "relevantUrlIncludes": [],
+      "annotation": {
+        "method": "provider_test_anchor",
+        "confidence": "high",
+        "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+      }
+    }
+  ]
+}

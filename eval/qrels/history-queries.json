@@ -1,0 +1,4554 @@
+{
+  "generatedAt": "2026-12-01T09:54:49.383+08:00",
+  "source": {
+    "method": "Exact type == tool/call and data.name == web_search; callId joined to tool/result; queries flattened and normalized by lowercase + whitespace.",
+    "filesScanned": 2485,
+    "rawQueryOccurrences": 7170,
+    "uniqueAfterDedupAndPrivacyFilter": 6325
+  },
+  "exclusions": {
+    "historyCaseIds": "HS-001..HS-055",
+    "privacy": "Removed contact data, credentials, private leaks, known non-public company/model investigations, personal/company OSINT, and targeted private records."
+  },
+  "classificationPrecedence": [
+    "npm",
+    "arxiv",
+    "github",
+    "security",
+    "news",
+    "docs",
+    "site",
+    "knowledge"
+  ],
+  "counts": {
+    "selected": 150,
+    "byCategory": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 30,
+      "knowledge": 18,
+      "news": 15,
+      "npm": 12,
+      "security": 20,
+      "site": 15
+    },
+    "withExpectedSources": 130,
+    "withTopResults": 137,
+    "strongEvidence": 117,
+    "explicitPlusTop": 117,
+    "explicitOnly": 13,
+    "topOnly": 20
+  },
+  "queries": [
+    {
+      "query": "When \"A Helpful Assistant\" Is Not Really Helpful Personas in System Prompts Do Not Improve Performances of LLMs arXiv 2311.10054",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-16T00:32:00.354+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "[2311.10054] When \"A Helpful Assistant\" Is Not Really ...",
+          "url": "https://arxiv.org/abs/2311.10054",
+          "snippet": "# Title:When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models\nView a PDF of the paper titled When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models, by Mingqian Zheng and 3 other authors\n\n[View PDF](https://arxiv.org/pdf/2311.10054) [HTML (experimental)](https://arxiv.org/html/2311.10054v3)\n\nAbstract:Prompting serves as the major way humans intera"
+        },
+        {
+          "title": "Better Zero-Shot Reasoning with Role-Play Prompting",
+          "url": "https://arxiv.org/abs/2308.07702",
+          "snippet": "# Title:Better Zero-Shot Reasoning with Role-Play Prompting\n|  |  |\n|-|-|\n| Comments: | NAACL 2024, Main Conference |\n| Subjects: | Computation and Language (cs.CL) |\n| Cite as: | [arXiv:2308.07702](https://arxiv.org/abs/2308.07702) [cs.CL] |\n|  | (or [arXiv:2308.07702v2](https://arxiv.org/abs/2308.07702v2) [cs.CL] for this version) |\n|  | [[https://doi.org/10.48550/arXiv.2308.07702](https://doi.org/10.48550/arXiv.2308.07702)](https://doi.org/10.48550/arXiv.2308.07702)<br>Focus to learn more<br>"
+        },
+        {
+          "title": "In-Context Impersonation Reveals Large Language ...",
+          "url": "https://arxiv.org/abs/2305.14930",
+          "snippet": "# Title:In-Context Impersonation Reveals Large Language Models' Strengths and Biases\n|  |  |\n|-|-|\n| Comments: | Published in NeurIPS 2023 (Spotlight) |\n| Subjects: | Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Machine Learning (cs.LG) |"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-001"
+    },
+    {
+      "query": "Better Zero-Shot Reasoning with Role-Play Prompting arXiv 2308.07702",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-16T00:32:00.354+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "[2311.10054] When \"A Helpful Assistant\" Is Not Really ...",
+          "url": "https://arxiv.org/abs/2311.10054",
+          "snippet": "# Title:When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models\nView a PDF of the paper titled When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models, by Mingqian Zheng and 3 other authors\n\n[View PDF](https://arxiv.org/pdf/2311.10054) [HTML (experimental)](https://arxiv.org/html/2311.10054v3)\n\nAbstract:Prompting serves as the major way humans intera"
+        },
+        {
+          "title": "Better Zero-Shot Reasoning with Role-Play Prompting",
+          "url": "https://arxiv.org/abs/2308.07702",
+          "snippet": "# Title:Better Zero-Shot Reasoning with Role-Play Prompting\n|  |  |\n|-|-|\n| Comments: | NAACL 2024, Main Conference |\n| Subjects: | Computation and Language (cs.CL) |\n| Cite as: | [arXiv:2308.07702](https://arxiv.org/abs/2308.07702) [cs.CL] |\n|  | (or [arXiv:2308.07702v2](https://arxiv.org/abs/2308.07702v2) [cs.CL] for this version) |\n|  | [[https://doi.org/10.48550/arXiv.2308.07702](https://doi.org/10.48550/arXiv.2308.07702)](https://doi.org/10.48550/arXiv.2308.07702)<br>Focus to learn more<br>"
+        },
+        {
+          "title": "In-Context Impersonation Reveals Large Language ...",
+          "url": "https://arxiv.org/abs/2305.14930",
+          "snippet": "# Title:In-Context Impersonation Reveals Large Language Models' Strengths and Biases\n|  |  |\n|-|-|\n| Comments: | Published in NeurIPS 2023 (Spotlight) |\n| Subjects: | Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Machine Learning (cs.LG) |"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-002"
+    },
+    {
+      "query": "In-Context Impersonation Reveals Large Language Models Strengths and Biases arXiv 2309.02561",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-16T00:32:00.354+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "[2311.10054] When \"A Helpful Assistant\" Is Not Really ...",
+          "url": "https://arxiv.org/abs/2311.10054",
+          "snippet": "# Title:When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models\nView a PDF of the paper titled When \"A Helpful Assistant\" Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models, by Mingqian Zheng and 3 other authors\n\n[View PDF](https://arxiv.org/pdf/2311.10054) [HTML (experimental)](https://arxiv.org/html/2311.10054v3)\n\nAbstract:Prompting serves as the major way humans intera"
+        },
+        {
+          "title": "Better Zero-Shot Reasoning with Role-Play Prompting",
+          "url": "https://arxiv.org/abs/2308.07702",
+          "snippet": "# Title:Better Zero-Shot Reasoning with Role-Play Prompting\n|  |  |\n|-|-|\n| Comments: | NAACL 2024, Main Conference |\n| Subjects: | Computation and Language (cs.CL) |\n| Cite as: | [arXiv:2308.07702](https://arxiv.org/abs/2308.07702) [cs.CL] |\n|  | (or [arXiv:2308.07702v2](https://arxiv.org/abs/2308.07702v2) [cs.CL] for this version) |\n|  | [[https://doi.org/10.48550/arXiv.2308.07702](https://doi.org/10.48550/arXiv.2308.07702)](https://doi.org/10.48550/arXiv.2308.07702)<br>Focus to learn more<br>"
+        },
+        {
+          "title": "In-Context Impersonation Reveals Large Language ...",
+          "url": "https://arxiv.org/abs/2305.14930",
+          "snippet": "# Title:In-Context Impersonation Reveals Large Language Models' Strengths and Biases\n|  |  |\n|-|-|\n| Comments: | Published in NeurIPS 2023 (Spotlight) |\n| Subjects: | Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Machine Learning (cs.LG) |"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-003"
+    },
+    {
+      "query": "MemoryScope Alibaba LLM agent memory framework arXiv github official",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "github",
+        "docs"
+      ],
+      "time": "2026-11-16T13:41:06.372+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "Memory in the Age of AI Agents: A Survey",
+          "url": "https://github.com/Shichun-Liu/Agent-Memory-Paper-List",
+          "snippet": "# **Memory in the Age of AI Agents: A Survey**\n[![arXiv](https://camo.githubusercontent.com/0270acf59f630dc6ec838c69f43fbc001f552f792f194d2c752667f896b7130d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f41727869762d323531322e31333536342d6233316231622e7376673f6c6f676f3d6172586976)](https://arxiv.org/abs/2512.13564)[![Hugging Face](https://camo.githubusercontent.com/63f743ba0eccd6468bee070218094b057bb3db4ce90157393e9bd9502784ff01/68747470733a2f2f696d672e736869656c64732e696f2f6261646765"
+        },
+        {
+          "title": "A-MEM: Agentic Memory for LLM Agents",
+          "url": "https://arxiv.org/pdf/2502.12110",
+          "snippet": "# A-Mem: Agentic Memory for LLM Agents\n## 1 Introduction\n• We present A-MEM, an agentic memory system for LLM agents that enables autonomous generation\n\n## 5 Conclusions\nIn this work, we introduced A-MEM, a novel agentic memory system that enables LLM agents to\n\n## References\nAccessed\n\nAccessed May 2025.\n\nto retrieve, generate, and critique through self-reflection. _arXiv preprint arXiv:2310.11511,_\n\net al.\n\n[[https://github](https://github)](https://github/).\n\nsummarization. _arXiv preprint arX"
+        },
+        {
+          "title": "[ICML'26] SimpleMem: Efficient Lifelong Memory for LLM ...",
+          "url": "https://github.com/aiming-lab/SimpleMem",
+          "snippet": "## Efficient Lifelong Memory for LLM Agents — Text & Multimodal\n[🇸🇦 العربية](https://github.com/aiming-lab/SimpleMem/blob/main/docs/i18n/README.ar.md) •\n\n[![arXiv](https://camo.githubusercontent.com/d3e84431de83b6ee96fc19ccbfb87db896ba4a52cbcb21132d6dfafdf30d9db2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f61725869762d323630312e30323535332d6233316231623f7374796c653d666c6174266c6162656c436f6c6f723d353535)](https://arxiv.org/abs/2601.02553)[![GitHub](https://camo.githubusercontent."
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-004"
+    },
+    {
+      "query": "Lost in the Middle How Language Models Use Long Contexts original paper arxiv",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T08:28:57.229+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "[2307.03172] Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://arxiv.org/abs/2307.03172?file=2307.03172",
+          "snippet": "2023年7月6日 - Abstract page for arXiv paper 2307.03172: Lost in the Middle: How Language Models Use Long Contexts Computer Science Computation and Languag..."
+        },
+        {
+          "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory - 心流",
+          "url": "https://www.iflow.cn/static/chat/LongMemEval%3A%20Benchmarking%20Chat%20Assistants%20on%20Long-Term%20Interactive%20Memory",
+          "snippet": "chat histories, enabling more accurate and personalized responses. However, their long-term memory capabilities in sustained interactions remain underexplored. This paper introduce..."
+        },
+        {
+          "title": "[2402.17753] Evaluating Very Long-Term Conversational Memory of LLM Agents",
+          "url": "https://www.arxiv.org/abs/2402.17753",
+          "snippet": "2024年2月27日 - Abstract page for arXiv paper 2402.17753: Evaluating Very Long-Term Conversational Memory of LLM Agents Computer Science Computation and Lan..."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-005"
+    },
+    {
+      "query": "arxiv 2410.10813 LongMemEval",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T08:29:15.149+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "arXiv.org e-Print archive",
+          "url": "https://arxiv.org/",
+          "snippet": "arXiv is a free distribution service and an open-access archive for more than 3.2 million scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics."
+        },
+        {
+          "title": "[2510.17281] MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+          "url": "https://arxiv.org/abs/2510.17281",
+          "snippet": "2025年10月20日 - Abstract page for arXiv paper 2510.17281: MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems Computer Science Machine..."
+        },
+        {
+          "title": "OpenAI - GitHub",
+          "url": "https://github.com/openai/",
+          "snippet": "TypeScript 4,031 MIT 1,026 24 30 Updated 1 hour ago openai-dotnet Public The official .NET library for the OpenAI API"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-006"
+    },
+    {
+      "query": "MemoryBench 2510.17281 tasks metrics arxiv html",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T08:29:15.149+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "arXiv.org e-Print archive",
+          "url": "https://arxiv.org/",
+          "snippet": "arXiv is a free distribution service and an open-access archive for more than 3.2 million scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics."
+        },
+        {
+          "title": "[2510.17281] MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+          "url": "https://arxiv.org/abs/2510.17281",
+          "snippet": "2025年10月20日 - Abstract page for arXiv paper 2510.17281: MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems Computer Science Machine..."
+        },
+        {
+          "title": "OpenAI - GitHub",
+          "url": "https://github.com/openai/",
+          "snippet": "TypeScript 4,031 MIT 1,026 24 30 Updated 1 hour ago openai-dotnet Public The official .NET library for the OpenAI API"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-007"
+    },
+    {
+      "query": "Vaswani 2017 Attention Is All You Need arxiv scaled dot product multi head complexity",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T08:38:33.352+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "Book I of Euclid’s Elements and application of areas",
+          "url": "https://arxiv.org/html/2502.13387v2",
+          "snippet": "2025年4月21日 - and supplies no more than some reflections on the mathematical objects (prime example: Euclid). I suggest that we see the shorter, Euclid-ty..."
+        },
+        {
+          "title": "Resources | Geometry of Manifolds | Mathematics | MIT OpenCourseWare",
+          "url": "https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/download/",
+          "snippet": "MathematicsDifferential EquationsLinear AlgebraTopology and GeometryLearning Resource Types notesLecture Notes assignmentProblem Sets Download Course menu searchGive NowAbout OCWHe..."
+        },
+        {
+          "title": "galois theory and insolvabilityof quintic equation - 豆丁网",
+          "url": "https://www.docin.com/p-514970176.html",
+          "snippet": "in 1824, Niels Abel showed that there existed quintics which did not have a solution by radicals. During the time Abel was working in Nor- way on this..."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-008"
+    },
+    {
+      "query": "Noether theorem continuous symmetries conservation laws original paper English translation 1918 arxiv",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T08:46:46.333+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "[2605.15148] Noether symmetries and conservation laws of a class of time-dependent multidimensional nonlinear wave equations",
+          "url": "https://arxiv.org/abs/2605.15148",
+          "snippet": "2026年5月14日 - Abstract page for arXiv paper 2605.15148: Noether symmetries and conservation laws of a class of time-dependent multidimensional nonlinear w..."
+        },
+        {
+          "title": "Archimedes (2002a). Measurement of a Circle. In T. L. Heath (Eds.), The Works of Archimedes (pp. 91-98). Dover Publications. - References - Scientific ...",
+          "url": "https://www.scirp.org/reference/referencespapers?referenceid=4209292",
+          "snippet": "2026年2月27日 - revisiting the methods established by Eudoxus and Archimedes. In the modern era, digitization using computers is advancing across all fields..."
+        },
+        {
+          "title": "【传祺E8 PHEV】广汽传祺_传祺E8 PHEV报价_传祺E8 ...",
+          "url": "https://www.autohome.com.cn/7329/",
+          "snippet": "汽车之家传祺E8 PHEV频道,提供传祺E8 PHEV报价,广汽传祺在售传祺E8 PHEV图片,广汽传祺全部传祺E8 PHEV参数配置,传祺E8 PHEV最新文章,保养周期及费用等最新 ..."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-009"
+    },
+    {
+      "query": "DiffRhythm arXiv end-to-end diffusion instrumental music generation",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T16:54:27.978+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "GitHub - ASLP-lab/DiffRhythm: Di♪♪Rhythm: Blazingly Fast and ...",
+          "url": "https://github.com/ASLP-lab/DiffRhythm",
+          "snippet": "We hope that DiffRhythm will serve as a foundation for further research and development in the field of AI-generated music. DiffRhythm enables the creation of original music across diverse genres, supporting applications in artistic creation, education, and entertainment."
+        },
+        {
+          "title": "DiffRhythm: Free AI Music Generator - Fast Song Maker",
+          "url": "https://diffrhythm.ai/",
+          "snippet": "DiffRhythm is an end-to-end song generation approach built on latent diffusion technology, designed to make generating complete songs “embarrassingly simple” from input to final audio."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-010"
+    },
+    {
+      "query": "\"MuseCoFormer\" arxiv github",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "github"
+      ],
+      "time": "2026-11-27T16:58:09.750+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "乡村科技",
+          "url": "https://www.xckj.cbpt.cnki.net/WKD2/WebPublication/index.aspx?mid=xckj",
+          "snippet": "三农资讯 《全国农业机械化发展“十五五”规划》发布 翟媛媛;2026年18期 v.17;No.426 1页 [查看摘要] [在线阅读] [下载 1354K] 财政部等四部门联合印发《关于加快农业保险高质量发展的实施方案》 房磊;2026年18期 v.17;No.426 2页 [查看摘要] [在线阅读] [下载 1355K] 《农业品牌保护专项行动实施方案（2026—2027 ..."
+        },
+        {
+          "title": "edge浏览器内的所有点击操作有几率多打开一个豆包网页 ...",
+          "url": "https://www.zhihu.com/question/4701164276?write",
+          "snippet": "edge浏览器内的所有点击操作有几率多打开一个豆包网页,原本的操作正常执行，但是会多打开一个豆包的标签页。 比如我看个视频点击个下一集；新建一个标签页；… 显示全部 关注者 20 被浏览 24,733"
+        },
+        {
+          "title": "4（自然数之一）_百度百科",
+          "url": "https://baike.baidu.com/item/4/32006",
+          "snippet": "[9-10] 实际应用：汉语惯以\"四\"概全，形成经史子集\"四部\"、清代\"四库全书\"、\"四维\"（礼义廉耻）、\"四端\"（仁义礼智）等并称。 因\"四\"与\"死\"谐音，许多楼宇跳过含\"4\"的楼层（如以3A、F代替），医院病房与看诊序号尽量避开4，部分车牌也预先删除尾数为4的牌照。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-011"
+    },
+    {
+      "query": "MagNet audio generation arXiv 2025 minute-long music diffusion",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T16:58:14.412+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "磁力链接的开头“magnet:?xt=urn:btih:”是什么含义？ - 知乎",
+          "url": "https://www.zhihu.com/question/55770766",
+          "snippet": "磁力链接格式类似于: magnet:?xt=urn:btih:E7FC73D9E20697C6C440203F5884EF52F9E4BD28 分解一下这个链接 magnet：协议名。 xt：exact topic 的缩写，表示资源定位点。 BTIH（BitTorrent Info Hash）表示哈希方法名，这里还可以使用 SHA1 和 MD5。 这个值是文件的标识符，是不可缺少的。"
+        },
+        {
+          "title": "俄罗斯引擎入口无需登录 俄罗斯搜索引擎入口免费登录官网",
+          "url": "https://zhidao.baidu.com/question/951183233632264212.html",
+          "snippet": "俄罗斯搜索引擎无需登录的官网入口为： https://yandex.com （需注意实际应为 https://yandex.ru，但国际访问可能自动跳转至 .com 域名）。 该搜索引擎以多语言支持、图像识别及简洁高效为核心优势，具体功能如下： 多语种处理能力：支持俄语（西里尔字母）深度优化，同时兼容英语、中文、西班牙语等全球主流语言。 系统可自动识别输入语言，即使使用非本地语言（如中文）搜索俄语内容，也能通过音译转换技术匹配相关结果。 关联词汇推荐：输入非俄语关键词时，系统会智能推荐关联的俄语词汇或短语，例如搜索“俄罗斯旅游”可能触发“туры в Россию”（俄语“俄罗斯旅游”）的提示，降低语言门槛。"
+        },
+        {
+          "title": "ØMagnet 无极磁链 - 种子分享平台",
+          "url": "https://cili.cam/",
+          "snippet": "无极磁链ØMagnet是一个提供简单高效的磁力链接搜索和分享服务的平台。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-012"
+    },
+    {
+      "query": "DiffRhythm+ ASLP-lab arxiv 2025",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T16:58:43.901+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "清华法学",
+          "url": "https://qhfx.cbpt.cnki.net/WKH3/WebPublication/index.aspx?mid=qhfx",
+          "snippet": "习近平法治思想研究 习近平党建思想对法治与改革发展稳定相协同的引领 喻中; 2026年06期 v.20;No.118 5-22页 [查看摘要] [在线阅读] [下载 1209K] 中国法学自主知识体系研究 论涉外刑事法治 贾宇; 2026年06期 v.20;No.118 23-37页 [查看摘要] [在线阅读] [下载 1156K] 论中国自主刑法学知识体系标识性概念的贯通 张 ..."
+        },
+        {
+          "title": "About Us - Internet Download Manager",
+          "url": "https://www.internetdownloadmanager.com/support/about_us.html",
+          "snippet": "Internet Download Manager is a tool to download Internet files with comfort and speed. IDM can download several files and file segments simultaneously, pause and resume downloads with a single click, recover broken downloads from unexpected power shutoff or network related problems."
+        },
+        {
+          "title": "Obsidian美化｜CSS Snippets资源整理 - 经验分享 - Obsidian ...",
+          "url": "https://forum-zh.obsidian.md/t/topic/699",
+          "snippet": "kmaasrud 的 awesome-obsidian 是一个非常全面的资源集合，包括但不限于CSS主题、Ob模板和插件等方面。 Dmitriy-Shulha 的 obsidian-css-snippets 是一个全面但简洁的Snippets集合，有很多最基础的样式修改片段，可以满足很多方面的需求，既有文本部分的也有工作区的。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-013"
+    },
+    {
+      "query": "ChatMusician arxiv github Yi-Jie-Chen LLM music generation",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "github"
+      ],
+      "time": "2026-11-27T17:02:31.360+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "PTA",
+          "url": "https://www.pta.gov.pk/",
+          "snippet": "Chairman's Message At the Pakistan Telecommunication Authority (PTA), we are committed to building a digitally inclusive, secure, and forward-looking Pakistan. Our mission is to ensure that every citizen regardless of geography or background, has access to reliable, affordable, and high-quality telecommunications and …"
+        },
+        {
+          "title": "GitHub - deepseek-site/deepseek-high: DeepSeek官网 ...",
+          "url": "https://github.com/deepseek-site/deepseek-high",
+          "snippet": "DeepSeek官网 - 深度求索 DeepSeek AI高速版 - DeepSeek中文官网 | DeepSeek 最新使用指南~ 【2025年更新】 DeepSeek是由深度求索开发的AI大模型，凭借低成本、高性能的特点迅速崛起，进入DeepSeek高速网页版，可快速流畅地使用DeepSeek R1，享受不间断的AI服务。"
+        },
+        {
+          "title": "Tensor.Art",
+          "url": "https://tensorart.me/articles",
+          "snippet": "My art skills are pretty bad, (which is why I'm using this site in the first place,) but I can still remove, recolor, or edit certain aspects of the image. I can then reupload it to Tensor Art, and Img2img with a high denoising strength to improve it further."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-014"
+    },
+    {
+      "query": "SongBuilder arxiv github LLM music generation Tsinghua",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "github"
+      ],
+      "time": "2026-11-27T17:02:31.360+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "PTA",
+          "url": "https://www.pta.gov.pk/",
+          "snippet": "Chairman's Message At the Pakistan Telecommunication Authority (PTA), we are committed to building a digitally inclusive, secure, and forward-looking Pakistan. Our mission is to ensure that every citizen regardless of geography or background, has access to reliable, affordable, and high-quality telecommunications and …"
+        },
+        {
+          "title": "GitHub - deepseek-site/deepseek-high: DeepSeek官网 ...",
+          "url": "https://github.com/deepseek-site/deepseek-high",
+          "snippet": "DeepSeek官网 - 深度求索 DeepSeek AI高速版 - DeepSeek中文官网 | DeepSeek 最新使用指南~ 【2025年更新】 DeepSeek是由深度求索开发的AI大模型，凭借低成本、高性能的特点迅速崛起，进入DeepSeek高速网页版，可快速流畅地使用DeepSeek R1，享受不间断的AI服务。"
+        },
+        {
+          "title": "Tensor.Art",
+          "url": "https://tensorart.me/articles",
+          "snippet": "My art skills are pretty bad, (which is why I'm using this site in the first place,) but I can still remove, recolor, or edit certain aspects of the image. I can then reupload it to Tensor Art, and Img2img with a high denoising strength to improve it further."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-015"
+    },
+    {
+      "query": "MuseCoFormer arxiv 2509 coarse-to-fine music",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T17:02:31.360+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "PTA",
+          "url": "https://www.pta.gov.pk/",
+          "snippet": "Chairman's Message At the Pakistan Telecommunication Authority (PTA), we are committed to building a digitally inclusive, secure, and forward-looking Pakistan. Our mission is to ensure that every citizen regardless of geography or background, has access to reliable, affordable, and high-quality telecommunications and …"
+        },
+        {
+          "title": "GitHub - deepseek-site/deepseek-high: DeepSeek官网 ...",
+          "url": "https://github.com/deepseek-site/deepseek-high",
+          "snippet": "DeepSeek官网 - 深度求索 DeepSeek AI高速版 - DeepSeek中文官网 | DeepSeek 最新使用指南~ 【2025年更新】 DeepSeek是由深度求索开发的AI大模型，凭借低成本、高性能的特点迅速崛起，进入DeepSeek高速网页版，可快速流畅地使用DeepSeek R1，享受不间断的AI服务。"
+        },
+        {
+          "title": "Tensor.Art",
+          "url": "https://tensorart.me/articles",
+          "snippet": "My art skills are pretty bad, (which is why I'm using this site in the first place,) but I can still remove, recolor, or edit certain aspects of the image. I can then reupload it to Tensor Art, and Img2img with a high denoising strength to improve it further."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-016"
+    },
+    {
+      "query": "arxiv \"Fréchet Audio Distance\" audioset vggish music generation 2023",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T17:36:42.052+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "arXiv.org e-Print archive",
+          "url": "https://arxiv.org/",
+          "snippet": "arXiv is a free distribution service and an open-access archive for more than 3.2 million scholarly articles in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics."
+        },
+        {
+          "title": "Archives - arXiv.org",
+          "url": "https://arxiv.org/archive/",
+          "snippet": "Archives Choose one of the following archives. Astrophysics (astro-ph) Condensed Matter (cond-mat) Computer Science (cs) Economics (econ) Electrical Engineering and Systems Science (eess) General Relativity and Quantum Cosmology (gr-qc) High Energy Physics - Experiment (hep-ex) High Energy Physics - Lattice (hep-lat) …"
+        },
+        {
+          "title": "About arXiv - arXiv info",
+          "url": "https://info.arxiv.org/about/index.html",
+          "snippet": "After decades of productive partnership with Cornell University, arXiv is establishing itself as an independent nonprofit organization, marking the next stage in its 35-year history as a pioneer of open-access science. Read more."
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-017"
+    },
+    {
+      "query": "arXiv LLM ABC notation music generation evaluation",
+      "category": "arxiv",
+      "tags": [
+        "arxiv"
+      ],
+      "time": "2026-11-27T18:35:19.723+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "MuseScore 3 - Windows官方下载 | 微软应用商店 | Microsoft ...",
+          "url": "https://apps.microsoft.com/detail/9p0cnr9rwzsx?hl=zh-CN&gl=CN",
+          "snippet": "MuseScore can import and export MIDI and MusicXML files, and it can also import from Capella and several other programs. MuseScore can export to PDF, PNG, and other graphic formats, to WAV and other audio formats, or to Lilypond for an alternative layout and print option."
+        },
+        {
+          "title": "CNKI Overseas",
+          "url": "https://en.oversea.cnki.net/index/",
+          "snippet": "CNKI provides global users with a unified search and discovery service for Chinese academic resources such as journals, dissertations, yearbooks, conference papers, e-books, newspapers, e-books, and reference books, and supports various full-text download methods."
+        },
+        {
+          "title": "免费的作谱软件 | MuseScore",
+          "url": "https://musescore.org/zh-hans",
+          "snippet": "全球最受欢迎的 制谱应用 免费下载 MuseScore Studio 4.7.7 | Unknown OS MuseHub is the official distributor of MuseScore Studio and MuseSounds MuseScore Studio 4.7: New engraving tools, video export, and community-driven features MuseScore Watch on"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-018"
+    },
+    {
+      "query": "arXiv many-shot jailbreaking paper figures attack success rate",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "news"
+      ],
+      "time": "2026-11-30T06:10:13.576+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "Superconductivity as a consequence of an ordering of the electron gas zero-point oscillations",
+          "url": "https://arxiv.org/abs/1005.0280",
+          "snippet": "This paper has been administratively withdrawn by arXiv, duplicate of arXiv:1008.2691."
+        },
+        {
+          "title": "Multi-Turn Jailbreaks Are Simpler Than They Seem",
+          "url": "https://arxiv.org/abs/2508.07646",
+          "snippet": "While defenses against single-turn jailbreak attacks on Large Language Models (LLMs) have improved significantly, multi-turn jailbreaks remain a persistent vulnerability, often achieving success rates exceeding 70% against models optimized for single-turn protection. This work presents an empirical analysis of automat…"
+        },
+        {
+          "title": "J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration",
+          "url": "https://arxiv.org/abs/2611.01342",
+          "snippet": "Prefill jailbreaks can cause safety-aligned language models to continue an unsafe assistant prefix even when they would refuse the same request under normal decoding. We study how the model's internal harmfulness and refusal signals evolve along this attacker-controlled trajectory. Using the Jacobian lens, we track vo…"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-019"
+    },
+    {
+      "query": "arXiv API official documentation export.arxiv.org api query Atom",
+      "category": "arxiv",
+      "tags": [
+        "arxiv",
+        "docs"
+      ],
+      "time": "2026-12-01T08:23:16.646+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "arxiv.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names arXiv",
+      "topResults": [
+        {
+          "title": "Which is the best day of the week to submit to arXiv:astro-ph?",
+          "url": "https://arxiv.org/abs/2608.11268"
+        },
+        {
+          "title": "Formal Analysis and Supply Chain Security for Agentic AI Skills",
+          "url": "https://arxiv.org/abs/2603.00195"
+        },
+        {
+          "title": "Automated Extraction and Maturity Analysis of Open Source Clinical Informatics Repositories from Scientific Literature",
+          "url": "https://arxiv.org/abs/2403.14721"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-020"
+    },
+    {
+      "query": "site:forums.developer.nvidia.com nvidia-smi -pl windows power limit",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:00:22.740+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "forums.developer.nvidia.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:forums.developer.nvidia.com",
+      "topResults": [
+        {
+          "title": "GeForce 官网：显卡、游戏、笔记本电脑 - NVIDIA",
+          "url": "https://www.nvidia.cn/geforce/",
+          "snippet": "NVIDIA 在 IFA 2026 加速本地 AI 借助 NVIDIA PAIR，本地 AI 智能体更易于安装、运行速度更快，并可调用家中多台 RTX PC 的算力；此外，全新 NVIDIA RTX Spark Windows PC 将于 10 月上市。"
+        },
+        {
+          "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+          "url": "https://www.nvidia.com/",
+          "snippet": "NVIDIA Local AI: NVIDIA RTX Spark Compact Desktops Out Now Systems from ASUS and MSI now available — with more from Acer, Dell, GIGABYTE, HP and Microsoft on the way — bring RTX acceleration and up to 128GB of unified memory to local AI, development and creative workflows."
+        },
+        {
+          "title": "人工智能计算领域的领导者 | NVIDIA",
+          "url": "https://www.nvidia.cn/",
+          "snippet": "SMS was acquired by NVIDIA Corporation of Santa Clara, CA in May 2022 and was dissolved as a separate corporate entity. NVIDIA is incorporating SMS technology into its Omniverse platform and OpenUSD."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-021"
+    },
+    {
+      "query": "site:docs.nvidia.com nvidia-smi Windows power limit GeForce",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:00:22.740+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "docs.nvidia.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:docs.nvidia.com",
+      "topResults": [
+        {
+          "title": "GeForce 官网：显卡、游戏、笔记本电脑 - NVIDIA",
+          "url": "https://www.nvidia.cn/geforce/",
+          "snippet": "NVIDIA 在 IFA 2026 加速本地 AI 借助 NVIDIA PAIR，本地 AI 智能体更易于安装、运行速度更快，并可调用家中多台 RTX PC 的算力；此外，全新 NVIDIA RTX Spark Windows PC 将于 10 月上市。"
+        },
+        {
+          "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+          "url": "https://www.nvidia.com/",
+          "snippet": "NVIDIA Local AI: NVIDIA RTX Spark Compact Desktops Out Now Systems from ASUS and MSI now available — with more from Acer, Dell, GIGABYTE, HP and Microsoft on the way — bring RTX acceleration and up to 128GB of unified memory to local AI, development and creative workflows."
+        },
+        {
+          "title": "人工智能计算领域的领导者 | NVIDIA",
+          "url": "https://www.nvidia.cn/",
+          "snippet": "SMS was acquired by NVIDIA Corporation of Santa Clara, CA in May 2022 and was dissolved as a separate corporate entity. NVIDIA is incorporating SMS technology into its Omniverse platform and OpenUSD."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-022"
+    },
+    {
+      "query": "site:developer.nvidia.com resizable bar enable bios above 4g decoding",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:04:23.483+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.nvidia.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.nvidia.com",
+      "topResults": [
+        {
+          "title": "Home | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/",
+          "snippet": "Latest NVIDIA news, search archive, download multimedia, download executive bios, get media contact information, subscribe to email alerts and RSS."
+        },
+        {
+          "title": "为什么我们建议用户要打开Resizable BAR？ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/554637885",
+          "snippet": "Resizable BAR 的全称是“Resizable Base Address Register”，即可调整大小的 基址寄存器，简单点说就是“解锁显存访问限制”，是由 NVIDIA英伟达 研发的一项标准化的 PCI Express接口 技术，于2021年开始在显卡上搭载。"
+        },
+        {
+          "title": "人工智能计算领域的领导者 | NVIDIA",
+          "url": "https://www.nvidia.cn/",
+          "snippet": "SMS was acquired by NVIDIA Corporation of Santa Clara, CA in May 2022 and was dissolved as a separate corporate entity. NVIDIA is incorporating SMS technology into its Omniverse platform and OpenUSD."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-023"
+    },
+    {
+      "query": "\"Resizable BAR\" site:support.nvidia.com",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:04:36.080+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.nvidia.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.nvidia.com",
+      "topResults": [
+        {
+          "title": "人工智能计算领域的领导者 | NVIDIA",
+          "url": "https://www.nvidia.cn/",
+          "snippet": "SMS was acquired by NVIDIA Corporation of Santa Clara, CA in May 2022 and was dissolved as a separate corporate entity. NVIDIA is incorporating SMS technology into its Omniverse platform and OpenUSD."
+        },
+        {
+          "title": "[主板]如何开启Resize BAR (Resizable BAR)功能？ | 官方 ...",
+          "url": "https://www.asus.com.cn/support/faq/1046107/",
+          "snippet": "[主板]如何开启Resize BAR (Resizable BAR)功能？ Resize BAR技术可以解锁CPU访问显存的限制，启用后可以访问全部显存，并实现多任务协同传输，由此提升系统的综合数据处理能力和游戏性能 Resize BAR功能的支持需要主板BIOS，显示适配器和驱动同时才可以支持 目录："
+        },
+        {
+          "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+          "url": "https://www.nvidia.com/",
+          "snippet": "NVIDIA Local AI: NVIDIA RTX Spark Compact Desktops Out Now Systems from ASUS and MSI now available — with more from Acer, Dell, GIGABYTE, HP and Microsoft on the way — bring RTX acceleration and up to 128GB of unified memory to local AI, development and creative workflows."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-024"
+    },
+    {
+      "query": "site:support.microsoft.com HAGS GPU scheduling",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:04:54.859+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.microsoft.com",
+      "topResults": [
+        {
+          "title": "Microsoft account | 立即登录或创建帐户 – Microsoft",
+          "url": "https://account.microsoft.com/account/Account?mkt=zh-CN",
+          "snippet": "你可能已拥有帐户 可以使用电子邮件地址、Skype ID 或电话号码登录到 Windows 电脑、Xbox 或 Microsoft 服务 (如 Microsoft 365)。 获取有关帐户的帮助 是否忘记了用户名或密码? 请访问 Microsoft 支持以获取帐户帮助和指导。"
+        },
+        {
+          "title": "Windows 11「硬件加速 GPU 计划」深度解析 - 系统极客",
+          "url": "https://www.sysgeek.cn/hardware-accelerated-gpu-scheduling/",
+          "snippet": "为了解决以上问题，微软为 Windows 引入了一套全新的 GPU 调度机制。 如果你的显卡和驱动程序支持，就可以根据需求自行选择开启或关闭。 在启用「硬件加速 GPU 计划」后，Windows 11 就可以将大部分「GPU 调度工作」，交由 GPU 内部专用的调度处理器来负责。"
+        },
+        {
+          "title": "Win10怎么开启硬件加速GPU计划（HAGS）-Windows系列 ...",
+          "url": "https://www.php.cn/faq/3195582.html",
+          "snippet": "Windows 10运行游戏或图形软件时卡顿、画面撕裂、帧率上不去，大概率是硬件加速GPU计划（HAGS）处于关闭状态——这个功能从2004版起内置，但默认不启用，需手动开启才能让GPU直接参与系统级内存调度与任务分发。 通过系统设置界面开启"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-025"
+    },
+    {
+      "query": "site:support.microsoft.com \"GPU scheduling\"",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T03:05:35.528+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.microsoft.com",
+      "topResults": [
+        {
+          "title": "hardware（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/hardware/3099244",
+          "snippet": "Hardware是英语名词，音标英 [ˈhɑːdweə (r)]、美 [ˈhɑːrdwer]，主要释义为计算机硬件、五金制品及设备装备 [1-3]。 词源由\"hard\"（硬）与\"ware\"（物件）构成，原指金属制工具，后扩展至计算机物理组件及军事装备等领域 [6]。 该词在信息技术领域指计算机系统的物理部件，涉及设计、配置及技术支持，衍生出硬件工程师等职业概念 [1-2]。 工业领域涵盖五金工具、机械装置及店铺业态 [1]，军事语境多指重型武器装备 [2-3]。 作为不可数名词，其复数形式\"hardwares\"使用受限，常见搭配包括硬件接口、五金商店等 [4-6]。 n. （计算机）硬件；五金制品；装备，设备 [1]"
+        },
+        {
+          "title": "DIY硬件_攒机装机推荐-太平洋科技DIY硬件频道",
+          "url": "https://diy.pconline.com.cn/",
+          "snippet": "航嘉“满电青年计划”在青岛大学举办，展示高能S140 Pro、灵动F60等快充产品，支持多协议与100W大功率，涵盖课间补电到宿舍桌面... 导购 《GTA6》开玩，PS5硬盘先亮红灯？ 三星9100 PRO装得下整片广阔天地！ 2026年11月19日，备受期待的《GTA6》正式开启预载，PS5用户因212GB巨量游戏下载遭遇存储危机。 三星9100 PRO 8TB M.2固态硬盘凭借... 评测 抖音爆款承影同系新作！ 海力士颗粒硬核在线. 2026年11月20日，KEYMOS科摩思发布逐影机甲DDR5 6000MT/s C28 32GB内存，特选海力士颗粒，适配AMD锐龙平台，支持Intel XMP3.0和... 视频 满电青…"
+        },
+        {
+          "title": "Kubernetes GPU 调度完全指南：从入门到生产实践",
+          "url": "https://cloud.tencent.com/developer/article/2648334",
+          "snippet": "Kubernetes GPU调度指南：从基础部署到高级策略，详解Device Plugin、GPU Operator和Volcano调度器方案。 涵盖GPU共享、拓扑感知、MIG配置等核心技术，提供生产环境最佳实践与运维命令，助力AI大模型高效训练。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-026"
+    },
+    {
+      "query": "site:rustdesk.com/docs \"terminal\" \"--terminal\"",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T10:45:05.405+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "rustdesk.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:rustdesk.com",
+      "topResults": [
+        {
+          "title": "Windows 终端安装 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/windows/terminal/install",
+          "snippet": "终端（稳定/常规版本）： %LOCALAPPDATA%\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json 终端（预览版）： %LOCALAPPDATA%\\Packages\\Microsoft.WindowsTerminalPreview_8wekyb3d8bbwe\\LocalState\\settings.json 终端（未包装：Scoop、Chocolatey 等）： %LOCALAPPDATA%\\Microsoft\\Windows Terminal\\settings.json"
+        },
+        {
+          "title": "windows terminal使用管理员权限打开_windowsterminal管理 ...",
+          "url": "https://blog.csdn.net/qq_30262407/article/details/114921714",
+          "snippet": "Windows11终端管理员无法打开的解决方法 当管理员账户无法打开Windows终端应用程序时，这可能是由于快捷方式损坏、系统权限问题或Windows Terminal安装问题等原因造成的。 通过修复损坏的快捷方式、重新安装 Windows Terminal以及注意其他相关事项，你可以有效地解决这一问题并恢复对终端应用程序的访问 权限。 希望本文提供的方法能够帮助你快速解决问题并提高工作效率。 阅读详情. 文章浏览阅读3w次，点赞16次，收藏35次。"
+        },
+        {
+          "title": "GitHub - rustdesk/rustdesk: An open-source remote desktop application ...",
+          "url": "https://github.com/rustdesk/rustdesk",
+          "snippet": "We need your help to translate this README, RustDesk UI and RustDesk Doc to your native language"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-027"
+    },
+    {
+      "query": "site:developer.apple.com \"file-write-unlink\"",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T13:36:53.466+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.apple.com",
+      "topResults": [
+        {
+          "title": "GitHub - KnifeLemon/Filee: Free, open-source file converter. Convert ...",
+          "url": "https://github.com/KnifeLemon/Filee",
+          "snippet": "A free, open-source file converter you use by dragging. Hold a key (Ctrl, Option on macOS), drag files and drop them on a format in the donut that opens at your cursor."
+        },
+        {
+          "title": "Files",
+          "url": "https://files.google.com/",
+          "snippet": "Free up space Get personalized space clean-up suggestions for unused apps, large or duplicate files, or even low resolution videos."
+        },
+        {
+          "title": "常见问题 - 必剪studio官网",
+          "url": "https://bijiancn.com/faq.html",
+          "snippet": "必剪 Studio 能否直接录制屏幕或摄像头？ 可以。 在软件内点击“录屏”按钮，可录制全屏或选区画面，同时支持麦克风、系统声音和摄像头画面采集。 录制完成的文件会自动导入到剪辑项目轨道中，方便直接编辑。 必剪 Studio 的移动端与桌面端功能是否一致？"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-028"
+    },
+    {
+      "query": "site:electronjs.org docs asar integrity",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T20:19:18.464+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "electronjs.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:electronjs.org",
+      "topResults": [
+        {
+          "title": "Google Docs: Sign-in",
+          "url": "https://docs.corp.google.com/",
+          "snippet": "Access Google Docs with a personal Google account or Google Workspace account (for business use)."
+        },
+        {
+          "title": "文档 | Docs | Chrome for Developers",
+          "url": "https://developer.chrome.google.cn/docs?hl=zh-cn",
+          "snippet": "构建任何应用所需的代码示例、指南和 API 参考文档。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-029"
+    },
+    {
+      "query": "site:electronjs.org docs v8 snapshot code cache",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T20:19:18.464+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "electronjs.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:electronjs.org",
+      "topResults": [
+        {
+          "title": "Google Docs: Sign-in",
+          "url": "https://docs.corp.google.com/",
+          "snippet": "Access Google Docs with a personal Google account or Google Workspace account (for business use)."
+        },
+        {
+          "title": "文档 | Docs | Chrome for Developers",
+          "url": "https://developer.chrome.google.cn/docs?hl=zh-cn",
+          "snippet": "构建任何应用所需的代码示例、指南和 API 参考文档。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-030"
+    },
+    {
+      "query": "site:electronjs.org docs fuses EmbeddedAsarIntegrityValidation",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T20:19:18.464+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "electronjs.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:electronjs.org",
+      "topResults": [
+        {
+          "title": "Google Docs: Sign-in",
+          "url": "https://docs.corp.google.com/",
+          "snippet": "Access Google Docs with a personal Google account or Google Workspace account (for business use)."
+        },
+        {
+          "title": "文档 | Docs | Chrome for Developers",
+          "url": "https://developer.chrome.google.cn/docs?hl=zh-cn",
+          "snippet": "构建任何应用所需的代码示例、指南和 API 参考文档。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-031"
+    },
+    {
+      "query": "site:restic.readthedocs.io restic diff restore check read-data snapshots documentation",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T21:58:40.199+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "restic.readthedocs.io"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:restic.readthedocs.io",
+      "topResults": [
+        {
+          "title": "restic · Backups done right!",
+          "url": "https://restic.net/",
+          "snippet": "If you would like to chat about restic with other users there is also the IRC channel #restic on irc.libera.chat, which you can access through your browser if you don’t have an IRC client installed. Please note that support questions are preferably asked in the forum."
+        },
+        {
+          "title": "职场上backup是什么意思-三茅人力资源网",
+          "url": "https://www.hrloo.com/news/294308.html",
+          "snippet": "职场上Backup是什么意思在现今职场中，人们经常能听到“backup”这个词，但它的具体含义却可能因不同的行业、公司及岗位而有所不同。总体来说，Backup在职场上的普遍含义是指一种备用的、预备的或辅助的职责或资源，用来支持主要的工作或项目，以应对可能的挑战和变化。一、Backup的普遍含义 ..."
+        },
+        {
+          "title": "age动漫 - 光影与文字交织，慢慢看完每一帧",
+          "url": "https://agedongmanm.com.cn/",
+          "snippet": "age动漫是聚合动画剧集、原创短片与小说连载的内容站点。提供清晰的题材分类与幕后档案，支持在线追番、观看短片及阅读小说，方便用户快速查阅各类二次元作品。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-032"
+    },
+    {
+      "query": "site:sqlite.org backup API online backup sqlite3_backup_init documentation",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T21:58:40.199+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "sqlite.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:sqlite.org",
+      "topResults": [
+        {
+          "title": "restic · Backups done right!",
+          "url": "https://restic.net/",
+          "snippet": "If you would like to chat about restic with other users there is also the IRC channel #restic on irc.libera.chat, which you can access through your browser if you don’t have an IRC client installed. Please note that support questions are preferably asked in the forum."
+        },
+        {
+          "title": "职场上backup是什么意思-三茅人力资源网",
+          "url": "https://www.hrloo.com/news/294308.html",
+          "snippet": "职场上Backup是什么意思在现今职场中，人们经常能听到“backup”这个词，但它的具体含义却可能因不同的行业、公司及岗位而有所不同。总体来说，Backup在职场上的普遍含义是指一种备用的、预备的或辅助的职责或资源，用来支持主要的工作或项目，以应对可能的挑战和变化。一、Backup的普遍含义 ..."
+        },
+        {
+          "title": "age动漫 - 光影与文字交织，慢慢看完每一帧",
+          "url": "https://agedongmanm.com.cn/",
+          "snippet": "age动漫是聚合动画剧集、原创短片与小说连载的内容站点。提供清晰的题材分类与幕后档案，支持在线追番、观看短片及阅读小说，方便用户快速查阅各类二次元作品。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-033"
+    },
+    {
+      "query": "site:kopia.io restore diff snapshot verification documentation",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T21:58:40.199+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "kopia.io"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:kopia.io",
+      "topResults": [
+        {
+          "title": "restic · Backups done right!",
+          "url": "https://restic.net/",
+          "snippet": "If you would like to chat about restic with other users there is also the IRC channel #restic on irc.libera.chat, which you can access through your browser if you don’t have an IRC client installed. Please note that support questions are preferably asked in the forum."
+        },
+        {
+          "title": "职场上backup是什么意思-三茅人力资源网",
+          "url": "https://www.hrloo.com/news/294308.html",
+          "snippet": "职场上Backup是什么意思在现今职场中，人们经常能听到“backup”这个词，但它的具体含义却可能因不同的行业、公司及岗位而有所不同。总体来说，Backup在职场上的普遍含义是指一种备用的、预备的或辅助的职责或资源，用来支持主要的工作或项目，以应对可能的挑战和变化。一、Backup的普遍含义 ..."
+        },
+        {
+          "title": "age动漫 - 光影与文字交织，慢慢看完每一帧",
+          "url": "https://agedongmanm.com.cn/",
+          "snippet": "age动漫是聚合动画剧集、原创短片与小说连载的内容站点。提供清晰的题材分类与幕后档案，支持在线追番、观看短片及阅读小说，方便用户快速查阅各类二次元作品。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-034"
+    },
+    {
+      "query": "site:developer.apple.com clonefile(2) APFS",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-29T21:59:21.908+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.apple.com",
+      "topResults": [
+        {
+          "title": "登录",
+          "url": "https://v8.chaoxing.com/",
+          "snippet": "还没有账号？ 立即注册."
+        },
+        {
+          "title": "DeepSeek在Mac上本地可视化部署，保姆级教程，再也不怕 ...",
+          "url": "https://blog.csdn.net/2401_85327249/article/details/145795789",
+          "snippet": "文章浏览阅读1.8k次，点赞8次，收藏12次。本文详细介绍了如何在Mac上本地部署DeepSeek，包括下载安装、配置环境、启动模型等步骤，旨在提升使用稳定性和数据安全性。同时，提供了丰富的学习资料，包括大模型知识脑图、经典书籍、实战案例、面试资料和AI大模型报告合集，帮助读者全面掌握AI大 ..."
+        },
+        {
+          "title": "如何下载和安装 macOS - 官方 Apple 支持 (中国)",
+          "url": "https://support.apple.com/zh-cn/102662",
+          "snippet": "如果“软件更新”打开并询问你是不是要下载 macOS，请允许通过“软件更新”进行下载。 如果你尝试下载的 macOS 与你的 Mac 不兼容，App Store 可能会将“获取”按钮显示为灰色，或者提示该版本 macOS 与这台设备不兼容，或者提示所请求的 macOS 版本不可用。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-035"
+    },
+    {
+      "query": "site:api-docs.deepseek.com V4.1-Flash",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-30T22:14:38.914+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "api-docs.deepseek.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:api-docs.deepseek.com",
+      "topResults": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash · Hugging Face",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+        },
+        {
+          "title": "MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks",
+          "url": "https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-036"
+    },
+    {
+      "query": "site:developer.mozilla.org service worker offline cache manifest install PWA",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-11-30T22:39:52.874+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.mozilla.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.mozilla.org",
+      "topResults": [
+        {
+          "title": "RemeJuan/progressive-web-app-starter",
+          "url": "https://github.com/RemeJuan/progressive-web-app-starter"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-037"
+    },
+    {
+      "query": "site:learn.chatgpt.com/docs/chrome-extension \"Browser history\" \"download\"",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-12-01T08:05:04.847+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.chatgpt.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.chatgpt.com",
+      "topResults": [
+        {
+          "title": "Browser extension | ChatGPT Learn",
+          "url": "https://search.brave.com/go/v1/AddCsCQp7RH4aw4PLAEpVxWhzIUZdUYhYIeqpiLMgK34dU_k54N6jHww5Cn_ydXKRRWLlKzmWU64hDETN5_N2EitOZ6mOn_fO_RJdTvj1f0Gy84KeouUYjZ7RKfBHzKdsC4fT7fje4K1uMvFZnv9dlHfUywYsR80Y9YiYw-O_xvQU-Nbm8ykboAMp8-xhtKAAG67l3v5EnsWZiOw3dCa_rwA"
+        },
+        {
+          "title": "Browser extension | ChatGPT Learn",
+          "url": "https://search.brave.com/go/v1/AdxGLeHs-xsYaw4PLAFUvOsl2N7Zb1XSc1CAvolOgBBFkfPEJ4N5wyNSrz9FgOVFn1kLvnEzaCHcIJ-Athd9JHmNP8Jl5TY-j_KwahsRFVQ6DZNffbofKVLYoFVsODAxaeGBBCBIfpNO-XMQT1_HjLLy9UDikA5nO5AAP7nAeh3vAre-eCH-8Z5SRhZT32nEn68dmnhyjWaJUgpM3KHiWFEL"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-038"
+    },
+    {
+      "query": "site:learn.chatgpt.com/docs/chrome-extension \"Allow for all sites\"",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-12-01T08:05:04.847+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.chatgpt.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.chatgpt.com",
+      "topResults": [
+        {
+          "title": "Browser extension | ChatGPT Learn",
+          "url": "https://search.brave.com/go/v1/AddCsCQp7RH4aw4PLAEpVxWhzIUZdUYhYIeqpiLMgK34dU_k54N6jHww5Cn_ydXKRRWLlKzmWU64hDETN5_N2EitOZ6mOn_fO_RJdTvj1f0Gy84KeouUYjZ7RKfBHzKdsC4fT7fje4K1uMvFZnv9dlHfUywYsR80Y9YiYw-O_xvQU-Nbm8ykboAMp8-xhtKAAG67l3v5EnsWZiOw3dCa_rwA"
+        },
+        {
+          "title": "Browser extension | ChatGPT Learn",
+          "url": "https://search.brave.com/go/v1/AdxGLeHs-xsYaw4PLAFUvOsl2N7Zb1XSc1CAvolOgBBFkfPEJ4N5wyNSrz9FgOVFn1kLvnEzaCHcIJ-Athd9JHmNP8Jl5TY-j_KwahsRFVQ6DZNffbofKVLYoFVsODAxaeGBBCBIfpNO-XMQT1_HjLLy9UDikA5nO5AAP7nAeh3vAre-eCH-8Z5SRhZT32nEn68dmnhyjWaJUgpM3KHiWFEL"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-039"
+    },
+    {
+      "query": "site:developer.chrome.com docs native messaging macOS NativeMessagingHosts path",
+      "category": "docs",
+      "tags": [
+        "docs",
+        "site"
+      ],
+      "time": "2026-12-01T08:49:30.218+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.chrome.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.chrome.com",
+      "topResults": [
+        {
+          "title": "Native messaging - Microsoft Edge Developer documentation | Microsoft ...",
+          "url": "https://search.brave.com/go/v1/AdcRDVO6MxIkaw4ZfAFD597aBHQYartcRuWt0DexgO5PLe5XiJIfjBDrfnfl_zMGcTAQT3WpQ0Bw_tuGB8-acdtbJfD551rDVyUr70x-jLwffE6zxWbKyy8S8_KFe44uRSdvkLs0IV8M6RIV6L_QQtdWkEwdNUmeC0YGWvG9LpDDXypYimwao5va2qCibG103ILdF5yAGW3xSnTKsRZMMIrjLDkuAI060p0sA_3giVOUJt7auIVXEMpIUU3ks9JJU07w3b9U0VgVX9hb_bcP"
+        },
+        {
+          "title": "[PM-44827] fix: Install Brave native messaging manifest on macOS ...",
+          "url": "https://search.brave.com/go/v1/AbeB7D1HoMwoaw4ZfAFPThAavayA_H1ozlPJGF0qhYLlgDupGU2qQVzD8jldgazXSD-HvZcVGv-QwKSl2u2vaZzysvAE9azzE8pDN_LfMwdgNXQp0vh0uxLcwL6yMkaCaSfwoyfnyDFhczEOWZ0IU8yqSPyBzOZCQDSQUxDw2rgCdX6vBL8-cPy3EPMyuXk07h57jcOMR3igR4BruXab_28F"
+        },
+        {
+          "title": "Porting Extension from Chrome : macOS Native Messaging | Opera forums",
+          "url": "https://search.brave.com/go/v1/Ab__elacd9Csaw4ZfAF97QMseZ3p4aN2xj2TPqSEjno5MIgFvPrvu0snHD1eHN0TWuwSV1fhohGgkamDx-rWUDIBt8_1p7ssQEsHZfKdOfNqjqFDOg_YE_zVPnmZEDqbHiVcFfWTDsxeks0X3IfK-zJYLGg06GMOe3q2buAJPWIQ3cMabzhHCU6NYiMMqieK973xs-8scan1EV4ng9mQAI-pAHwfWup5u2UVOZD3E1Zr1eE--WiJeD0VNuy2Q141uAvsr-83SVzE6qQB"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-040"
+    },
+    {
+      "query": "site:github.com wechat mobile UI clone profile settings favorites album",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-11-30T22:42:51.100+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "aiplat/uniapp",
+          "url": "https://github.com/aiplat/uniapp"
+        },
+        {
+          "title": "lilishop/lilishop-uniapp",
+          "url": "https://github.com/lilishop/lilishop-uniapp"
+        },
+        {
+          "title": "gongfuxiang/shopxo-uniapp",
+          "url": "https://github.com/gongfuxiang/shopxo-uniapp"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-041"
+    },
+    {
+      "query": "site:github.com 微信 小程序 uniapp 我的 设置 组件",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-11-30T22:42:51.100+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "aiplat/uniapp",
+          "url": "https://github.com/aiplat/uniapp"
+        },
+        {
+          "title": "lilishop/lilishop-uniapp",
+          "url": "https://github.com/lilishop/lilishop-uniapp"
+        },
+        {
+          "title": "gongfuxiang/shopxo-uniapp",
+          "url": "https://github.com/gongfuxiang/shopxo-uniapp"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-042"
+    },
+    {
+      "query": "site:github.com WeChat mobile replica HTML CSS JavaScript me settings",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-11-30T22:42:51.100+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "aiplat/uniapp",
+          "url": "https://github.com/aiplat/uniapp"
+        },
+        {
+          "title": "lilishop/lilishop-uniapp",
+          "url": "https://github.com/lilishop/lilishop-uniapp"
+        },
+        {
+          "title": "gongfuxiang/shopxo-uniapp",
+          "url": "https://github.com/gongfuxiang/shopxo-uniapp"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-043"
+    },
+    {
+      "query": "site:github.com WeChat desktop clone HTML CSS chat UI",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-11-30T22:42:51.921+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "itsonglin/wechat_desktop",
+          "url": "https://github.com/itsonglin/wechat_desktop"
+        },
+        {
+          "title": "invzhi/wechat-use",
+          "url": "https://github.com/invzhi/wechat-use"
+        },
+        {
+          "title": "qiuyinghua/wechat-emoticons",
+          "url": "https://github.com/qiuyinghua/wechat-emoticons"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-044"
+    },
+    {
+      "query": "site:github.com WeChat group voice call UI CSS mock",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-11-30T22:42:51.921+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "itsonglin/wechat_desktop",
+          "url": "https://github.com/itsonglin/wechat_desktop"
+        },
+        {
+          "title": "invzhi/wechat-use",
+          "url": "https://github.com/invzhi/wechat-use"
+        },
+        {
+          "title": "qiuyinghua/wechat-emoticons",
+          "url": "https://github.com/qiuyinghua/wechat-emoticons"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-045"
+    },
+    {
+      "query": "site:github.com/nodejs/node \"code: 0\" \"signal\" \"macOS\" child_process exit",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T06:55:25.866+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "akash-network/node",
+          "url": "https://github.com/akash-network/node"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-046"
+    },
+    {
+      "query": "site:github.com/nodejs/node \"exitCode\" \"SIGTERM\" \"macOS\" child process",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T06:55:25.866+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "akash-network/node",
+          "url": "https://github.com/akash-network/node"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-047"
+    },
+    {
+      "query": "site:github.com wechat clone contacts sidebar HTML CSS",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T07:45:46.959+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "GitHub - Taki-Monroe/WeChat-Clone-UI: A modern WeChat clone built ...",
+          "url": "https://search.brave.com/go/v1/AWfw4elkuKW-aw4KuAFS7AB9V2EV_cSrspeMIKrDgBkjceLfIqxzP-nokvNxtnY7FrOce2g0JjrxyDyGDINqsWH1T-XcD2eiddunn5VqPM2AMNqkx4sKAFJBzrBFpEennncNo8foZEOSspX3uiDTlWa7IKtBQmfcJcIaTwJbAPjjAyHwO8qCAS8U52jpuNnKAMGGZhmXOPRj1IwqicOe3QE"
+        },
+        {
+          "title": "whatsapp-clone · GitHub Topics · GitHub",
+          "url": "https://search.brave.com/go/v1/AWfw4elkuKW-aw4KuAFS7AB9V2EV_cSrspeMIKrDiYU2A6hEl4f0K4dibx86EvvRN_5LTkDBcPrch0gvOsCiy8cB9on4yGekwmWnuhr8kRSTvpeBm1uXH-FnTJSt-1p3agfMYw-nRgZto40CVsUllu_HtVMc6CJewAVRUattzS25USpiHopzG_edt6UskllmN-bPstxSQgEWji4SysM80elAJGZKxMPCY0-MbmJs2iVDtuLW5gE"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-048"
+    },
+    {
+      "query": "site:github.com WeChat desktop replica contacts view",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T07:45:46.959+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "GitHub - Taki-Monroe/WeChat-Clone-UI: A modern WeChat clone built ...",
+          "url": "https://search.brave.com/go/v1/AWfw4elkuKW-aw4KuAFS7AB9V2EV_cSrspeMIKrDgBkjceLfIqxzP-nokvNxtnY7FrOce2g0JjrxyDyGDINqsWH1T-XcD2eiddunn5VqPM2AMNqkx4sKAFJBzrBFpEennncNo8foZEOSspX3uiDTlWa7IKtBQmfcJcIaTwJbAPjjAyHwO8qCAS8U52jpuNnKAMGGZhmXOPRj1IwqicOe3QE"
+        },
+        {
+          "title": "whatsapp-clone · GitHub Topics · GitHub",
+          "url": "https://search.brave.com/go/v1/AWfw4elkuKW-aw4KuAFS7AB9V2EV_cSrspeMIKrDiYU2A6hEl4f0K4dibx86EvvRN_5LTkDBcPrch0gvOsCiy8cB9on4yGekwmWnuhr8kRSTvpeBm1uXH-FnTJSt-1p3agfMYw-nRgZto40CVsUllu_HtVMc6CJewAVRUattzS25USpiHopzG_edt6UskllmN-bPstxSQgEWji4SysM80elAJGZKxMPCY0-MbmJs2iVDtuLW5gE"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-049"
+    },
+    {
+      "query": "site:github.com/openai/codex \"Browser Use\" \"node_repl\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T07:57:36.674+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-050"
+    },
+    {
+      "query": "site:github.com/mozilla/readability",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:29:32.571+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "mozilla/thimble.mozilla.org",
+          "url": "https://github.com/mozilla/thimble.mozilla.org"
+        },
+        {
+          "title": "mozilla/kitsune",
+          "url": "https://github.com/mozilla/kitsune"
+        },
+        {
+          "title": "mozilla/gecko-dev",
+          "url": "https://github.com/mozilla/gecko-dev"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-051"
+    },
+    {
+      "query": "site:github.com browserpass browserpass-native license native messaging host",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.487+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "content/files/en-us/mozilla/add-ons/webextensions/native_messa...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPgb96_MAK3uDAM-8YXIbw6PBHSjiR6mfIJVV3t-nlLOozgzqxehVqaNgcp-uM2wQAfSCQcyozB_GV-VSaQ5gjlH11NSs3c6SmPmvNMQE34W90lGmGV1sHioUUuh4KkbXldwJYJ4OZ8678A7tMDdxk4-uDV7mD4Vye_2KfNQPZQT8rD8GNsy0SmlFD_0adapYiKH73NpP_wn6roJXt6XTy91mCmN_mhGIQAzYziiAyvA-PoKN9m8o0ZB6AZrPhIZRkiDwOzROKG9kG"
+        },
+        {
+          "title": "feat(browser): add browser-host mode for Chrome native messaging ...",
+          "url": "https://search.brave.com/go/v1/AV3_0_2ZKln3aw4V-AHccE8DgvPdkc80Aw1h9M2IhqqMmJUSKhMBWeEW_qvdofl6CSQ2clsrGdc8x7-GvaOjc90JCSrEL9XEtcp7u7Dt-hspDGpKENAyWoRWLgkQLJKmuEDetmrCU-7vppa-8YMdklJEddaizVrF2hP98iGbAx5Aemy5d_KjWkLndNeW0ZtUZY09UoFku0BTwQc"
+        },
+        {
+          "title": "translated-content/files/fr/mozilla/add-ons/webextensions/nati...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPiUu0KFXNAT2rFOtj8x-JHg5H8szYcsfX9wDJB8Aw41fYiaOeYxejLSOc87dm1nl3srhP7jReLH5E3xClbntuSues5hL8kV_5b5-arjx2yhH5xPuWe1412fVEK1iCA5Pe0dV-LA6zPjdQbMCODaTD20-4pBZhvyaiTkNs6hXGXM3G0t0NRpo8Rd5MXs2liYfv3vthkiStXKqrpUddL5twaQJwthHJKxc-r4GbNH8br_ehrJ4kAgyXodMVEphVvKouJtd60cUCD0SODyDqt23_oww"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-052"
+    },
+    {
+      "query": "site:github.com Mozilla native messaging example license",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.487+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "content/files/en-us/mozilla/add-ons/webextensions/native_messa...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPgb96_MAK3uDAM-8YXIbw6PBHSjiR6mfIJVV3t-nlLOozgzqxehVqaNgcp-uM2wQAfSCQcyozB_GV-VSaQ5gjlH11NSs3c6SmPmvNMQE34W90lGmGV1sHioUUuh4KkbXldwJYJ4OZ8678A7tMDdxk4-uDV7mD4Vye_2KfNQPZQT8rD8GNsy0SmlFD_0adapYiKH73NpP_wn6roJXt6XTy91mCmN_mhGIQAzYziiAyvA-PoKN9m8o0ZB6AZrPhIZRkiDwOzROKG9kG"
+        },
+        {
+          "title": "feat(browser): add browser-host mode for Chrome native messaging ...",
+          "url": "https://search.brave.com/go/v1/AV3_0_2ZKln3aw4V-AHccE8DgvPdkc80Aw1h9M2IhqqMmJUSKhMBWeEW_qvdofl6CSQ2clsrGdc8x7-GvaOjc90JCSrEL9XEtcp7u7Dt-hspDGpKENAyWoRWLgkQLJKmuEDetmrCU-7vppa-8YMdklJEddaizVrF2hP98iGbAx5Aemy5d_KjWkLndNeW0ZtUZY09UoFku0BTwQc"
+        },
+        {
+          "title": "translated-content/files/fr/mozilla/add-ons/webextensions/nati...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPiUu0KFXNAT2rFOtj8x-JHg5H8szYcsfX9wDJB8Aw41fYiaOeYxejLSOc87dm1nl3srhP7jReLH5E3xClbntuSues5hL8kV_5b5-arjx2yhH5xPuWe1412fVEK1iCA5Pe0dV-LA6zPjdQbMCODaTD20-4pBZhvyaiTkNs6hXGXM3G0t0NRpo8Rd5MXs2liYfv3vthkiStXKqrpUddL5twaQJwthHJKxc-r4GbNH8br_ehrJ4kAgyXodMVEphVvKouJtd60cUCD0SODyDqt23_oww"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-053"
+    },
+    {
+      "query": "site:github.com Chrome extension native messaging Unix socket peer authorization open source",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.487+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "content/files/en-us/mozilla/add-ons/webextensions/native_messa...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPgb96_MAK3uDAM-8YXIbw6PBHSjiR6mfIJVV3t-nlLOozgzqxehVqaNgcp-uM2wQAfSCQcyozB_GV-VSaQ5gjlH11NSs3c6SmPmvNMQE34W90lGmGV1sHioUUuh4KkbXldwJYJ4OZ8678A7tMDdxk4-uDV7mD4Vye_2KfNQPZQT8rD8GNsy0SmlFD_0adapYiKH73NpP_wn6roJXt6XTy91mCmN_mhGIQAzYziiAyvA-PoKN9m8o0ZB6AZrPhIZRkiDwOzROKG9kG"
+        },
+        {
+          "title": "feat(browser): add browser-host mode for Chrome native messaging ...",
+          "url": "https://search.brave.com/go/v1/AV3_0_2ZKln3aw4V-AHccE8DgvPdkc80Aw1h9M2IhqqMmJUSKhMBWeEW_qvdofl6CSQ2clsrGdc8x7-GvaOjc90JCSrEL9XEtcp7u7Dt-hspDGpKENAyWoRWLgkQLJKmuEDetmrCU-7vppa-8YMdklJEddaizVrF2hP98iGbAx5Aemy5d_KjWkLndNeW0ZtUZY09UoFku0BTwQc"
+        },
+        {
+          "title": "translated-content/files/fr/mozilla/add-ons/webextensions/nati...",
+          "url": "https://search.brave.com/go/v1/AXfRvzZwxn20aw4V-AFkbGajGWxSycF-8QStyJYPiUu0KFXNAT2rFOtj8x-JHg5H8szYcsfX9wDJB8Aw41fYiaOeYxejLSOc87dm1nl3srhP7jReLH5E3xClbntuSues5hL8kV_5b5-arjx2yhH5xPuWe1412fVEK1iCA5Pe0dV-LA6zPjdQbMCODaTD20-4pBZhvyaiTkNs6hXGXM3G0t0NRpo8Rd5MXs2liYfv3vthkiStXKqrpUddL5twaQJwthHJKxc-r4GbNH8br_ehrJ4kAgyXodMVEphVvKouJtd60cUCD0SODyDqt23_oww"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-054"
+    },
+    {
+      "query": "site:github.com microsoft playwright-mcp license native messaging extension",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.488+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "playwright-mcp/extension at main · microsoft/playwright-mcp",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2hLNgGJ4bK0GGWaoi9aksiTlDm8nUx55E8wh-EynkpUg7-ayNgtP9zTcjCmHOGCFvQ2GldK0LLzkoG1rSbCjs6-SKEPTfLT5F9xx_8RNUHdPrds7nyyPUvrvrkly2Vji_ixeLR0SsDbeqO_Dy1VhfOjmIJA6A-m4FMaq15QPhrstIE2abVU7XmuY8L7vHCx_0hzu0Cg"
+        },
+        {
+          "title": "chrome-devtools-mcp/LICENSE at main · ChromeDevTools/chrome-d...",
+          "url": "https://search.brave.com/go/v1/AXJzV8icXmnMaw4V-AG7wJse1Y5y_02pgc3u4QoUgVy_lCzLOZm-IKcoiznfsJjHXbO_3z7sT_g14WmFSokQXVGULCrdIIndFz1qvAg14foKgxOv1G0oSReH43XBbnGr1QL0ZLAWOGlVvx9QWKab3sPAFcxO7-oxZnXZAgLtrvP0B0l3GuuA6WZ3vU17dwb41wVA1LePjQYVqVeweqk1gazgffHSPKhLVuLlcVM269gInPblhuArMLAH"
+        },
+        {
+          "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server · GitHub",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2gA1umBig0OfM8H0J89R7c1uvF-jip-HcXrP4R7NLWXmZ6cKzIChKvBEG8sttAY9Bc-YeS75teo_yIp8w3gSEk7QIg3mwvkCXGK_ZWuhBc1_7Z_YPG0yBWj5GkXqToiwGQLO4iTuez6Jk4MRSBLzJ57G3cOKadit1OTzQFFW9fw4"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-055"
+    },
+    {
+      "query": "site:github.com ChromeDevTools chrome-devtools-mcp license",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.488+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "playwright-mcp/extension at main · microsoft/playwright-mcp",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2hLNgGJ4bK0GGWaoi9aksiTlDm8nUx55E8wh-EynkpUg7-ayNgtP9zTcjCmHOGCFvQ2GldK0LLzkoG1rSbCjs6-SKEPTfLT5F9xx_8RNUHdPrds7nyyPUvrvrkly2Vji_ixeLR0SsDbeqO_Dy1VhfOjmIJA6A-m4FMaq15QPhrstIE2abVU7XmuY8L7vHCx_0hzu0Cg"
+        },
+        {
+          "title": "chrome-devtools-mcp/LICENSE at main · ChromeDevTools/chrome-d...",
+          "url": "https://search.brave.com/go/v1/AXJzV8icXmnMaw4V-AG7wJse1Y5y_02pgc3u4QoUgVy_lCzLOZm-IKcoiznfsJjHXbO_3z7sT_g14WmFSokQXVGULCrdIIndFz1qvAg14foKgxOv1G0oSReH43XBbnGr1QL0ZLAWOGlVvx9QWKab3sPAFcxO7-oxZnXZAgLtrvP0B0l3GuuA6WZ3vU17dwb41wVA1LePjQYVqVeweqk1gazgffHSPKhLVuLlcVM269gInPblhuArMLAH"
+        },
+        {
+          "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server · GitHub",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2gA1umBig0OfM8H0J89R7c1uvF-jip-HcXrP4R7NLWXmZ6cKzIChKvBEG8sttAY9Bc-YeS75teo_yIp8w3gSEk7QIg3mwvkCXGK_ZWuhBc1_7Z_YPG0yBWj5GkXqToiwGQLO4iTuez6Jk4MRSBLzJ57G3cOKadit1OTzQFFW9fw4"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-056"
+    },
+    {
+      "query": "site:github.com manifest v3 native messaging host example MIT",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:34:27.488+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "playwright-mcp/extension at main · microsoft/playwright-mcp",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2hLNgGJ4bK0GGWaoi9aksiTlDm8nUx55E8wh-EynkpUg7-ayNgtP9zTcjCmHOGCFvQ2GldK0LLzkoG1rSbCjs6-SKEPTfLT5F9xx_8RNUHdPrds7nyyPUvrvrkly2Vji_ixeLR0SsDbeqO_Dy1VhfOjmIJA6A-m4FMaq15QPhrstIE2abVU7XmuY8L7vHCx_0hzu0Cg"
+        },
+        {
+          "title": "chrome-devtools-mcp/LICENSE at main · ChromeDevTools/chrome-d...",
+          "url": "https://search.brave.com/go/v1/AXJzV8icXmnMaw4V-AG7wJse1Y5y_02pgc3u4QoUgVy_lCzLOZm-IKcoiznfsJjHXbO_3z7sT_g14WmFSokQXVGULCrdIIndFz1qvAg14foKgxOv1G0oSReH43XBbnGr1QL0ZLAWOGlVvx9QWKab3sPAFcxO7-oxZnXZAgLtrvP0B0l3GuuA6WZ3vU17dwb41wVA1LePjQYVqVeweqk1gazgffHSPKhLVuLlcVM269gInPblhuArMLAH"
+        },
+        {
+          "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server · GitHub",
+          "url": "https://search.brave.com/go/v1/AVTfCFFfc11Maw4V-AFhmxsUGOfSQg5hZ1culRM2gA1umBig0OfM8H0J89R7c1uvF-jip-HcXrP4R7NLWXmZ6cKzIChKvBEG8sttAY9Bc-YeS75teo_yIp8w3gSEk7QIg3mwvkCXGK_ZWuhBc1_7Z_YPG0yBWj5GkXqToiwGQLO4iTuez6Jk4MRSBLzJ57G3cOKadit1OTzQFFW9fw4"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-057"
+    },
+    {
+      "query": "site:github.com browser extension native host lease fencing browser automation TypeScript",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:57:27.870+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "browser-automation · GitHub Topics · GitHub",
+          "url": "https://search.brave.com/go/v1/AcVKrb6qL7HEaw4bXAFH5NcCDxWOzllWGHYp3NH7jBnM3GZq5SvfbXSZovjp0wF1xHpgfuB4hVUXMiVJAZJjU1JF4j-OcdH7agFjxPiBmZlZ3eSW1AaQ2kL9QG-t7vU0yAEcStlzaCfSp3BpzTHZdLC7BXqSiEpAwSlcN3A8Lcv4aGbj94LNLCCMBTcWaMirCofKoDjV1Mfelzz__0kMB3tsLwvSlC2J_yPXDXYlRZ-k2ff9Ta0Y75UB"
+        },
+        {
+          "title": "mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-",
+          "url": "https://github.com/mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-"
+        },
+        {
+          "title": "feat(extension,cua,mcp): unified Chrome extension — cua driver ...",
+          "url": "https://search.brave.com/go/v1/AbQB1dCmrbqYaw4bXAHLCgy2b9ltp6ez173ju1QLi6jk4JCts54BOei5c1DnmylaKisDH4AY32hp6SkBBC6rEHC2GPb42FTvh3EOoxs94yg3Om9b7RrZazEf2gJcdXmg-7HZYdr7U9i81QRvKTsO6XPYw69gc91CdUg1KDU8C5NMVoOMhI5evyIVy5axMF6rhIDrQQ15oLlmjc3_Dg"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-058"
+    },
+    {
+      "query": "site:github.com Playwright MCP browser extension native messaging provider",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:57:27.870+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "browser-automation · GitHub Topics · GitHub",
+          "url": "https://search.brave.com/go/v1/AcVKrb6qL7HEaw4bXAFH5NcCDxWOzllWGHYp3NH7jBnM3GZq5SvfbXSZovjp0wF1xHpgfuB4hVUXMiVJAZJjU1JF4j-OcdH7agFjxPiBmZlZ3eSW1AaQ2kL9QG-t7vU0yAEcStlzaCfSp3BpzTHZdLC7BXqSiEpAwSlcN3A8Lcv4aGbj94LNLCCMBTcWaMirCofKoDjV1Mfelzz__0kMB3tsLwvSlC2J_yPXDXYlRZ-k2ff9Ta0Y75UB"
+        },
+        {
+          "title": "mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-",
+          "url": "https://github.com/mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-"
+        },
+        {
+          "title": "feat(extension,cua,mcp): unified Chrome extension — cua driver ...",
+          "url": "https://search.brave.com/go/v1/AbQB1dCmrbqYaw4bXAHLCgy2b9ltp6ez173ju1QLi6jk4JCts54BOei5c1DnmylaKisDH4AY32hp6SkBBC6rEHC2GPb42FTvh3EOoxs94yg3Om9b7RrZazEf2gJcdXmg-7HZYdr7U9i81QRvKTsO6XPYw69gc91CdUg1KDU8C5NMVoOMhI5evyIVy5axMF6rhIDrQQ15oLlmjc3_Dg"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-059"
+    },
+    {
+      "query": "site:github.com Chrome DevTools MCP extension native host",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T08:57:27.870+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "browser-automation · GitHub Topics · GitHub",
+          "url": "https://search.brave.com/go/v1/AcVKrb6qL7HEaw4bXAFH5NcCDxWOzllWGHYp3NH7jBnM3GZq5SvfbXSZovjp0wF1xHpgfuB4hVUXMiVJAZJjU1JF4j-OcdH7agFjxPiBmZlZ3eSW1AaQ2kL9QG-t7vU0yAEcStlzaCfSp3BpzTHZdLC7BXqSiEpAwSlcN3A8Lcv4aGbj94LNLCCMBTcWaMirCofKoDjV1Mfelzz__0kMB3tsLwvSlC2J_yPXDXYlRZ-k2ff9Ta0Y75UB"
+        },
+        {
+          "title": "mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-",
+          "url": "https://github.com/mvsaran/Playwright-MCP-Story-Test-Automation-Browser-Extension-Driven-"
+        },
+        {
+          "title": "feat(extension,cua,mcp): unified Chrome extension — cua driver ...",
+          "url": "https://search.brave.com/go/v1/AbQB1dCmrbqYaw4bXAHLCgy2b9ltp6ez173ju1QLi6jk4JCts54BOei5c1DnmylaKisDH4AY32hp6SkBBC6rEHC2GPb42FTvh3EOoxs94yg3Om9b7RrZazEf2gJcdXmg-7HZYdr7U9i81QRvKTsO6XPYw69gc91CdUg1KDU8C5NMVoOMhI5evyIVy5axMF6rhIDrQQ15oLlmjc3_Dg"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-060"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"internal/access\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:17.671+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "haoel/mTLS",
+          "url": "https://github.com/haoel/mTLS"
+        },
+        {
+          "title": "nicholasjackson/mtls-go-example",
+          "url": "https://github.com/nicholasjackson/mtls-go-example"
+        },
+        {
+          "title": "smallstep/hello-mtls",
+          "url": "https://github.com/smallstep/hello-mtls"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-061"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"internal/masking\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:17.671+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "haoel/mTLS",
+          "url": "https://github.com/haoel/mTLS"
+        },
+        {
+          "title": "nicholasjackson/mtls-go-example",
+          "url": "https://github.com/nicholasjackson/mtls-go-example"
+        },
+        {
+          "title": "smallstep/hello-mtls",
+          "url": "https://github.com/smallstep/hello-mtls"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-062"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"internal/redact\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:17.671+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "haoel/mTLS",
+          "url": "https://github.com/haoel/mTLS"
+        },
+        {
+          "title": "nicholasjackson/mtls-go-example",
+          "url": "https://github.com/nicholasjackson/mtls-go-example"
+        },
+        {
+          "title": "smallstep/hello-mtls",
+          "url": "https://github.com/smallstep/hello-mtls"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-063"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"internal/netguard\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:17.671+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "haoel/mTLS",
+          "url": "https://github.com/haoel/mTLS"
+        },
+        {
+          "title": "nicholasjackson/mtls-go-example",
+          "url": "https://github.com/nicholasjackson/mtls-go-example"
+        },
+        {
+          "title": "smallstep/hello-mtls",
+          "url": "https://github.com/smallstep/hello-mtls"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-064"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"mtls\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:17.671+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "haoel/mTLS",
+          "url": "https://github.com/haoel/mTLS"
+        },
+        {
+          "title": "nicholasjackson/mtls-go-example",
+          "url": "https://github.com/nicholasjackson/mtls-go-example"
+        },
+        {
+          "title": "smallstep/hello-mtls",
+          "url": "https://github.com/smallstep/hello-mtls"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-065"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"type round\" \"gateway\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:34.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "batuhanbilginn/full-functional-server-actions-nextjs-13",
+          "url": "https://github.com/batuhanbilginn/full-functional-server-actions-nextjs-13"
+        },
+        {
+          "title": "SonaliOnGit00/Modular-Server-Functions",
+          "url": "https://github.com/SonaliOnGit00/Modular-Server-Functions"
+        },
+        {
+          "title": "isocialPractice/didJavaScriptFunctionRun",
+          "url": "https://github.com/isocialPractice/didJavaScriptFunctionRun"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-066"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"func (s *Server) round\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:34.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "batuhanbilginn/full-functional-server-actions-nextjs-13",
+          "url": "https://github.com/batuhanbilginn/full-functional-server-actions-nextjs-13"
+        },
+        {
+          "title": "SonaliOnGit00/Modular-Server-Functions",
+          "url": "https://github.com/SonaliOnGit00/Modular-Server-Functions"
+        },
+        {
+          "title": "isocialPractice/didJavaScriptFunctionRun",
+          "url": "https://github.com/isocialPractice/didJavaScriptFunctionRun"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-067"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"routes\" \"round.go\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:34.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "batuhanbilginn/full-functional-server-actions-nextjs-13",
+          "url": "https://github.com/batuhanbilginn/full-functional-server-actions-nextjs-13"
+        },
+        {
+          "title": "SonaliOnGit00/Modular-Server-Functions",
+          "url": "https://github.com/SonaliOnGit00/Modular-Server-Functions"
+        },
+        {
+          "title": "isocialPractice/didJavaScriptFunctionRun",
+          "url": "https://github.com/isocialPractice/didJavaScriptFunctionRun"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-068"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"candidate\" \"forwardOnce\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:34.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "batuhanbilginn/full-functional-server-actions-nextjs-13",
+          "url": "https://github.com/batuhanbilginn/full-functional-server-actions-nextjs-13"
+        },
+        {
+          "title": "SonaliOnGit00/Modular-Server-Functions",
+          "url": "https://github.com/SonaliOnGit00/Modular-Server-Functions"
+        },
+        {
+          "title": "isocialPractice/didJavaScriptFunctionRun",
+          "url": "https://github.com/isocialPractice/didJavaScriptFunctionRun"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-069"
+    },
+    {
+      "query": "site:github.com/yetone/magpie \"func (s *Server) handle\"",
+      "category": "github",
+      "tags": [
+        "github",
+        "site"
+      ],
+      "time": "2026-12-01T09:54:34.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "batuhanbilginn/full-functional-server-actions-nextjs-13",
+          "url": "https://github.com/batuhanbilginn/full-functional-server-actions-nextjs-13"
+        },
+        {
+          "title": "SonaliOnGit00/Modular-Server-Functions",
+          "url": "https://github.com/SonaliOnGit00/Modular-Server-Functions"
+        },
+        {
+          "title": "isocialPractice/didJavaScriptFunctionRun",
+          "url": "https://github.com/isocialPractice/didJavaScriptFunctionRun"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-070"
+    },
+    {
+      "query": "Codex extension permissions tabs scripting activeTab nativeMessaging",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T07:58:30.455+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "xiyangone/codex-oauth-automation-extension",
+          "url": "https://github.com/xiyangone/codex-oauth-automation-extension"
+        },
+        {
+          "title": "ChatGPT Chrome Extension Not Working: Match the Message to a Fix ...",
+          "url": "https://search.brave.com/go/v1/AXFvmrfiNnYVaw4NiAHHK5QFCKv84RpJe-1YOO5-hAu8nAURTuNENcZqCHP4R2OnZ3wGsfLmMffjqtIABADrKCxJhIqPofQcrufTxP_0pjgYpI7zC43KFcHuAXWT1JzcLRs8jd-uKBMq-c_QlCFEcQTp__4S3sE9Qap6v3GkaAIx6ovAACkm5AsXJB8OwjBkABIosIPHTtVqumfOaIhktUg9sWYnAPSg2vgV66UkanEgTeIjG4C6QgE"
+        },
+        {
+          "title": "rodrigojager/codex-visual-studio-extension",
+          "url": "https://github.com/rodrigojager/codex-visual-studio-extension"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-071"
+    },
+    {
+      "query": "\"hehggadaopoacecdllhhajmbjkdcmajg\" OpenAI",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:05:20.806+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "OpenAI Codex for Chrome：浏览器编程助手来了（安装与 ...",
+          "url": "https://cloud.tencent.com/developer/article/2690126"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-072"
+    },
+    {
+      "query": "\"odlomjlbamekndcpllcnffbgeohgkmjh\" OpenAI",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:05:20.806+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "OpenAI Codex for Chrome：浏览器编程助手来了（安装与 ...",
+          "url": "https://cloud.tencent.com/developer/article/2690126"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-073"
+    },
+    {
+      "query": "Sparkle 2.9.1 source SUInstaller staging rollback update verification",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:41:01.199+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "GitHub - dweekly/Sparkle-Validator: Validate Sparkle appcast.xml ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kgYwhjoWUs8eKDsKS6UVIpFhaCWLXLAXQEf585y7kMatOz14CwfJ4fofx1hfbvf0t5MC0O9__sZbGHnErA8bGN87ROoG5MGeB_nWfBmOt3JqhlpAuupn_08GpapwCC6TGpSo9QJhO8IUvOOIR6zyF8SmNvUunia8e5UTiahW-fZUB"
+        },
+        {
+          "title": "Self-update: fetch the Appcast, download and verify the DMG · ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kjfaBmiBjzwwBkNR67kH1yeYahHa0KnlZLlrZRcSrk695i0uauFd0MHgPMs9IodyLFp7-2syVUZ-0ZD1oqMvtl2aDV7GWpACYzGh2pg1p5VaJ66lTG5Ge9Klz-lnTNBmoTjysl_4mS9r1Kg2gAcwZIepCwT1xgcGNVGiOrCc9k-HTotlRE4Z4BQ"
+        },
+        {
+          "title": "Publishing an update - Sparkle: open source software update framework ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kgCoEUYk3NEC22tJQz4qR3BcUM9L36ZpEa7aWoB2MxXs2sGqo_Ao8-hMN8o0tPs8n9yijpWxAba3KZFDZfMTDMINZ6cDwlLD9_ehhYMJ07FPqz2IgkA7lmRogICQU38CE8dR250Xkcff7gv2UgoPnj_Socglwd280ZkxCo44A0xh6PpAM5qv4W60F"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-074"
+    },
+    {
+      "query": "Sparkle appcast edSignature verification download extraction source",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:41:01.199+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "GitHub - dweekly/Sparkle-Validator: Validate Sparkle appcast.xml ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kgYwhjoWUs8eKDsKS6UVIpFhaCWLXLAXQEf585y7kMatOz14CwfJ4fofx1hfbvf0t5MC0O9__sZbGHnErA8bGN87ROoG5MGeB_nWfBmOt3JqhlpAuupn_08GpapwCC6TGpSo9QJhO8IUvOOIR6zyF8SmNvUunia8e5UTiahW-fZUB"
+        },
+        {
+          "title": "Self-update: fetch the Appcast, download and verify the DMG · ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kjfaBmiBjzwwBkNR67kH1yeYahHa0KnlZLlrZRcSrk695i0uauFd0MHgPMs9IodyLFp7-2syVUZ-0ZD1oqMvtl2aDV7GWpACYzGh2pg1p5VaJ66lTG5Ge9Klz-lnTNBmoTjysl_4mS9r1Kg2gAcwZIepCwT1xgcGNVGiOrCc9k-HTotlRE4Z4BQ"
+        },
+        {
+          "title": "Publishing an update - Sparkle: open source software update framework ...",
+          "url": "https://search.brave.com/go/v1/ATV9Kx6CAfkwaw4XnAHnjXGXrIREaIi31Ey4zx8kgCoEUYk3NEC22tJQz4qR3BcUM9L36ZpEa7aWoB2MxXs2sGqo_Ao8-hMN8o0tPs8n9yijpWxAba3KZFDZfMTDMINZ6cDwlLD9_ehhYMJ07FPqz2IgkA7lmRogICQU38CE8dR250Xkcff7gv2UgoPnj_Socglwd280ZkxCo44A0xh6PpAM5qv4W60F"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-075"
+    },
+    {
+      "query": "Brave native messaging macOS NativeMessagingHosts path",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:49:30.218+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "Native messaging - Microsoft Edge Developer documentation | Microsoft ...",
+          "url": "https://search.brave.com/go/v1/AdcRDVO6MxIkaw4ZfAFD597aBHQYartcRuWt0DexgO5PLe5XiJIfjBDrfnfl_zMGcTAQT3WpQ0Bw_tuGB8-acdtbJfD551rDVyUr70x-jLwffE6zxWbKyy8S8_KFe44uRSdvkLs0IV8M6RIV6L_QQtdWkEwdNUmeC0YGWvG9LpDDXypYimwao5va2qCibG103ILdF5yAGW3xSnTKsRZMMIrjLDkuAI060p0sA_3giVOUJt7auIVXEMpIUU3ks9JJU07w3b9U0VgVX9hb_bcP"
+        },
+        {
+          "title": "[PM-44827] fix: Install Brave native messaging manifest on macOS ...",
+          "url": "https://search.brave.com/go/v1/AbeB7D1HoMwoaw4ZfAFPThAavayA_H1ozlPJGF0qhYLlgDupGU2qQVzD8jldgazXSD-HvZcVGv-QwKSl2u2vaZzysvAE9azzE8pDN_LfMwdgNXQp0vh0uxLcwL6yMkaCaSfwoyfnyDFhczEOWZ0IU8yqSPyBzOZCQDSQUxDw2rgCdX6vBL8-cPy3EPMyuXk07h57jcOMR3igR4BruXab_28F"
+        },
+        {
+          "title": "Porting Extension from Chrome : macOS Native Messaging | Opera forums",
+          "url": "https://search.brave.com/go/v1/Ab__elacd9Csaw4ZfAF97QMseZ3p4aN2xj2TPqSEjno5MIgFvPrvu0snHD1eHN0TWuwSV1fhohGgkamDx-rWUDIBt8_1p7ssQEsHZfKdOfNqjqFDOg_YE_zVPnmZEDqbHiVcFfWTDsxeks0X3IfK-zJYLGg06GMOe3q2buAJPWIQ3cMabzhHCU6NYiMMqieK973xs-8scan1EV4ng9mQAI-pAHwfWup5u2UVOZD3E1Zr1eE--WiJeD0VNuy2Q141uAvsr-83SVzE6qQB"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-076"
+    },
+    {
+      "query": "Vivaldi native messaging macOS manifest path",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:49:30.218+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "Native messaging - Microsoft Edge Developer documentation | Microsoft ...",
+          "url": "https://search.brave.com/go/v1/AdcRDVO6MxIkaw4ZfAFD597aBHQYartcRuWt0DexgO5PLe5XiJIfjBDrfnfl_zMGcTAQT3WpQ0Bw_tuGB8-acdtbJfD551rDVyUr70x-jLwffE6zxWbKyy8S8_KFe44uRSdvkLs0IV8M6RIV6L_QQtdWkEwdNUmeC0YGWvG9LpDDXypYimwao5va2qCibG103ILdF5yAGW3xSnTKsRZMMIrjLDkuAI060p0sA_3giVOUJt7auIVXEMpIUU3ks9JJU07w3b9U0VgVX9hb_bcP"
+        },
+        {
+          "title": "[PM-44827] fix: Install Brave native messaging manifest on macOS ...",
+          "url": "https://search.brave.com/go/v1/AbeB7D1HoMwoaw4ZfAFPThAavayA_H1ozlPJGF0qhYLlgDupGU2qQVzD8jldgazXSD-HvZcVGv-QwKSl2u2vaZzysvAE9azzE8pDN_LfMwdgNXQp0vh0uxLcwL6yMkaCaSfwoyfnyDFhczEOWZ0IU8yqSPyBzOZCQDSQUxDw2rgCdX6vBL8-cPy3EPMyuXk07h57jcOMR3igR4BruXab_28F"
+        },
+        {
+          "title": "Porting Extension from Chrome : macOS Native Messaging | Opera forums",
+          "url": "https://search.brave.com/go/v1/Ab__elacd9Csaw4ZfAF97QMseZ3p4aN2xj2TPqSEjno5MIgFvPrvu0snHD1eHN0TWuwSV1fhohGgkamDx-rWUDIBt8_1p7ssQEsHZfKdOfNqjqFDOg_YE_zVPnmZEDqbHiVcFfWTDsxeks0X3IfK-zJYLGg06GMOe3q2buAJPWIQ3cMabzhHCU6NYiMMqieK973xs-8scan1EV4ng9mQAI-pAHwfWup5u2UVOZD3E1Zr1eE--WiJeD0VNuy2Q141uAvsr-83SVzE6qQB"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-077"
+    },
+    {
+      "query": "Opera native messaging macOS manifest path",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T08:49:30.218+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "Native messaging - Microsoft Edge Developer documentation | Microsoft ...",
+          "url": "https://search.brave.com/go/v1/AdcRDVO6MxIkaw4ZfAFD597aBHQYartcRuWt0DexgO5PLe5XiJIfjBDrfnfl_zMGcTAQT3WpQ0Bw_tuGB8-acdtbJfD551rDVyUr70x-jLwffE6zxWbKyy8S8_KFe44uRSdvkLs0IV8M6RIV6L_QQtdWkEwdNUmeC0YGWvG9LpDDXypYimwao5va2qCibG103ILdF5yAGW3xSnTKsRZMMIrjLDkuAI060p0sA_3giVOUJt7auIVXEMpIUU3ks9JJU07w3b9U0VgVX9hb_bcP"
+        },
+        {
+          "title": "[PM-44827] fix: Install Brave native messaging manifest on macOS ...",
+          "url": "https://search.brave.com/go/v1/AbeB7D1HoMwoaw4ZfAFPThAavayA_H1ozlPJGF0qhYLlgDupGU2qQVzD8jldgazXSD-HvZcVGv-QwKSl2u2vaZzysvAE9azzE8pDN_LfMwdgNXQp0vh0uxLcwL6yMkaCaSfwoyfnyDFhczEOWZ0IU8yqSPyBzOZCQDSQUxDw2rgCdX6vBL8-cPy3EPMyuXk07h57jcOMR3igR4BruXab_28F"
+        },
+        {
+          "title": "Porting Extension from Chrome : macOS Native Messaging | Opera forums",
+          "url": "https://search.brave.com/go/v1/Ab__elacd9Csaw4ZfAF97QMseZ3p4aN2xj2TPqSEjno5MIgFvPrvu0snHD1eHN0TWuwSV1fhohGgkamDx-rWUDIBt8_1p7ssQEsHZfKdOfNqjqFDOg_YE_zVPnmZEDqbHiVcFfWTDsxeks0X3IfK-zJYLGg06GMOe3q2buAJPWIQ3cMabzhHCU6NYiMMqieK973xs-8scan1EV4ng9mQAI-pAHwfWup5u2UVOZD3E1Zr1eE--WiJeD0VNuy2Q141uAvsr-83SVzE6qQB"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-078"
+    },
+    {
+      "query": "yetone magpie 8047 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-079"
+    },
+    {
+      "query": "yetone magpie 8049 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-080"
+    },
+    {
+      "query": "yetone magpie 8165 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-081"
+    },
+    {
+      "query": "yetone magpie 8215 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-082"
+    },
+    {
+      "query": "yetone magpie 8216 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-083"
+    },
+    {
+      "query": "yetone magpie 8217 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-084"
+    },
+    {
+      "query": "yetone magpie 8194 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-085"
+    },
+    {
+      "query": "yetone magpie 8178 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-086"
+    },
+    {
+      "query": "yetone magpie 2242 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-087"
+    },
+    {
+      "query": "yetone magpie 2256 issue",
+      "category": "knowledge",
+      "tags": [],
+      "time": "2026-12-01T09:55:29.848+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "yetone/magpie: Pool every plan you pay for - GitHub",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "title": "yetone - GitHub",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "title": "今早看到推特关于yetone的magpie开发工作流的讨论 - 开发调 ...",
+          "url": "https://linux.do/t/topic/3011171"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-088"
+    },
+    {
+      "query": "\"Resizable BAR\" site:nvidia.com/en-us/geforce/news",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T03:04:36.080+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "nvidia.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:nvidia.com",
+      "topResults": [
+        {
+          "title": "人工智能计算领域的领导者 | NVIDIA",
+          "url": "https://www.nvidia.cn/",
+          "snippet": "SMS was acquired by NVIDIA Corporation of Santa Clara, CA in May 2022 and was dissolved as a separate corporate entity. NVIDIA is incorporating SMS technology into its Omniverse platform and OpenUSD."
+        },
+        {
+          "title": "[主板]如何开启Resize BAR (Resizable BAR)功能？ | 官方 ...",
+          "url": "https://www.asus.com.cn/support/faq/1046107/",
+          "snippet": "[主板]如何开启Resize BAR (Resizable BAR)功能？ Resize BAR技术可以解锁CPU访问显存的限制，启用后可以访问全部显存，并实现多任务协同传输，由此提升系统的综合数据处理能力和游戏性能 Resize BAR功能的支持需要主板BIOS，显示适配器和驱动同时才可以支持 目录："
+        },
+        {
+          "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+          "url": "https://www.nvidia.com/",
+          "snippet": "NVIDIA Local AI: NVIDIA RTX Spark Compact Desktops Out Now Systems from ASUS and MSI now available — with more from Acer, Dell, GIGABYTE, HP and Microsoft on the way — bring RTX acceleration and up to 128GB of unified memory to local AI, development and creative workflows."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-089"
+    },
+    {
+      "query": "site:ir.bilibili.com news and events results 2025",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T03:31:31.453+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "ir.bilibili.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:ir.bilibili.com",
+      "topResults": [
+        {
+          "title": "2025年_百度百科",
+          "url": "https://baike.baidu.com/item/2025%E5%B9%B4/7710344",
+          "snippet": "2025年是公历平年，共365天，53周，作为45的平方，成为21世纪的“完美平方年”。 公历较农历乙巳年（蛇年）少19天，农历闰六月，共384天，为双春年。 联合国大会宣布该年为国际和平与信任年。 国际冰川保护年启动。"
+        },
+        {
+          "title": "2024年_百度百科",
+          "url": "https://baike.baidu.com/item/2024%E5%B9%B4/7433925",
+          "snippet": "2024年，是公历闰年，共366天、53周。 农历甲辰年（龙年，2024年2月10日—2025年1月28日），无闰月，共354天。 2024年是一个“全球选举年”，约有50个国家将进行议会选举或领导人选举。 12月31日晚7时国家主席习近平发表二〇二五年新年贺词。"
+        },
+        {
+          "title": "CGTN | Breaking News, China News, World News and Video",
+          "url": "https://www.cgtn.com/",
+          "snippet": "Get the news as it breaks and go behind the day's top stories, from politics, business, culture and sports to nature, travel and technology. CGTN delivers a Chinese perspective on global news through innovative use of the latest media tools."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-090"
+    },
+    {
+      "query": "site:z.ai/blog/glm-5.3 \"Today we are releasing GLM-5.3\"",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-30T22:45:07.240+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "z.ai"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:z.ai",
+      "topResults": [
+        {
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-091"
+    },
+    {
+      "query": "site:anthropic.com news claude memory across conversations",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-25T15:06:59.683+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "anthropic.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:anthropic.com",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-092"
+    },
+    {
+      "query": "site:anthropic.com/news \"memory\" Claude 2026",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-25T15:07:18.201+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "anthropic.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:anthropic.com",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-093"
+    },
+    {
+      "query": "site:news.ycombinator.com AI API \"free credits\"",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-25T20:36:30.226+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "news.ycombinator.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:news.ycombinator.com",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-094"
+    },
+    {
+      "query": "site:mistral.ai/news student program free credits",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-25T20:38:04.553+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "mistral.ai"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:mistral.ai",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-095"
+    },
+    {
+      "query": "site:sqlite.org lang_with.html ROW_NUMBER latest revision JOIN SQLite",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-26T20:33:30.409+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "sqlite.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:sqlite.org",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-096"
+    },
+    {
+      "query": "site:electronjs.org/docs/latest/api/global-shortcut",
+      "category": "news",
+      "tags": [
+        "docs",
+        "news",
+        "site"
+      ],
+      "time": "2026-11-28T00:17:59.328+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "electronjs.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:electronjs.org",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-097"
+    },
+    {
+      "query": "site:youtube.com Anthropic \"Claude\" product announcement",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T12:50:46.448+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "youtube.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:youtube.com",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-098"
+    },
+    {
+      "query": "site:anthropic.com/news video Claude brand animation",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T12:50:46.448+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "anthropic.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:anthropic.com",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-099"
+    },
+    {
+      "query": "site:openbao.org \"min_decryption_version\" \"latest\"",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T22:56:49.454+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "openbao.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:openbao.org",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-100"
+    },
+    {
+      "query": "site:sec.gov/newsroom/press-releases/2024-58 Regulation S-P 30 days incident response affected individuals",
+      "category": "news",
+      "tags": [
+        "news",
+        "site"
+      ],
+      "time": "2026-11-29T23:23:29.544+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "sec.gov"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:sec.gov",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-101"
+    },
+    {
+      "query": "2026年11月22日 模型 发布",
+      "category": "news",
+      "tags": [
+        "news"
+      ],
+      "time": "2026-11-30T22:31:27.781+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "2026年国际足联世界杯_百度百科",
+          "url": "https://baike.baidu.com/item/2026%E5%B9%B4%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%96%E7%95%8C%E6%9D%AF/62863018"
+        },
+        {
+          "title": "苹果官网：Apple支持社区将于2026年11月20日永久关闭 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXekZrZTF3dVE4b0hwVWo3cm5xRi1HY3M1ZUtMWXpFUFJsQXpGYUNoTTZPRWRuaHFUV1o4TzVtekl0dDV2RXBmRTdWakM?oc=5"
+        },
+        {
+          "title": "2026年_百度百科",
+          "url": "https://baike.baidu.com/item/2026%E5%B9%B4%E8"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-102"
+    },
+    {
+      "query": "2026年11月20日 大模型 发布",
+      "category": "news",
+      "tags": [
+        "news"
+      ],
+      "time": "2026-11-30T22:31:27.781+08:00",
+      "resultIsError": false,
+      "expectedSources": [],
+      "expectedUrls": [],
+      "expectedSourceBasis": "",
+      "topResults": [
+        {
+          "title": "2026年国际足联世界杯_百度百科",
+          "url": "https://baike.baidu.com/item/2026%E5%B9%B4%E5%9B%BD%E9%99%85%E8%B6%B3%E8%81%94%E4%B8%96%E7%95%8C%E6%9D%AF/62863018"
+        },
+        {
+          "title": "苹果官网：Apple支持社区将于2026年11月20日永久关闭 - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXekZrZTF3dVE4b0hwVWo3cm5xRi1HY3M1ZUtMWXpFUFJsQXpGYUNoTTZPRWRuaHFUV1o4TzVtekl0dDV2RXBmRTdWakM?oc=5"
+        },
+        {
+          "title": "2026年_百度百科",
+          "url": "https://baike.baidu.com/item/2026%E5%B9%B4%E8"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 1,
+      "id": "HQ-103"
+    },
+    {
+      "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github"
+      ],
+      "time": "2026-11-27T10:36:19.038+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "GitHub - remotion-dev/skills: Agent Skills",
+          "url": "https://github.com/remotion-dev/skills",
+          "snippet": "Remotion maintains a list of Agent Skills that define best practices for working in Remotion projects. These skills are useful for AI agents like Claude Code, Codex, Cursor, Kimi Code and OpenCode."
+        },
+        {
+          "title": "Node.js — 在任何地方运行 JavaScript",
+          "url": "https://nodejs.org/zh-cn",
+          "snippet": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts."
+        },
+        {
+          "title": "GitHub - FFmpeg/FFmpeg: Mirror of https://git.ffmpeg.org/ffmpeg.git",
+          "url": "https://github.com/FFmpeg/FFmpeg",
+          "snippet": "Tools ffmpeg is a command line toolbox to manipulate, convert and stream multimedia content. ffplay is a minimalistic multimedia player. ffprobe is a simple analysis tool to inspect multimedia content. Additional small tools such as aviocat, ismindex and qt-faststart."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-104"
+    },
+    {
+      "query": "site:github.com/remotion-dev/remotion renderFrames package.json LICENSE",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github",
+        "site"
+      ],
+      "time": "2026-11-27T11:13:20.931+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "github.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:github.com",
+      "topResults": [
+        {
+          "title": "用EXCEL随机选双色球号 - 百度经验",
+          "url": "https://jingyan.baidu.com/article/a3f121e4e56338fc9152bb7c.html",
+          "snippet": "用EXCEL随机选双色球号,Excel每个懂电脑的都熟悉，但是用EXCEL选取双色球号码不一定都会，下面教大家用EXCEL选双色球彩票号码"
+        },
+        {
+          "title": "【OBS Studio】OBS Studio是什么软件，具体有些什么功能 ...",
+          "url": "https://blog.csdn.net/tttzzzqqq2018/article/details/135728254",
+          "snippet": "OBS Studio：为您提供专业级的直播与录屏解决方案 OBS Studio是一款免费开源的视频录制与直播软件，支持Windows、macOS和Linux系统。 它具有场景切换、音频混合、视频特效等 功能，适用于游戏直播、在线教学、会议直播等多种场景。"
+        },
+        {
+          "title": "TypeScript: JavaScript With Syntax For Types.",
+          "url": "https://www.typescriptlang.org/",
+          "snippet": "TypeScript is JavaScript with syntax for types. TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-105"
+    },
+    {
+      "query": "\"seekable zstd\" npm",
+      "category": "npm",
+      "tags": [
+        "npm"
+      ],
+      "time": "2026-11-27T16:51:33.381+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "2026年Surfshark VPN评测：值得入手吗？ - SafetyDetectives",
+          "url": "https://zh.safetydetectives.com/best-vpns/surfshark/",
+          "snippet": "查阅我们的Surfshark评测，看看这款VPN是否适合你。我们对Surfshark的速度、安全性、流媒体和P2P性能等进行了全面测试。"
+        },
+        {
+          "title": "GitHub - facebook/zstd: Zstandard - Fast real-time compression ...",
+          "url": "https://github.com/facebook/zstd",
+          "snippet": "The zstd port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please create an issue or pull request on the vcpkg repository."
+        },
+        {
+          "title": "AI翻译工具推荐2026：8款AI翻译软件实测，哪款翻译最准确",
+          "url": "https://www.aitoollab.cn/articles/ai-translation-tools-2026-guide/",
+          "snippet": "⚡ TL;DR 2026年AI翻译工具怎么选？实测DeepL、Google翻译、ChatGPT、DeepSeek、百度翻译等8款主流翻译工具，从中英翻译、日文翻译、专业文档翻译三个维度对比准确度。帮你找到最准确的AI翻译工具。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-106"
+    },
+    {
+      "query": "canonicalize 5.1.0 npm source github license",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github"
+      ],
+      "time": "2026-11-29T03:19:23.451+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "WorkBuddy | 官方安装 - 一键获取客户端 | WorkBuddy下载",
+          "url": "https://ay.workbuddyd.com.cn/download.html",
+          "snippet": "WorkBuddy下载中心提供 macOS 与 Windows 官方安装包，通过 WorkBuddy官网下载桌面客户端即可连接本地资料库。 资料库、自动化与全能助理同处一页。在 WorkBuddy官网 一句话新建任务，全场景 AI 办公工作台串联深度调研与办公文件生成。"
+        },
+        {
+          "title": "深入浅出 MLIR 核心优化：规范化（Canonicalize）的代数 ...",
+          "url": "https://blog.csdn.net/m0_69378371/article/details/162727804",
+          "snippet": "文章浏览阅读167次，点赞8次，收藏5次。 本文深入剖析MLIR中Canonicalize（规范化）优化机制，阐述其作为高频核心优化Pass的代数简化本质。 重点涵盖常数折叠与模式匹配两大技术路径，以及代数恒等式消除、冗余操作抵消、形状精简还原三大典型应用场景。"
+        },
+        {
+          "title": "【数据库】SQLite安装部署与使用指南_sqlite安装教程 ...",
+          "url": "https://blog.csdn.net/yxzone/article/details/151793081",
+          "snippet": "本文介绍了SQLite的安装、基本使用及在Python、Node.js和Java中的集成方法。 作为轻量级嵌入式数据库，SQLite无需服务器配置，适用于桌面应用、移动开发和小型项目，具备易部署、易备份的特点，同时指出了其在高并发写入场景下的局限性。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-107"
+    },
+    {
+      "query": "\"@oai/cua\" npm",
+      "category": "npm",
+      "tags": [
+        "npm"
+      ],
+      "time": "2026-11-30T01:38:13.631+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "[Windows] scoped npm 目录被编码为 @oai，导致 Chrome ...",
+          "url": "https://search.brave.com/go/v1/AbP1z_LgyBkbawxi-AFpysalnpfMGq5GV_QWpcNCgHq_Z2ADY_6hkHWbsPZKHElOhk9vbzp7sFw7TvhTJIe8MPi_pqeT0isLhf-NP5tBaZlCNkpzKCN4QxNxHP9DNIhRcRg8oumRSWzZLM2YursAWHkIxriR7SKr4eft-e8ecSm5x8CetrwF0kdW-s8n3GqmNOQD7V62S5exzfQLpmnUocoR687xmwkUiQQ",
+          "snippet": "问题概述 在 Windows 上通过 Codex App Manager 安装/更新到 Codex Desktop 26.908.40834 后，Chrome 调试与 Computer Use 不可用。进一步排查发现，Codex 自带的 scoped npm 包目录被解压成了 URL 编码形式 @oai，但运行时配置仍按标准目录名 @oai 查找，导致 cua_repl 无法启动。 环境 Windows Codex Desktop: 26.908.40834 Goo..."
+        },
+        {
+          "title": "GitHub - Dhruv2mars/oai-cua: Claude Code plugin: drive macOS apps ...",
+          "url": "https://search.brave.com/go/v1/Af_ZfuflvH5Oawxi-AFq1bFhLq7bO1W2nIj3duNIgvdisopTk30rI_Ywmvoj-5B8ZsqUwVaQOkps4jkL2Ka5QFvBiySOd4ZYhE_7nLSZzgJxgoxDkt2B1aTxMeoVrkooRWnd38shT67xA50Ujw-V_BrbYHE1tAy1rySX7EOz4CFfKyzJi2AS5AAQ6ckbnbovnAb7_XJhrQM",
+          "snippet": "Health check: node ~/.claude/plugins/cache/oai-cua/oai-cua/ /src/shim.mjs --doctor (or bun run doctor in a clone) checks runtime discovery, starts the engine and times list_apps. Claude Code ──stdio MCP──▶ src/shim.mjs ──stdio MCP──▶ cua-repl ──native pipe──▶ SkyComputerUseService (T3 Code) (this repo) (in ChatGPT.app…"
+        },
+        {
+          "title": "Codex Drove My Mac and “cua” Showed Up — Tracing ChatGPT.app's ...",
+          "url": "https://search.brave.com/go/v1/AeC38WoBDk9sawxi-AFNoIHmjV4kwHSltkYtG5CIgFUad_J2KJCAkwcvoGVei1nVYNhhjiLygADGFvdC8LTgzUd2pvB1HV2Kl7KGow1lAFaReqU2dkX79Bv81qWdo5xeBS6aMHlpG1IbsNdld_WPjDtffp88ZfUPN9eQgIlV4Gy-xmNNof0i5SaU6GL5KsD4BSbEmeQzvlnMfCX0COet0ku2gUSkYZ4j7KTuDqGCxpz_wd_XBp_hfE1YiRFonRQBdQM",
+          "snippet": "Starting from the MCP tool mcp__cua_repl that Codex called while operating Keynote, this note traces the unified-computer-use plugin bundled in ChatGPT.app 26.928.21956, the @oai/cua-repl, @oai/cua, and @oai/sky packages, and Codex Computer Use.app through config files, launch code, the process tree, and public source…"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-108"
+    },
+    {
+      "query": "\"npm shims exit 0\" \"mirrored child signal\"",
+      "category": "npm",
+      "tags": [
+        "npm"
+      ],
+      "time": "2026-12-01T06:55:25.642+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "npm shims exit 0 when mirrored child signal is re-caught by the ...",
+          "url": "https://search.brave.com/go/v1/AZXX3LRcgooOaw3-xAFE-7lYVP3jL2XfVCue3RxQgHGn7NkTlh7ApBl2E5xg0sKitwkugHp4aRHGb9gpkOnLWDuu8dzOjFDxt_GVQCJGK3OTWxiWvUeJyaxMocM68c-0V7VNk82A4MEerTXK5-rJWTIxZOQ0bvqAh70ZlIh91WYoHY44zIENm-YeV3Fo1Z23elJo4yNOgEZBXifzTdkI"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-109"
+    },
+    {
+      "query": "\"wait status\" \"npm shims\" signal",
+      "category": "npm",
+      "tags": [
+        "npm"
+      ],
+      "time": "2026-12-01T06:55:25.642+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "npm shims exit 0 when mirrored child signal is re-caught by the ...",
+          "url": "https://search.brave.com/go/v1/AZXX3LRcgooOaw3-xAFE-7lYVP3jL2XfVCue3RxQgHGn7NkTlh7ApBl2E5xg0sKitwkugHp4aRHGb9gpkOnLWDuu8dzOjFDxt_GVQCJGK3OTWxiWvUeJyaxMocM68c-0V7VNk82A4MEerTXK5-rJWTIxZOQ0bvqAh70ZlIh91WYoHY44zIENm-YeV3Fo1Z23elJo4yNOgEZBXifzTdkI"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-110"
+    },
+    {
+      "query": "npm official registry search API documentation /-/v1/search",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "docs"
+      ],
+      "time": "2026-12-01T08:11:33.741+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "Exploring the npm registry API - Edoardo Scibona",
+          "url": "https://search.brave.com/go/v1/AQQFh0bnm79jaw4QlAH6SZmjZpVmZ4xtQB2G8JiPhGbeYXsD74zk4JVSKZoSeb0NgC0QJ2DmO_OhB8Fvb-RfiK5QkbLCvQs1AdYTHtriR6xdcj8fUiIz_EmXd8AkuTjoJ8aK8LZBHKK5rDJzMmsZ57ILY2u8h-w66jS5q2BMxVX6Y0cg-Kn1uu7MfiEVhA2YItpNTcH9IUR_FZlknlAkHUUjLu9YEfSA-d9XtTLrzwQ"
+        },
+        {
+          "title": "registry/docs/REGISTRY-API.md at main · npm/registry",
+          "url": "https://search.brave.com/go/v1/AQQFh0bnm79jaw4QlAH6SZmjZpVmZ4xtQB2G8JiPgIuiawHW2eSrV3AIcCytNwVEMzG9xgTggoPmEQuSVYTOma0RP5H0DeOK3W1KBf3XSz6JDgMD_w8-FPIcoR-l_odXjNfU7SNKBeQypwd5BlEg84Z8ol_LoLHvUpqcS8DwTUcrUt6Qy-1shG908R2kzZp2QeColM98RVP5UbCT6rH_XrZykV9-okHIpHVNcBg0AVwB"
+        },
+        {
+          "title": "npm Registry API: Discover Packages in Any Tech Niche (No Key Needed) ...",
+          "url": "https://search.brave.com/go/v1/AQQFh0bnm79jaw4QlAH6SZmjZpVmZ4xtQB2G8JiPkAi2tRZfQY5x_gZ-2_nGCqKnfalwetPYvJmHejVZobuCyvc0ToWUNGAWh2FsEeDiZ3XJTung_CBR4REimhlGkJViXcVEuFF0CyCRUCmoGxznHDQ9fj_aa-NyABeH7BldQSDs_ZbgdAmVHLkrAnBLQgv6Ay1wsUA_vYiIie7Xa5GN0gtlmmIvIctg22A9uKoYXjvEoKQsK7BYe7QVKeUDS5C6wx08JkirSSLFgxmdz9QCdwA"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-111"
+    },
+    {
+      "query": "npm registry search API official -/v1/search documentation",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "docs"
+      ],
+      "time": "2026-12-01T08:11:56.361+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [
+        {
+          "title": "Exploring the npm registry API - Edoardo Scibona",
+          "url": "https://search.brave.com/go/v1/AUOcEIl8gXIxaw4Q0AHXVJL5Md01pE8NOMsjfWtshEzLkB7Kgt9tSO9ViQ35B-oZqsOIyInYzKxOYMljK2dMi_9UJPaNJ7oCkkOjKLIExUqZ6xVZ793oTqFhi61IVRWLU3QMmlCBu1xayuI8qD-1tsfLnKSAqTbQ61MC_jl1f7_kO3wqV-OxQhR-2pbfW1R-DYllnpSL4Myl8cfbJVF8Tnzcuu1M9-up_8R8xLxJUA4"
+        },
+        {
+          "title": "npm Registry API: Search 2M+ Packages Without Rate Limits - DEV ...",
+          "url": "https://search.brave.com/go/v1/AUOcEIl8gXIxaw4Q0AHXVJL5Md01pE8NOMsjfWtsjBS7I9jKe2nXxyUk9LKYX5eQsOFVvfOBh6sJvVIpvU8w7AdbkgT9GPDPfFsDNKhiqDZlaOfAmj8w54Qum4A4-W2eequJ5_smGcbrUjjyrNQEZQSBXdJvEc_K71cszmiLRXpYoFevVWXWLP4rQZNSHifi20_84wN1lLeoVaNFI5QrFsZcZfIJNPqceCmj3rVK9AsiIBNL035IEOKuTm-Fb5bvIRoLRq0F"
+        },
+        {
+          "title": "registry/docs/REGISTRY-API.md at main · npm/registry",
+          "url": "https://search.brave.com/go/v1/AUOcEIl8gXIxaw4Q0AHXVJL5Md01pE8NOMsjfWtsgZQ0C0W73OoUHFj3B10n_RMzAGHHY3ortPm2sqbWLVJj1zKWpAYgXsWj3GO6awlEXO7gmtCftb2btJ_YPJTT5EvzYiLwoHXmcTqIV0NR9oc_Rp1nLnKLHMY-RcA2Q3UOvZZ5TjIdAd1HAZjM0fNXrrU95w-xsw2QDhZgCggbAfVkvfPA2a4fzGr54pJqFPAtCkkO"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-112"
+    },
+    {
+      "query": "npm cli search command source GitHub npm/cli lib/commands/search.js",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github"
+      ],
+      "time": "2026-12-01T07:52:47.408+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-113"
+    },
+    {
+      "query": "npm registry fetch GitHub npm-registry-fetch license MIT",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github"
+      ],
+      "time": "2026-12-01T07:52:47.408+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-114"
+    },
+    {
+      "query": "npm search library registry npmjs GitHub MIT",
+      "category": "npm",
+      "tags": [
+        "npm",
+        "github"
+      ],
+      "time": "2026-12-01T07:52:47.408+08:00",
+      "resultIsError": true,
+      "expectedSources": [
+        "npmjs.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "query explicitly names npm",
+      "topResults": [],
+      "topResultsScope": "call",
+      "evidenceStrength": 2,
+      "id": "HQ-115"
+    },
+    {
+      "query": "site:snowflake.com security incident 2024 customer accounts",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-24T19:37:32.153+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "snowflake.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:snowflake.com",
+      "topResults": [
+        {
+          "title": "Snowflake Hacker Pleads Guilty in 100M-Person Breach",
+          "url": "https://www.esecurityplanet.com/threats/news-snowflake-hacker-guilty-data-breach/#1",
+          "snippet": "A Canadian hacker has pleaded guilty to charges tied to the 2024 breaches of more than 165 Snowflake customer environments ... The passwords remained valid, while the targeted accounts did not have MFA enabled. ... According to Mandiant and Snowflake ... credential exposure. Affected accounts also lacked MFA, and investigators identified missing network allow lists as another recurring weakness."
+        },
+        {
+          "title": "Snowflake Community",
+          "url": "https://community.snowflake.com/s/article/Communication-ID-0108977-Additional-Information?utm_cta=quickstarts_",
+          "snippet": "In addition to the above IP addresses we have also observed malicious traffic from clients with the following characteristics: - Connections from a client identifying itself as rapeflake. Connections from a client identifying itself as DBeaver_DBeaverUltimate and running from Windows Server 2022 Solution"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-116"
+    },
+    {
+      "query": "site:zscaler.com/blogs/security-research ARTEX South Korean financial institutions October 14 2026",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-24T20:04:52.122+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "zscaler.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:zscaler.com",
+      "topResults": [
+        {
+          "title": "Threat Actors Abuse AI Pentesting Framework | ThreatLabz - Threat Actor Abuses Agentic AI Pentesting Framework to Target South Korean Financial Institutions",
+          "url": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean?src=WEB-APT#1",
+          "snippet": "First observed in late September 2026, the campaign affected multiple South Korean financial firms and resulted in the exfiltration of personally identifiable information (PII) belonging to approximately 67,000 individuals. ... The threat actor exploited peripheral internet-facing web applications, including customer-facing inquiry portals and employee-facing mobile application backends."
+        },
+        {
+          "title": "ARTEX In-Depth Report: AI Pentesting Tools in Attackers’ Hands | AhnLab",
+          "url": "https://www.ahnlab.com/en/contents/content-center/36409",
+          "snippet": "ARTEX In-Depth Report ... ARTEX, an open-source framework that uses AI agents to find and exploit vulnerabilities, was among the tools used during “Black October,” the global wave of cyberattacks in October 2026. ... ARTEX is an open-source, LLM-based autonomous penetration testing framework released on GitHub."
+        },
+        {
+          "title": "보도자료 - 위원회 소식 - 알림마당",
+          "url": "https://www.fsc.go.kr/no010101/87927?srchCtgry=&curPage=1&srchKey=%EB%B0%9C&srchText=%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C%ED%98%84%EA%B8%88%ED%99%94&srchBeginDt=&srchEndDt=",
+          "snippet": "금번 회의는 지난 10월 2일 신진창 사무처장 주재 회의를 통해 지시한 체크리스트 점검결과를 확인하고, 향후 이러한 사고가 재발하지 않도록 하기 위한 정책 과제를 논의하기 위해 개최되었다. ... 신한은행 침해사고 전후로 사고 발생이 확인된 금융회사는 은행·저축은행· 상호금융·여전업·전금업·온투업·가상자산사업자 등 全업권에 걸쳐 총 16개사*로 파악되었다."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-117"
+    },
+    {
+      "query": "site:fsc.go.kr/eng/pr010101 \"Authorities Hold Meeting on Cybersecurity Management\" October 14 2026",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-24T20:09:38.301+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "fsc.go.kr"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:fsc.go.kr",
+      "topResults": [
+        {
+          "title": "Press Releases",
+          "url": "https://fsc.go.kr/eng/pr010101/87928?srchCtgry=&curPage=1&srchKey=sj&srchText=&srchBeginDt=2026-10-19&srchEndDt=",
+          "snippet": "The Financial Services Commission held a meeting on cybersecurity management in the financial sector with officials from related organizations on October 14. ... At today’s meeting, authorities went over the result of checklist evaluation and discussed measures to bolster cybersecurity management to prevent data breaches in the financial sector."
+        },
+        {
+          "title": "Press Releases",
+          "url": "https://fsc.go.kr/eng/pr010101/22228?srchCtgry=2&curPage=10&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+          "snippet": "FSC designated additional five financial service ... As of June 26, 37 services are approved to be tested in the financial regulatory sandbox. ... An online shopping ... (NongHyup Property & Casualty Insurance) ... (Iconloop, Fount) ... (MoneyLaps, Rainist"
+        },
+        {
+          "title": "FSC - Financial Services Commission of Korea (via Public) / Authorities Hold Meeting on Cybersecurity Management in Financial Sector to Bolster Anti-Hacking Measures - FSC - Financial Services Commission of Korea",
+          "url": "https://www.publicnow.com/view/8F15C9477506E8DD1A8C060B6647A0872B972D3F#1",
+          "snippet": "Authorities Hold Meeting on Cybersecurity Management in Financial Sector to Bolster Anti-Hacking Measures The Financial Services Commission held a meeting on cybersecurity management in the financial sector with officials from related organizations on October 14. ... At today's meeting, authorities went over the result of checklist evaluation and discussed measures to bolster cybersecurity management"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-118"
+    },
+    {
+      "query": "site:owasp.org crAPI vulnerable API lab",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-24T20:37:00.109+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "owasp.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:owasp.org",
+      "topResults": [
+        {
+          "title": "crAPI - OWASP VWAD",
+          "url": "https://vwad.owasp.org/app/crapi/",
+          "snippet": "crAPI crAPI (Completely Ridiculous API) simulates an API-driven, microservice-based web application for vehicle owners. An intentionally vulnerable API focusing on the OWASP Top 10 for APIs for teaching, learning, and practicing API security..."
+        },
+        {
+          "title": "OWASP crAPI",
+          "url": "https://github.com/zaproxy/zaproxy-website/blob/e4f9430b71494d9d7024bb6c6ba92129f5285860/site/content/docs/testapps/crapi.md",
+          "snippet": "OWASP crAPI ### Overview OWASP crAPI the “completely ridiculous API”. It is open source, and maintained by OWASP and the community. It’s fairly well documented ... As crAPI is primarily meant to illustrate API vulnerabilities it makes sense to import its OpenAPI definition."
+        },
+        {
+          "title": "VulnAPI Training on VAmPI (Vulnerable REST API)",
+          "url": "https://github.com/cerberauth/vulnapi/blob/1813519494d4ae794f027f7b40ebb3a769034622/docs/en/vampi.mdx",
+          "snippet": "VulnAPI Training on VAmPI (Vulnerable REST API) ... using VulnAPI ... VAmPI is a vulnerable REST API with OWASP Top 10 vulnerabilities. You can use VAmPI to practice scanning REST APIs for vulnerabilities and security risks using VulnAPI."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-119"
+    },
+    {
+      "query": "site:support.apple.com/guide/security \"Protecting app access to user data\"",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T01:15:01.682+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.apple.com",
+      "topResults": [
+        {
+          "title": "《留守女士》电影完整版-高清正版免费在线观看-爱奇艺",
+          "url": "https://www.iqiyi.com/v_19rrny8tuc.html",
+          "snippet": "剧情介绍：乃青是一位丈夫远在美国旧金山的“留守女士”，一次，深夜外出给丈夫陈凯打电话时，遇见了出租车司机嘉东，嘉东的妻子也在日本留学。 不久，乃青知道陈凯竟然与杜鹏的太太同居，杜鹏专程从美国赶来，以担保乃青赴美为条件，以求 ..."
+        },
+        {
+          "title": "哪个才是steam？ - 知乎",
+          "url": "https://www.zhihu.com/question/603521723",
+          "snippet": "staem steom steam游戏助手 steam游戏大厅 steam游戏帮手 会不会不知所措？ 当你使用的时候看到了 qq登录 微信登录 手机号登录 甚至还有支付宝登录 抖音登录 会不会疑惑不解？ 恭喜你倒大霉了！ ！！ 恭喜下到正版了！ ！！ 那么到底哪个才是真正的steam？ 下载steam请 ..."
+        },
+        {
+          "title": "电脑版b站如何小窗口播放 - 百度知道",
+          "url": "https://zhidao.baidu.com/question/1116151528933898339.html",
+          "snippet": "电脑版b站如何小窗口播放1、首先在哔哩哔哩随便打开播放一个视频。 如下图所示：2、然后我们点击视频播放页面右下角的“mini/off”。 如下图所示：3、点击之后注意它就会变为“mini/on”，即开启小窗口视频播"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-120"
+    },
+    {
+      "query": "site:support.apple.com/guide/security \"Security of runtime process\"",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T01:15:01.682+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.apple.com",
+      "topResults": [
+        {
+          "title": "《留守女士》电影完整版-高清正版免费在线观看-爱奇艺",
+          "url": "https://www.iqiyi.com/v_19rrny8tuc.html",
+          "snippet": "剧情介绍：乃青是一位丈夫远在美国旧金山的“留守女士”，一次，深夜外出给丈夫陈凯打电话时，遇见了出租车司机嘉东，嘉东的妻子也在日本留学。 不久，乃青知道陈凯竟然与杜鹏的太太同居，杜鹏专程从美国赶来，以担保乃青赴美为条件，以求 ..."
+        },
+        {
+          "title": "哪个才是steam？ - 知乎",
+          "url": "https://www.zhihu.com/question/603521723",
+          "snippet": "staem steom steam游戏助手 steam游戏大厅 steam游戏帮手 会不会不知所措？ 当你使用的时候看到了 qq登录 微信登录 手机号登录 甚至还有支付宝登录 抖音登录 会不会疑惑不解？ 恭喜你倒大霉了！ ！！ 恭喜下到正版了！ ！！ 那么到底哪个才是真正的steam？ 下载steam请 ..."
+        },
+        {
+          "title": "电脑版b站如何小窗口播放 - 百度知道",
+          "url": "https://zhidao.baidu.com/question/1116151528933898339.html",
+          "snippet": "电脑版b站如何小窗口播放1、首先在哔哩哔哩随便打开播放一个视频。 如下图所示：2、然后我们点击视频播放页面右下角的“mini/off”。 如下图所示：3、点击之后注意它就会变为“mini/on”，即开启小窗口视频播"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-121"
+    },
+    {
+      "query": "site:support.apple.com/guide/security \"App security in macOS\"",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T01:15:01.682+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.apple.com",
+      "topResults": [
+        {
+          "title": "《留守女士》电影完整版-高清正版免费在线观看-爱奇艺",
+          "url": "https://www.iqiyi.com/v_19rrny8tuc.html",
+          "snippet": "剧情介绍：乃青是一位丈夫远在美国旧金山的“留守女士”，一次，深夜外出给丈夫陈凯打电话时，遇见了出租车司机嘉东，嘉东的妻子也在日本留学。 不久，乃青知道陈凯竟然与杜鹏的太太同居，杜鹏专程从美国赶来，以担保乃青赴美为条件，以求 ..."
+        },
+        {
+          "title": "哪个才是steam？ - 知乎",
+          "url": "https://www.zhihu.com/question/603521723",
+          "snippet": "staem steom steam游戏助手 steam游戏大厅 steam游戏帮手 会不会不知所措？ 当你使用的时候看到了 qq登录 微信登录 手机号登录 甚至还有支付宝登录 抖音登录 会不会疑惑不解？ 恭喜你倒大霉了！ ！！ 恭喜下到正版了！ ！！ 那么到底哪个才是真正的steam？ 下载steam请 ..."
+        },
+        {
+          "title": "电脑版b站如何小窗口播放 - 百度知道",
+          "url": "https://zhidao.baidu.com/question/1116151528933898339.html",
+          "snippet": "电脑版b站如何小窗口播放1、首先在哔哩哔哩随便打开播放一个视频。 如下图所示：2、然后我们点击视频播放页面右下角的“mini/off”。 如下图所示：3、点击之后注意它就会变为“mini/on”，即开启小窗口视频播"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-122"
+    },
+    {
+      "query": "site:learn.microsoft.com Remote Desktop Services clipboard drive redirection security",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:15:53.856+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.microsoft.com",
+      "topResults": [
+        {
+          "title": "Autoruns - Sysinternals | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/sysinternals/downloads/autoruns",
+          "snippet": "此实用工具对任何启动监视器的自动启动位置都有最全面的了解，它显示在系统启动或登录期间，以及在启动各种内置 Windows 应用（如 Internet Explorer、Explorer 和媒体播放器）时，配置为运行哪些程序。 这些程序和驱动程序包含在启动文件夹、Run、RunOnce 和其他注册表项中。 Autoruns 报告 Explorer 外壳 ..."
+        },
+        {
+          "title": "SMB) 文件服务 (服务器消息块 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/windows/security/operating-system-security/network-security/smb-file-services",
+          "snippet": "服务器消息块 (SMB) 和文件服务是商业和公共部门生态系统中最常见的 Windows 工作负载。 用户和应用程序依赖 SMB 来访问运行各种规模组织的文件。 Windows 11 引入了重大安全更新来应对当今的威胁，包括 AES-256 SMB 加密、加速 SMB 签名、远程目录内存访问 (RDMA) 网络加密，以及基于 QUIC 的 SMB（用于不受 ..."
+        },
+        {
+          "title": "EOR、薪资与合规平台 - 全球 | Remote",
+          "url": "https://remote.com/zh-cn",
+          "snippet": "Remote 可以和企业现有的 HR 系统协同运行。 我们的 集成能力 支持对接 Workday、BambooHR、HiBob、Personio 等人力资源信息系统 (HRIS)，以及 NetSuite、QuickBooks、Xero 等财务工具，确保员工和薪资数据保持同步。 其他工具可通过 Zapier 或 Remote API 对接。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-123"
+    },
+    {
+      "query": "site:learn.microsoft.com Windows sandbox clipboard mapped folders",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:15:53.856+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.microsoft.com",
+      "topResults": [
+        {
+          "title": "Autoruns - Sysinternals | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/sysinternals/downloads/autoruns",
+          "snippet": "此实用工具对任何启动监视器的自动启动位置都有最全面的了解，它显示在系统启动或登录期间，以及在启动各种内置 Windows 应用（如 Internet Explorer、Explorer 和媒体播放器）时，配置为运行哪些程序。 这些程序和驱动程序包含在启动文件夹、Run、RunOnce 和其他注册表项中。 Autoruns 报告 Explorer 外壳 ..."
+        },
+        {
+          "title": "SMB) 文件服务 (服务器消息块 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/windows/security/operating-system-security/network-security/smb-file-services",
+          "snippet": "服务器消息块 (SMB) 和文件服务是商业和公共部门生态系统中最常见的 Windows 工作负载。 用户和应用程序依赖 SMB 来访问运行各种规模组织的文件。 Windows 11 引入了重大安全更新来应对当今的威胁，包括 AES-256 SMB 加密、加速 SMB 签名、远程目录内存访问 (RDMA) 网络加密，以及基于 QUIC 的 SMB（用于不受 ..."
+        },
+        {
+          "title": "EOR、薪资与合规平台 - 全球 | Remote",
+          "url": "https://remote.com/zh-cn",
+          "snippet": "Remote 可以和企业现有的 HR 系统协同运行。 我们的 集成能力 支持对接 Workday、BambooHR、HiBob、Personio 等人力资源信息系统 (HRIS)，以及 NetSuite、QuickBooks、Xero 等财务工具，确保员工和薪资数据保持同步。 其他工具可通过 Zapier 或 Remote API 对接。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-124"
+    },
+    {
+      "query": "site:support.microsoft.com public computer security tips",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:15:53.858+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.microsoft.com",
+      "topResults": [
+        {
+          "title": "Public（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/PUBLIC/5420436",
+          "snippet": "9.ADJ Public is used to describe statements, actions, and events that are made or done in such a way that any member of the public can see them or be aware of them."
+        },
+        {
+          "title": "CLIENT中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/client",
+          "snippet": "She used cognitive therapy on her client to try to inhibit those negative thoughts which were damaging his self-esteem. Counsel for the defence argued convincingly that his client was not guilty."
+        },
+        {
+          "title": "PUBLIC中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/public",
+          "snippet": "The police are appealing to the public for any information about the missing girl. The company only supplies its goods to the building trade, not direct to the public."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-125"
+    },
+    {
+      "query": "site:nist.gov public computer kiosk security",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:15:53.858+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "nist.gov"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:nist.gov",
+      "topResults": [
+        {
+          "title": "Public（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/PUBLIC/5420436",
+          "snippet": "9.ADJ Public is used to describe statements, actions, and events that are made or done in such a way that any member of the public can see them or be aware of them."
+        },
+        {
+          "title": "CLIENT中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/client",
+          "snippet": "She used cognitive therapy on her client to try to inhibit those negative thoughts which were damaging his self-esteem. Counsel for the defence argued convincingly that his client was not guilty."
+        },
+        {
+          "title": "PUBLIC中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/public",
+          "snippet": "The police are appealing to the public for any information about the missing girl. The company only supplies its goods to the building trade, not direct to the public."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-126"
+    },
+    {
+      "query": "site:owasp.org client side security public computer",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:15:53.858+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "owasp.org"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:owasp.org",
+      "topResults": [
+        {
+          "title": "Public（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/PUBLIC/5420436",
+          "snippet": "9.ADJ Public is used to describe statements, actions, and events that are made or done in such a way that any member of the public can see them or be aware of them."
+        },
+        {
+          "title": "CLIENT中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/client",
+          "snippet": "She used cognitive therapy on her client to try to inhibit those negative thoughts which were damaging his self-esteem. Counsel for the defence argued convincingly that his client was not guilty."
+        },
+        {
+          "title": "PUBLIC中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/public",
+          "snippet": "The police are appealing to the public for any information about the missing girl. The company only supplies its goods to the building trade, not direct to the public."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-127"
+    },
+    {
+      "query": "site:learn.microsoft.com \"public computer\" security",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:17:00.823+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.microsoft.com",
+      "topResults": [
+        {
+          "title": "Public（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/PUBLIC/5420436",
+          "snippet": "9.ADJ Public is used to describe statements, actions, and events that are made or done in such a way that any member of the public can see them or be aware of them."
+        },
+        {
+          "title": "PUBLIC中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/public",
+          "snippet": "The police are appealing to the public for any information about the missing girl. The company only supplies its goods to the building trade, not direct to the public."
+        },
+        {
+          "title": "public是什么意思_ public的翻译_音标_读音_用法_例句_爱 ...",
+          "url": "https://www.iciba.com/word?w=+public",
+          "snippet": "爱词霸权威在线词典,为您提供 public的中文意思, public的用法讲解, public的读音, public的同义词, public的反义词, public的例句等英语服务。"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-128"
+    },
+    {
+      "query": "site:consumer.ftc.gov public computer security",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:17:00.823+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "consumer.ftc.gov"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:consumer.ftc.gov",
+      "topResults": [
+        {
+          "title": "Public（英语单词）_百度百科",
+          "url": "https://baike.baidu.com/item/PUBLIC/5420436",
+          "snippet": "9.ADJ Public is used to describe statements, actions, and events that are made or done in such a way that any member of the public can see them or be aware of them."
+        },
+        {
+          "title": "PUBLIC中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/public",
+          "snippet": "The police are appealing to the public for any information about the missing girl. The company only supplies its goods to the building trade, not direct to the public."
+        },
+        {
+          "title": "public是什么意思_ public的翻译_音标_读音_用法_例句_爱 ...",
+          "url": "https://www.iciba.com/word?w=+public",
+          "snippet": "爱词霸权威在线词典,为您提供 public的中文意思, public的用法讲解, public的读音, public的同义词, public的反义词, public的例句等英语服务。"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-129"
+    },
+    {
+      "query": "site:cisa.gov public computers keylogging security tips",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:21:37.351+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "cisa.gov"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:cisa.gov",
+      "topResults": [
+        {
+          "title": "EOR、薪资与合规平台 - 全球 | Remote",
+          "url": "https://remote.com/zh-cn",
+          "snippet": "Remote 可以和企业现有的 HR 系统协同运行。 我们的 集成能力 支持对接 Workday、BambooHR、HiBob、Personio 等人力资源信息系统 (HRIS)，以及 NetSuite、QuickBooks、Xero 等财务工具，确保员工和薪资数据保持同步。 其他工具可通过 Zapier 或 Remote API 对接。"
+        },
+        {
+          "title": "NETWORK中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/network",
+          "snippet": "It is thought that they worked in collusion with the terrorist network. The government has announced an ambitious programme to modernize the railway network. Beneath the city lies a labyrinthine network of tunnels. This new product line should be able to plug into our existing distribution network."
+        },
+        {
+          "title": "Windows - Microsoft 下载中心",
+          "url": "https://www.microsoft.com/zh-cn/download/windows",
+          "snippet": "自 2016 年 11 月起，只能从 Microsoft 更新目录下载 Microsoft Windows 更新。与以往一样，所有更新仍将通过 WSUS、SCCM 和 Windows 更新提供 - 此更改仅供手动下载。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-130"
+    },
+    {
+      "query": "site:support.microsoft.com \"public computer\" security",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-28T23:22:00.517+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "support.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:support.microsoft.com",
+      "topResults": [
+        {
+          "title": "Cybersecurity Alerts & Advisories - CISA",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+          "snippet": "Advisory DefinitionsCybersecurity AdvisoriesIndustrial Control Systems Advisories Alert: Provides succinct information on recent, ongoing, or high-impact cyber threats, plus associated mitigations, workarounds, and/or detections. Alerts typically include information on newly exploited or disclosed vulnerabilities, new…"
+        },
+        {
+          "title": "FTC机器人科技挑战赛-时间安排-报名-真题",
+          "url": "https://www.hanlin.com/ftc",
+          "snippet": "FTC机器人科技挑战赛FIRST Tech Challenge FIRST Tech Challenge（简称 FTC）是由美国 FIRST（For Inspiration and Recognition of Science and Technology，501 (c) (3) 非营利机构）主办，面向 7-12 年级（12-18 岁）中学生的国际性机器人赛事。"
+        },
+        {
+          "title": "Microsoft account | 立即登录或创建帐户 – Microsoft",
+          "url": "https://account.microsoft.com/account/Account?mkt=zh-CN",
+          "snippet": "你可能已拥有帐户 可以使用电子邮件地址、Skype ID 或电话号码登录到 Windows 电脑、Xbox 或 Microsoft 服务 (如 Microsoft 365)。 获取有关帐户的帮助 是否忘记了用户名或密码? 请访问 Microsoft 支持以获取帐户帮助和指导。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-131"
+    },
+    {
+      "query": "site:developer.apple.com SecKeychainCreate SecKeychainOpen Security framework deprecated macOS",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-29T08:09:34.827+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.apple.com",
+      "topResults": [
+        {
+          "title": "WorkBuddy 使用教程：16 章从安装到 MCP 与定时自动化 ...",
+          "url": "https://ai-tokens.cn/guides/workbuddy_tutorial.html",
+          "snippet": "腾讯 AI 办公智能体 WorkBuddy 的完整教程：三大工作模式、Skills、MCP 连接器、自动化、记忆系统、远程控制与积分管理，附实战指令模板。"
+        },
+        {
+          "title": "Swift",
+          "url": "https://www.swift.com/",
+          "snippet": "Swift is a global member-owned cooperative and the world’s leading provider of secure financial messaging services."
+        },
+        {
+          "title": "东京到上海航班查询,东京到上海航班时刻表【携程国际机票】",
+          "url": "https://flights.ctrip.com/international/Schedule/tyo-sha.html",
+          "snippet": "您正在查看携程为您提供的 东京到上海航班时刻表，携程同时提供 上海到东京机票查询 以及 上海酒店预订服务。"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-132"
+    },
+    {
+      "query": "site:developer.apple.com sandbox profile file-write-unlink sandbox-exec",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-29T21:30:29.624+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.apple.com",
+      "topResults": [
+        {
+          "title": "一文彻底搞懂windows10和11的沙盒（Sandbox）功能及自 ...",
+          "url": "https://zhuanlan.zhihu.com/p/559905922",
+          "snippet": "Windows 沙盒支持简单的配置文件，这些文件为 Sandbox 提供最少的自定义 参数集。 此功能可用于Windows 10版本 18342 或Windows 11。 Windows 沙盒配置文件的格式设置为 XML，并通过.wsb 文件扩展名与 Sandbox 关联。 配置文件使用户能够控制Windows 沙盒的以下方面："
+        },
+        {
+          "title": "张一元的哪款茉莉花茶最值得你推荐？",
+          "url": "https://www.zhihu.com/tardis/bd/ans/2017248599",
+          "snippet": "220元一斤的茉莉银芽，也是咱们张一元茉莉花茶中档花茶第一款，苗峰显露，香气扑鼻。 5、热卖款：茉莉二号毛尖 260元/斤 根据下花量不同，与茉莉银芽同为7窨的茉莉二号毛尖，香气有较大提升，茶叶茶胚选自福建毛尖为原材料，传统工艺，浓香、耐泡。"
+        },
+        {
+          "title": "FILE中文 (简体)翻译：剑桥词典 - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/file",
+          "snippet": "I've lost a file containing a lot of important documents. I deleted the file by accident. In 1982, the management ordered the deletion of all computer files on this subject. I've reorganized my files so that I can easily find what I'm looking for. Make a file for these documents and write \"finance\" on the tab."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-133"
+    },
+    {
+      "query": "site:opensource.apple.com sandbox-exec file-write-unlink",
+      "category": "security",
+      "tags": [
+        "security",
+        "site"
+      ],
+      "time": "2026-11-29T21:33:27.713+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "opensource.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:opensource.apple.com",
+      "topResults": [
+        {
+          "title": "Apple 账户 - 官方 Apple 支持",
+          "url": "https://support.apple.com/zh-cn/apple-account",
+          "snippet": "Apple 账户支持 Apple 账户，以前叫作 Apple ID，可供你访问所有 Apple 服务，并使你的所有设备实现无缝协作。"
+        },
+        {
+          "title": "安装 Windows 沙盒 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install",
+          "snippet": "安装 Windows 沙盒 使用任务栏上的搜索栏，并键入 打开或关闭 Windows 功能 来访问 Windows 可选功能工具。 选择“ Windows 沙盒 ”，然后点击“ 确定 ”。 如果系统提示你重启电脑，请执行此操作。 如果没有“ Windows 沙盒 ”选项，则表示你的电脑不满足运行 Windows 沙盒的要求。 如果你认为此分析不正确 ..."
+        },
+        {
+          "title": "Apple",
+          "url": "https://www.apple.com/",
+          "snippet": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support."
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-134"
+    },
+    {
+      "query": "site:developer.apple.com sandbox profiles network-outbound localhost",
+      "category": "security",
+      "tags": [
+        "docs",
+        "security",
+        "site"
+      ],
+      "time": "2026-11-30T02:35:40.452+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "developer.apple.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:developer.apple.com",
+      "topResults": [
+        {
+          "title": "SandBlaster: Reversing the Apple Sandbox",
+          "url": "https://arxiv.org/abs/1608.04303",
+          "snippet": "In order to limit the damage of malware on Mac OS X and iOS, Apple uses sandboxing, a kernel-level security layer that provides tight constraints for system calls. Particularly used for Apple iOS, sandboxing prevents apps from executing potentially dangerous actions, by defining rules in a sandbox profile. Investigati…"
+        },
+        {
+          "title": "michaelneale/agent-seatbelt-sandbox",
+          "url": "https://github.com/michaelneale/agent-seatbelt-sandbox",
+          "snippet": "using native macos sandboxing to stop data egress"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-135"
+    },
+    {
+      "query": "site:hunyuan.tencent.com Hy4",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:21:08.275+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "hunyuan.tencent.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:hunyuan.tencent.com",
+      "topResults": [
+        {
+          "title": "Hy4 正式发布",
+          "url": "https://hunyuan.tencent.com/research/hy4"
+        },
+        {
+          "title": "Tencent-Hunyuan/Hy4-preview",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4-preview"
+        },
+        {
+          "title": "Hy4 preview 发布",
+          "url": "https://hunyuan.tencent.com/research/hy4-preview"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-136"
+    },
+    {
+      "query": "site:hunyuan.tencent.com/research \"Hy4 flash\"",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:23:28.507+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "hunyuan.tencent.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:hunyuan.tencent.com",
+      "topResults": [
+        {
+          "title": "Hy4 正式发布",
+          "url": "https://hunyuan.tencent.com/research/hy4"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-137"
+    },
+    {
+      "query": "site:minimax.io M3.1-Flash",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:24:31.882+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "minimax.io"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:minimax.io",
+      "topResults": [
+        {
+          "title": "MiniMax M3.1 Flash is Now Generally Available",
+          "url": "https://code.minimax.io/tools/m3.1-flash"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-138"
+    },
+    {
+      "query": "site:platform.minimax.io M3.1-Flash",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:24:31.882+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "platform.minimax.io"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:platform.minimax.io",
+      "topResults": [
+        {
+          "title": "MiniMax M3.1 Flash is Now Generally Available",
+          "url": "https://code.minimax.io/tools/m3.1-flash"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-139"
+    },
+    {
+      "query": "site:huggingface.co/MiniMaxAI M3.1-Flash",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:24:31.882+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "huggingface.co"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:huggingface.co",
+      "topResults": [
+        {
+          "title": "MiniMax M3.1 Flash is Now Generally Available",
+          "url": "https://code.minimax.io/tools/m3.1-flash"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-140"
+    },
+    {
+      "query": "site:huggingface.co/Qwen Qwen3.8-Max",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:26:35.316+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "huggingface.co"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:huggingface.co",
+      "topResults": [
+        {
+          "title": "w8sgms4l8e/qwen3.8-max-api-ja",
+          "url": "https://github.com/w8sgms4l8e/qwen3.8-max-api-ja"
+        },
+        {
+          "title": "gnsxh528i2/qwen3.8-max-api-fr",
+          "url": "https://github.com/gnsxh528i2/qwen3.8-max-api-fr"
+        },
+        {
+          "title": "MiaAI-Lab/Qwen3.8-Max-100-HTML-Files",
+          "url": "https://github.com/MiaAI-Lab/Qwen3.8-Max-100-HTML-Files"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-141"
+    },
+    {
+      "query": "site:qwen.ai/blog Qwen4-Max",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:31:09.534+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "qwen.ai"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:qwen.ai",
+      "topResults": [
+        {
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-142"
+    },
+    {
+      "query": "site:qwen.ai \"2026-11-16\"",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:31:09.534+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "qwen.ai"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:qwen.ai",
+      "topResults": [
+        {
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-143"
+    },
+    {
+      "query": "site:huggingface.co/XiaomiMiMo MiMo-V2.6",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:32:12.816+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "huggingface.co"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:huggingface.co",
+      "topResults": [
+        {
+          "title": "MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks",
+          "url": "https://github.com/MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks"
+        },
+        {
+          "title": "tonyd2wild/MiMo-V2.6-Flash-DGX-Spark-Recipe",
+          "url": "https://github.com/tonyd2wild/MiMo-V2.6-Flash-DGX-Spark-Recipe"
+        },
+        {
+          "title": "47thtechcorner/RayCodes_MiMo-V2.6",
+          "url": "https://github.com/47thtechcorner/RayCodes_MiMo-V2.6"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-144"
+    },
+    {
+      "query": "site:mimo.xiaomi.com MiMo-V2.6",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:32:12.816+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "mimo.xiaomi.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:mimo.xiaomi.com",
+      "topResults": [
+        {
+          "title": "MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks",
+          "url": "https://github.com/MiaAI-Lab/MiMo-V2.6-Flash-2x-DGX-Sparks"
+        },
+        {
+          "title": "tonyd2wild/MiMo-V2.6-Flash-DGX-Spark-Recipe",
+          "url": "https://github.com/tonyd2wild/MiMo-V2.6-Flash-DGX-Spark-Recipe"
+        },
+        {
+          "title": "47thtechcorner/RayCodes_MiMo-V2.6",
+          "url": "https://github.com/47thtechcorner/RayCodes_MiMo-V2.6"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-145"
+    },
+    {
+      "query": "site:hunyuan.tencent.com/research/hy4 \"November 4, 2026\"",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:45:07.240+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "hunyuan.tencent.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:hunyuan.tencent.com",
+      "topResults": [
+        {
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-146"
+    },
+    {
+      "query": "site:qwen.ai/blog?id=qwen4-max \"Qwen4-Max\"",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-11-30T22:45:07.240+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "qwen.ai"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:qwen.ai",
+      "topResults": [
+        {
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-147"
+    },
+    {
+      "query": "site:openai.com codex app download mac",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-12-01T07:48:16.889+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "openai.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:openai.com",
+      "topResults": [
+        {
+          "title": "Evaluation of OpenAI Codex for HPC Parallel Programming Models Kernel Generation",
+          "url": "https://arxiv.org/abs/2306.15121"
+        },
+        {
+          "title": "How to Download & Install Codex App on macOS (2026): Complete Setup ...",
+          "url": "https://search.brave.com/go/v1/AT0ptu5D4KtUaw4LMAGH94ktIu4qN-ZnBjCTKzTuhrDwTB3w4N9NkuXYMm6eOZ1HYQT6xuj91A2RtFwL78DgNELCQYuemOrqJx9nvfCvCtrigkjgdb1msnYGfIbJUG8IBaV7EoA4yyJ7U1vaq-mn8sFplvz-t7lzyUxN77_iG-c1azXD4k6EVv2aO1bhd6MNC7QRLRsCeqR3-KOPedLzQWkeqQXVbN5g9euAJWj4Y5YK"
+        },
+        {
+          "title": "Looking for Intel Mac users to test the Codex app - Codex - OpenAI ...",
+          "url": "https://search.brave.com/go/v1/AWIpsI4ACxzkaw4LMAEmSclRt5s1VNJSJYk_jfeLjs1MMc83nh4lcap0x1BW9oJLQE2Os-izsAQIAETb9ks7T8dRbnYcc3RZ4hDQ7_nmTpzQnHAVVfMbcJuESDHx4FmrOMiY7TLgT0pmvZ03nh4iSc8jrDD0p8mYueNcMY8SOWsFyvUFSaSzso5ndhHdaR-ZJ3BPdDaktG3IwFLfKzLGx1MSick73QDRkGNqIJDfy-hZOlWrFicCgOHpMx-rQQ44ix1ERYuYnCig2AE"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-148"
+    },
+    {
+      "query": "site:chromewebstore.google.com \"Codex\" \"OpenAI\"",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-12-01T07:57:36.673+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "chromewebstore.google.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:chromewebstore.google.com",
+      "topResults": [
+        {
+          "title": "Codex Limit Coach - Chrome Web Store",
+          "url": "https://search.brave.com/go/v1/ASpwIjxrCRuFaw4NTAHEj2Bd2fMrP3nDjSabuvOhgWgM9lzOVM0As4VeAkj74Iml1nGUkDt8g80gGrTioQYdN58F17QLBRPbjZ9J-PLQltil3eMEF3udzsQSq2MYNzsw3Ez8UYMU-e9hbg3aw_cX5DR5KPqBq3ylY313KIhj-vV5XN1dHhRDOdC94j0CMxIhwrwl01Ptj5n_0qpnaXKzviZxDoiZFn7Cg99H3IEGPGnjEv5Fk-79xXIp7-1Gqm5TqTTQWVh4X9rS8Ix29Ao"
+        },
+        {
+          "title": "Codex Usage Tracker - Chrome Web Store",
+          "url": "https://search.brave.com/go/v1/ASpwIjxrCRuFaw4NTAHEj2Bd2fMrP3nDjSabuvOhgxwJ2LN6L9JYb76GjHkdOuj0RQn2oOpuL7KsSSZCg6KoEhNRLut_3hHjCSnvNwOlag3REEzxfTmrVdd7TyVTVw_sy_e1ypRzk7agClc_d6FyytN5im7HZ9aYmSWvCdQXso86vAuaDOHXm56260XxJ7EGoIqedWZxX2Mz3s1UW2qAZ7YWGbuyIBbH1a7pEwjYd61Ppz8vQyLJzcgp_hg4xhx39daDL5MCyBcn9c5zFep9CQ"
+        },
+        {
+          "title": "MyQuota for ChatGPT Codex Usage Tracker - Chrome Web Store",
+          "url": "https://search.brave.com/go/v1/ASpwIjxrCRuFaw4NTAHEj2Bd2fMrP3nDjSabuvOhgjT1mnUZQPq1VGbv4Gmr9TNWtoKui_Pq9ZDNwrK9p5MhiGGnFP2P_KR_8aL8f7198GUX5OLICnBX3gojwxdnuUoZWEfQwTtu3wLTLgiZEuRwI0FA6R6Z_VYoH-E9XTSdGxzZfxlU7tt8jDYUxEjpasnP679XFwHPFfGOK_TSDMfuAcBlBqCCl9aPAqYSKjNxGO_nPP6r2DP770LiKg0lLQs8U-0S3J8I0wcVMZba6XVMWECujpvRCw"
+        }
+      ],
+      "topResultsScope": "query",
+      "evidenceStrength": 3,
+      "id": "HQ-149"
+    },
+    {
+      "query": "site:learn.microsoft.com Edge native messaging macOS NativeMessagingHosts path",
+      "category": "site",
+      "tags": [
+        "site"
+      ],
+      "time": "2026-12-01T08:49:30.218+08:00",
+      "resultIsError": false,
+      "expectedSources": [
+        "learn.microsoft.com"
+      ],
+      "expectedUrls": [],
+      "expectedSourceBasis": "explicit site:learn.microsoft.com",
+      "topResults": [
+        {
+          "title": "Native messaging - Microsoft Edge Developer documentation | Microsoft ...",
+          "url": "https://search.brave.com/go/v1/AdcRDVO6MxIkaw4ZfAFD597aBHQYartcRuWt0DexgO5PLe5XiJIfjBDrfnfl_zMGcTAQT3WpQ0Bw_tuGB8-acdtbJfD551rDVyUr70x-jLwffE6zxWbKyy8S8_KFe44uRSdvkLs0IV8M6RIV6L_QQtdWkEwdNUmeC0YGWvG9LpDDXypYimwao5va2qCibG103ILdF5yAGW3xSnTKsRZMMIrjLDkuAI060p0sA_3giVOUJt7auIVXEMpIUU3ks9JJU07w3b9U0VgVX9hb_bcP"
+        },
+        {
+          "title": "[PM-44827] fix: Install Brave native messaging manifest on macOS ...",
+          "url": "https://search.brave.com/go/v1/AbeB7D1HoMwoaw4ZfAFPThAavayA_H1ozlPJGF0qhYLlgDupGU2qQVzD8jldgazXSD-HvZcVGv-QwKSl2u2vaZzysvAE9azzE8pDN_LfMwdgNXQp0vh0uxLcwL6yMkaCaSfwoyfnyDFhczEOWZ0IU8yqSPyBzOZCQDSQUxDw2rgCdX6vBL8-cPy3EPMyuXk07h57jcOMR3igR4BruXab_28F"
+        },
+        {
+          "title": "Porting Extension from Chrome : macOS Native Messaging | Opera forums",
+          "url": "https://search.brave.com/go/v1/Ab__elacd9Csaw4ZfAF97QMseZ3p4aN2xj2TPqSEjno5MIgFvPrvu0snHD1eHN0TWuwSV1fhohGgkamDx-rWUDIBt8_1p7ssQEsHZfKdOfNqjqFDOg_YE_zVPnmZEDqbHiVcFfWTDsxeks0X3IfK-zJYLGg06GMOe3q2buAJPWIQ3cMabzhHCU6NYiMMqieK973xs-8scan1EV4ng9mQAI-pAHwfWup5u2UVOZD3E1Zr1eE--WiJeD0VNuy2Q141uAvsr-83SVzE6qQB"
+        }
+      ],
+      "topResultsScope": "call",
+      "evidenceStrength": 3,
+      "id": "HQ-150"
+    }
+  ]
+}

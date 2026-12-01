@@ -1,0 +1,860 @@
+{
+  "generatedAt": "2026-12-01T03:33:02.758Z",
+  "qrels": {
+    "total": 138,
+    "byProvider": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 31,
+      "news": 13,
+      "npm": 11,
+      "site": 35,
+      "security": 3,
+      "knowledge": 5
+    },
+    "byMethod": {
+      "dsh_history_expected_domain": 130,
+      "provider_test_anchor": 8
+    }
+  },
+  "options": {
+    "mode": "both",
+    "config": "eval/provider-config.json",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "base": {
+      "total": 5,
+      "pass": 5,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      }
+    },
+    "enhanced": {
+      "total": 5,
+      "pass": 5,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 5,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      }
+    },
+    "delta": {
+      "@1": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@3": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@5": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@10": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@20": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q-local-knowledge-rollback",
+      "provider": "knowledge",
+      "query": "rollback",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 98,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 97,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "rollback"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-rollback",
+        "query": "rollback",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 69
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-rollback",
+      "provider": "knowledge",
+      "query": "rollback",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 3,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "rollback"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-rollback",
+        "query": "rollback",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 69
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-roll-prefix",
+      "provider": "knowledge",
+      "query": "roll",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 2,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "roll"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-roll-prefix",
+        "query": "roll",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 113
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-roll-prefix",
+      "provider": "knowledge",
+      "query": "roll",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 2,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "roll"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-roll-prefix",
+        "query": "roll",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 113
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-cjk",
+      "provider": "knowledge",
+      "query": "回滚",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 4,
+      "items": [
+        {
+          "id": "d1fd4347f9eb070cc73230b2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "回滚",
+          "snippet": "# 回滚 回滚会恢复最后一个已知稳定的版本。部署失败时保留旧产物，并在重新开放流量前验证恢复结果。",
+          "content": "# 回滚\n\n回滚会恢复最后一个已知稳定的版本。部署失败时保留旧产物，并在重新开放流量前验证恢复结果。\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 4,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "回",
+              "滚"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-cjk",
+        "query": "回滚",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "回滚",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 158
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-cjk",
+      "provider": "knowledge",
+      "query": "回滚",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 4,
+      "items": [
+        {
+          "id": "d1fd4347f9eb070cc73230b2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "回滚",
+          "snippet": "# 回滚 回滚会恢复最后一个已知稳定的版本。部署失败时保留旧产物，并在重新开放流量前验证恢复结果。",
+          "content": "# 回滚\n\n回滚会恢复最后一个已知稳定的版本。部署失败时保留旧产物，并在重新开放流量前验证恢复结果。\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 3,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "回",
+              "滚"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-cjk",
+        "query": "回滚",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "回滚",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 158
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-diacritic",
+      "provider": "knowledge",
+      "query": "cafe",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "d11806b912bb4928b7aacd89",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Café",
+          "snippet": "# Café The café fixture verifies diacritic-insensitive matching while preserving the original spelling in citations.",
+          "content": "# Café\n\nThe café fixture verifies diacritic-insensitive matching while preserving the original spelling in citations.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 2,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "cafe"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-diacritic",
+        "query": "cafe",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Café",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 308
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-diacritic",
+      "provider": "knowledge",
+      "query": "cafe",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "d11806b912bb4928b7aacd89",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Café",
+          "snippet": "# Café The café fixture verifies diacritic-insensitive matching while preserving the original spelling in citations.",
+          "content": "# Café\n\nThe café fixture verifies diacritic-insensitive matching while preserving the original spelling in citations.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 1,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "cafe"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-diacritic",
+        "query": "cafe",
+        "provider": "knowledge",
+        "relevantTitles": [
+          {
+            "title": "Café",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 308
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-fenced",
+      "provider": "knowledge",
+      "query": "fencedcanarytoken",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 148,
+      "items": [
+        {
+          "id": "3caa11de16b0494f0a251b6c",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Fenced Code",
+          "snippet": "# Fenced Code ```text fencedcanarytoken ``` The token inside a fenced block is indexable but must not create a false Markdown heading.",
+          "content": "# Fenced Code\n\n```text\nfencedcanarytoken\n```\n\nThe token inside a fenced block is indexable but must not create a false Markdown heading.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 147,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "fencedcanarytoken"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-fenced",
+        "query": "fencedcanarytoken",
+        "provider": "knowledge",
+        "relevantTextIncludes": [
+          {
+            "text": "fencedcanarytoken",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 292
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-local-knowledge-fenced",
+      "provider": "knowledge",
+      "query": "fencedcanarytoken",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 67,
+      "items": [
+        {
+          "id": "3caa11de16b0494f0a251b6c",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Fenced Code",
+          "snippet": "# Fenced Code ```text fencedcanarytoken ``` The token inside a fenced block is indexable but must not create a false Markdown heading.",
+          "content": "# Fenced Code\n\n```text\nfencedcanarytoken\n```\n\nThe token inside a fenced block is indexable but must not create a false Markdown heading.\n",
+          "score": 1
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 66,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "fencedcanarytoken"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-local-knowledge-fenced",
+        "query": "fencedcanarytoken",
+        "provider": "knowledge",
+        "relevantTextIncludes": [
+          {
+            "text": "fencedcanarytoken",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/knowledge.test.mjs",
+          "line": 292
+        },
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Local knowledge query and anchor are taken from an existing provider test and reproduced under eval/knowledge."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    }
+  ]
+}
