@@ -8,6 +8,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 
 - v0.2.0 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0
 - v0.3.1 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.1
+- v0.3.2 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.2
 - v0.3 工作树当前：278/278 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
 - 官方 MCP SDK 互操作 PASS。
 - DSH 真实安装链与 GUI 安装 PASS。
@@ -44,6 +45,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - GitHub topics、homepage、Discussions 已启用；已创建 announcement、feedback 与 roadmap discussion。
 - CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
 - `agent-search` npm bin、MCP Registry manifest、examples、npm publish workflow 已加入。
+- 直接 GitHub `npx` 安装已验证：`npx -y github:Mizar-Silexeth/agent-search-core#v0.3.2 --help`。
 - HN/Reddit/X launch 文案已准备，尚未代表主人发布。
 - npm 发布仍等待主人登录。
 
