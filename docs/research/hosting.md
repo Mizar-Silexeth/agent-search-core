@@ -161,4 +161,13 @@ local /search without token  401 {"error":"unauthorized"}
 local /search with token     200
 ```
 
-未启动公网 quick tunnel，只验证了二进制与脚本状态。
+公网 quick tunnel 已启动并验证：
+
+```text
+public URL: https://nuke-understood-waterproof-rear.trycloudflare.com
+GET /health                  200 {"ok":true}
+POST /search without token   401 {"error":"unauthorized"}
+POST /search with token      200
+```
+
+该 URL 是临时 quick tunnel，重启后会变化；token 从 macOS Keychain 的 `agent-search-core-api-token` 读取。

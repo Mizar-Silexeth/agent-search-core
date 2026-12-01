@@ -1,6 +1,6 @@
 # Publication checklist
 
-This document records the public-release audit for `agent-search-core`. It is a checklist, not a claim that a release has already been published.
+This document records the public-release audit for `agent-search-core`. Version `v0.2.0` is published at https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0.
 
 ## 1. Public hygiene
 
@@ -34,7 +34,7 @@ This document records the public-release audit for `agent-search-core`. It is a 
 | npm tarball | `dist/`, `README.md`, `LICENSE` per `package.json.files` | Run `npm run build`, then `npm pack --dry-run`; inspect the tarball file list before publishing. |
 | DSH bundle adapter | `dsh-adapter/` when populated | Review manifest and patch separately; it is not included in the npm `files` list. |
 | Evaluation evidence | `eval/qrels.json`, sanitized history, targeted smoke runs | Publish as reproducibility evidence, not as a claim of full live coverage. |
-| Changelog/tag | Recommended `v0.2.0` source tag | Create only after owner approval; no tag or commit was created by this audit. |
+| Changelog/tag | `v0.2.0` source tag | Published; GitHub release includes `agent-search-core-0.2.0.tgz`. |
 
 Current `package.json` has `"private": true`. This intentionally blocks accidental npm publication. Changing it is a release-owner decision and was not done here.
 
@@ -68,17 +68,17 @@ node scripts/eval-v2.mjs --replay eval/runs/security-smoke.json
 3. **No full 138-case live ablation.** Targeted live smoke and replay are available; a full live run may encounter upstream rate limits.
 4. **Upstream APIs can change.** GitHub, npm, arXiv, Crossref, security, RSS, docs, and site providers depend on external schemas and availability.
 5. **Local knowledge deployment is operator-controlled.** Roots must be trusted; returned local paths are redacted by default.
-6. **Release assets are not yet published.** This document does not authorize npm publication, repository visibility changes, tagging, or pushing.
-7. **Deployment script portability.** `deploy/cloudflared.sh` still contains a workstation-specific default binary path. It has a `PATH` fallback, but the default should be removed or made portable before release.
+6. **Hosting is ephemeral.** The public quick tunnel is protected by Bearer auth, but its URL changes when the tunnel restarts. A stable domain requires a named Cloudflare tunnel or another hosting provider.
+7. **Quick tunnel lifecycle.** The tunnel process is supervised by `deploy/cloudflared.sh`; a machine reboot or process crash requires restarting it. The API token remains required.
 
 ## 6. Release-owner checklist
 
-- [ ] Review `git diff` for README/docs only.
-- [ ] Run `npm test` and `npm run typecheck`.
-- [ ] Run `npm run build` and inspect `dist/` for machine-specific paths.
-- [ ] Run `npm pack --dry-run` and inspect packaged files.
-- [ ] Confirm qrels/history metadata remains sanitized after any regeneration.
-- [ ] Parameterize the workstation-specific default in `deploy/cloudflared.sh`.
-- [ ] Decide whether to set `private: false` for npm; do not do so implicitly.
-- [ ] Tag `v0.2.0` only after approval.
+- [x] Review `git diff` for README/docs only.
+- [x] Run `npm test` and `npm run typecheck`.
+- [x] Run `npm run build` and inspect `dist/` for machine-specific paths.
+- [x] Run `npm pack --dry-run` and inspect packaged files.
+- [x] Confirm qrels/history metadata remains sanitized after any regeneration.
+- [x] Parameterize the workstation-specific default in `deploy/cloudflared.sh`.
+- [x] Decide whether to set `private: false` for npm; it remains `private: true` to prevent accidental npm publication.
+- [x] Tag `v0.2.0` after approval.
 - [ ] Enable repository secret scanning and review public visibility settings.
