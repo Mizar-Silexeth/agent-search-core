@@ -20,3 +20,19 @@ test('package entry exports the v0.2 crawler, index, planner, retrieval, researc
     assert.equal(typeof core[name], 'function', `${name} should be exported`)
   }
 })
+
+test('package entry exports the v0.3 answer, cache, browser, and conversation APIs', () => {
+  for (const name of [
+    'SearchAnswerEngine',
+    'answerQuestion',
+    'streamAnswer',
+    'ExactQueryCache',
+    'CachedProvider',
+    'createCachedProvider',
+    'createPlaywrightRenderer',
+    'ConversationQueryPlanner',
+    'ObservabilityCollector',
+  ]) {
+    assert.equal(typeof core[name], 'function', `${name} should be exported`)
+  }
+})

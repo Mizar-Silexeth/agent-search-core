@@ -108,7 +108,7 @@ function trimRange(content: string, start: number, end: number): TextRange {
 /** Sentence ranges keep original offsets, so every returned quote remains slice-verifiable. */
 export function sentenceRanges(content: string): TextRange[] {
   const ranges: TextRange[] = []
-  const pattern = /[^。！？!?;\n]+[。！？!?;\n]?/g
+  const pattern = /[^。！？!?\n]+?(?:[。！？!?]+|\.(?=\s|$)|[\n]|$)/g
   for (const match of content.matchAll(pattern)) {
     const start = match.index ?? 0
     const range = trimRange(content, start, start + match[0].length)

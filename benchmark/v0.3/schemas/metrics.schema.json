@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Search Core benchmark metrics",
+  "type": "object",
+  "required": ["retrieval", "latency", "citation", "claims", "reliability"],
+  "properties": {
+    "retrieval": {
+      "type": "object",
+      "properties": {
+        "recallAtK": { "type": "object" },
+        "mrrAtK": { "type": "object" },
+        "ndcgAtK": { "type": "object" }
+      }
+    },
+    "latency": {
+      "type": "object",
+      "properties": {
+        "p50Ms": { "type": ["number", "null"] },
+        "p95Ms": { "type": ["number", "null"] },
+        "p99Ms": { "type": ["number", "null"] }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "properties": {
+        "precision": { "type": ["number", "null"] },
+        "coverage": { "type": ["number", "null"] }
+      }
+    },
+    "claims": {
+      "type": "object",
+      "properties": {
+        "unsupportedRate": { "type": ["number", "null"] },
+        "uncitedRate": { "type": ["number", "null"] }
+      }
+    },
+    "reliability": {
+      "type": "object",
+      "properties": {
+        "providerFailureRate": { "type": ["number", "null"] },
+        "timeoutRate": { "type": ["number", "null"] },
+        "zeroResultRate": { "type": ["number", "null"] }
+      }
+    }
+  }
+}

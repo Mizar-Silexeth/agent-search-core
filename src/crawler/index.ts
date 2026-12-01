@@ -2,10 +2,13 @@ import { createHash } from 'node:crypto'
 import type { EvidenceCitation } from '../types.js'
 import { SqliteFrontier } from './frontier.js'
 import { CrawlerHttpError, fetchResource } from './http.js'
+import type { FetchedResource } from './http.js'
 import { extractCrawlDocument } from './html.js'
+import { assertUrlNetworkPolicy, CrawlerNetworkPolicyError } from './network.js'
 import { parseRobots } from './robots.js'
 import type { RobotsPolicy } from './robots.js'
 import type {
+  BrowserRenderer,
   CrawlDiagnostic,
   CrawlDocument,
   CrawlItemResult,
@@ -19,6 +22,9 @@ import type {
 import { canonicalHttpUrl, hostKey, parseHttpUrl, titleFromUrl } from './url.js'
 
 export type {
+  BrowserRenderRequest,
+  BrowserRenderResult,
+  BrowserRenderer,
   CrawlDiagnostic,
   CrawlDocument,
   CrawlItemResult,
@@ -35,6 +41,8 @@ export { SqliteFrontier } from './frontier.js'
 export { parseRobots } from './robots.js'
 export { classifyIpAddress, assertUrlNetworkPolicy } from './network.js'
 export { extractCrawlDocument } from './html.js'
+export { createPlaywrightRenderer } from './browser.js'
+export type { PlaywrightRendererOptions } from './browser.js'
 
 interface ResolvedCrawlerOptions {
   readonly dbPath: string
@@ -49,6 +57,9 @@ interface ResolvedCrawlerOptions {
   readonly allowInsecureLocalhost: boolean
   readonly respectRobots: boolean
   readonly followLinks: boolean
+  readonly renderer: BrowserRenderer | undefined
+  readonly render: boolean
+  readonly browserTimeoutMs: number
   readonly maxContentChars: number
   readonly maxLinksPerPage: number
   readonly fetchImpl: typeof fetch | undefined
@@ -82,6 +93,8 @@ const DEFAULTS = {
   allowInsecureLocalhost: false,
   respectRobots: true,
   followLinks: true,
+  render: false,
+  browserTimeoutMs: 15_000,
   maxContentChars: 50_000,
   maxLinksPerPage: 100,
 } as const
@@ -108,6 +121,9 @@ function resolveOptions(options: CrawlerOptions): ResolvedCrawlerOptions {
     allowInsecureLocalhost: options.allowInsecureLocalhost ?? DEFAULTS.allowInsecureLocalhost,
     respectRobots: options.respectRobots ?? DEFAULTS.respectRobots,
     followLinks: options.followLinks ?? DEFAULTS.followLinks,
+    renderer: options.renderer,
+    render: options.render ?? DEFAULTS.render,
+    browserTimeoutMs: integer(options.browserTimeoutMs, DEFAULTS.browserTimeoutMs, 1, 120_000),
     maxContentChars: integer(options.maxContentChars ?? options.maxChars, DEFAULTS.maxContentChars, 100, 200_000),
     maxLinksPerPage: integer(options.maxLinksPerPage, DEFAULTS.maxLinksPerPage, 0, 5_000),
     fetchImpl: options.fetchImpl,
@@ -132,6 +148,27 @@ function diagnostic(
 
 function abortError(signal: AbortSignal): Error {
   return signal.reason instanceof Error ? signal.reason : new Error('The operation was aborted')
+}
+
+function raceWithSignal<T>(promise: Promise<T>, signal: AbortSignal): Promise<T> {
+  if (signal.aborted) return Promise.reject(abortError(signal))
+  return new Promise<T>((resolve, reject) => {
+    const onAbort = (): void => {
+      signal.removeEventListener('abort', onAbort)
+      reject(abortError(signal))
+    }
+    signal.addEventListener('abort', onAbort, { once: true })
+    promise.then(
+      value => {
+        signal.removeEventListener('abort', onAbort)
+        resolve(value)
+      },
+      error => {
+        signal.removeEventListener('abort', onAbort)
+        reject(error)
+      },
+    )
+  })
 }
 
 function sleep(ms: number, signal: AbortSignal): Promise<void> {
@@ -350,32 +387,96 @@ export class Crawler {
     const { job, signal, stats, diagnostics } = input
     const started = Date.now()
     let pageRequestStarted = false
+    let usedBrowser = false
+    let browserTitle: string | undefined
+    const validatedUrls = new Set<string>()
     const headers: Record<string, string> = {}
     if (job.etag !== undefined) headers['if-none-match'] = job.etag
     if (job.lastModified !== undefined) headers['if-modified-since'] = job.lastModified
 
+    const validatePageRequest = async (url: URL, requestSignal: AbortSignal): Promise<void> => {
+      const key = url.toString()
+      if (validatedUrls.has(key)) return
+      try {
+        await assertUrlNetworkPolicy(url, { allowInsecureLocalhost: this.#options.allowInsecureLocalhost }, requestSignal)
+      } catch (error) {
+        if (error instanceof CrawlerNetworkPolicyError) {
+          throw new CrawlerHttpError('redirect_blocked', error.message, { url: url.toString() })
+        }
+        throw error
+      }
+      const policy = await this.#getRobots(url, requestSignal, diagnostics)
+      if (!policy.isAllowed(url)) {
+        throw new CrawlerHttpError('robots_blocked', `robots.txt disallows ${url.toString()}`, { url: url.toString() })
+      }
+      await this.#waitForHost(hostKey(url), Math.max(this.#options.perHostDelayMs, policy.crawlDelayMs), requestSignal)
+      validatedUrls.add(key)
+      if (!pageRequestStarted) {
+        pageRequestStarted = true
+        stats.fetched += 1
+      }
+    }
+
     try {
-      const response = await fetchResource(job.url, {
-        signal,
-        timeoutMs: this.#options.timeoutMs,
-        maxBytes: this.#options.maxResponseBytes,
-        maxRedirects: this.#options.maxRedirects,
-        userAgent: this.#options.userAgent,
-        allowInsecureLocalhost: this.#options.allowInsecureLocalhost,
-        fetchImpl: this.#options.fetchImpl,
-        headers,
-        beforeRequest: async (url, requestSignal) => {
-          const policy = await this.#getRobots(url, requestSignal, diagnostics)
-          if (!policy.isAllowed(url)) {
-            throw new CrawlerHttpError('robots_blocked', `robots.txt disallows ${url.toString()}`, { url: url.toString() })
+      let response: FetchedResource | undefined
+      if (this.#options.render) {
+        if (this.#options.renderer === undefined) {
+          diagnostics.push(diagnostic('warn', 'crawl_browser_unavailable', 'Browser rendering was requested but no renderer was injected'))
+        } else {
+          try {
+            await validatePageRequest(new URL(job.url), signal)
+            const browserTimeout = AbortSignal.timeout(this.#options.browserTimeoutMs)
+            const browserSignal = AbortSignal.any([signal, browserTimeout])
+            const rendered = await raceWithSignal(this.#options.renderer.render({
+              url: job.url,
+              signal: browserSignal,
+              timeoutMs: this.#options.browserTimeoutMs,
+              maxBytes: this.#options.maxResponseBytes,
+              userAgent: this.#options.userAgent,
+              validateUrl: url => validatePageRequest(url, browserSignal),
+            }), browserSignal)
+            if (Buffer.byteLength(rendered.html, 'utf8') > this.#options.maxResponseBytes) {
+              throw new Error(`Rendered HTML exceeds ${this.#options.maxResponseBytes} bytes`)
+            }
+            if ((rendered.status ?? 200) >= 400) throw new Error(`Rendered page returned HTTP ${rendered.status ?? 200}`)
+            const renderedUrl = canonicalHttpUrl(rendered.finalUrl) ?? rendered.finalUrl
+            await validatePageRequest(new URL(renderedUrl), signal)
+            response = {
+              url: renderedUrl,
+              status: rendered.status ?? 200,
+              body: rendered.html,
+              contentType: 'text/html; charset=utf-8',
+              redirected: renderedUrl !== job.url,
+              redirectChain: renderedUrl === job.url ? [job.url] : [job.url, renderedUrl],
+            }
+            browserTitle = rendered.title
+            usedBrowser = true
+          } catch (error) {
+            if (signal.aborted) throw error
+            diagnostics.push(diagnostic('warn', 'crawl_browser_render_failed', error instanceof Error ? error.message : String(error), {
+              url: job.url,
+              durationMs: Date.now() - started,
+            }))
+            validatedUrls.clear()
           }
-          await this.#waitForHost(hostKey(url), Math.max(this.#options.perHostDelayMs, policy.crawlDelayMs), requestSignal)
-          if (!pageRequestStarted) {
-            pageRequestStarted = true
-            stats.fetched += 1
-          }
-        },
-      })
+        }
+      }
+
+      if (!usedBrowser) {
+        response = await fetchResource(job.url, {
+          signal,
+          timeoutMs: this.#options.timeoutMs,
+          maxBytes: this.#options.maxResponseBytes,
+          maxRedirects: this.#options.maxRedirects,
+          userAgent: this.#options.userAgent,
+          allowInsecureLocalhost: this.#options.allowInsecureLocalhost,
+          fetchImpl: this.#options.fetchImpl,
+          headers,
+          beforeRequest: validatePageRequest,
+        })
+      }
+
+      if (response === undefined) throw new Error('Crawl did not produce a fetch or render response')
 
       if (response.status === 304) {
         this.#frontier.complete(job.url, {
@@ -402,7 +503,7 @@ export class Crawler {
       )
       if (extracted.content.length === 0) throw new Error('Page contained no extractable readable text')
       const finalUrl = canonicalHttpUrl(response.url) ?? response.url
-      const title = extracted.title ?? titleFromUrl(new URL(finalUrl))
+      const title = extracted.title ?? browserTitle ?? titleFromUrl(new URL(finalUrl))
       const hash = contentHash(extracted.content)
       const duplicate = this.#frontier.registerContentHash(job.url, job.contentHash, hash)
 
@@ -438,6 +539,7 @@ export class Crawler {
         citations: citationFor(title, extracted.content),
         metadata: {
           contentType: response.contentType,
+          renderer: usedBrowser ? 'browser' : 'static',
           depth: job.depth,
           redirected: response.redirected,
           ...(response.etag === undefined ? {} : { etag: response.etag }),

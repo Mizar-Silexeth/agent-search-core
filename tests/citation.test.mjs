@@ -3,6 +3,7 @@ import { once } from 'node:events'
 import { createServer } from 'node:http'
 import test from 'node:test'
 import { assessClaim } from '../dist/src/citation/index.js'
+import { sentenceRanges } from '../dist/src/citation/text.js'
 
 function evidence(overrides = {}) {
   const content = overrides.content ?? 'SQLite vec provides vector search for local applications.'
@@ -22,6 +23,13 @@ function evidence(overrides = {}) {
     ...overrides,
   }
 }
+
+test('sentence ranges split English sentences without breaking domains or decimals', () => {
+  const content = 'Node.js v1.2 works. It returns evidence. Done!'
+  const ranges = sentenceRanges(content)
+  assert.deepEqual(ranges.map(range => range.text), ['Node.js v1.2 works.', 'It returns evidence.', 'Done!'])
+  for (const range of ranges) assert.equal(content.slice(range.start, range.end), range.text)
+})
 
 async function withServer(handler, run) {
   const server = createServer(handler)

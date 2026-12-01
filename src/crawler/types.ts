@@ -28,6 +28,10 @@ export interface CrawlerOptions {
   readonly allowInsecureLocalhost?: boolean
   readonly respectRobots?: boolean
   readonly followLinks?: boolean
+  /** Optional browser renderer. Browser rendering is disabled unless render is true. */
+  readonly renderer?: BrowserRenderer
+  readonly render?: boolean
+  readonly browserTimeoutMs?: number
   readonly maxContentChars?: number
   /** Alias used by the CLI/MCP adapter. */
   readonly maxChars?: number
@@ -44,6 +48,28 @@ export interface CrawlRequestOptions {
   readonly depth?: number
   readonly force?: boolean
   readonly followLinks?: boolean
+}
+
+export interface BrowserRenderRequest {
+  readonly url: string
+  readonly signal: AbortSignal
+  readonly timeoutMs: number
+  readonly maxBytes: number
+  readonly userAgent: string
+  /** Called for the initial navigation, every redirect, and every subresource. */
+  readonly validateUrl: (url: URL) => Promise<void>
+}
+
+export interface BrowserRenderResult {
+  readonly html: string
+  readonly finalUrl: string
+  readonly title?: string
+  readonly status?: number
+}
+
+export interface BrowserRenderer {
+  render(request: BrowserRenderRequest): Promise<BrowserRenderResult>
+  close?(): void | Promise<void>
 }
 
 export interface CrawlDocument {

@@ -1,0 +1,7 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A2-multi-query",
+  "_maxVariants": 4,
+  "_fusion": "provider",
+  "_dedupe": false
+}

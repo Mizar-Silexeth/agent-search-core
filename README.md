@@ -14,6 +14,10 @@ Local-first, evidence-backed search core for AI agents.
 - deterministic and optional local-LLM query planning;
 - BM25 + cosine hybrid retrieval and optional local cross-encoder reranking;
 - multi-round research loop with coverage and stop conditions;
+- evidence-bound answer engine with verified `[n]` citations and claim support;
+- conversation-aware follow-up query planning;
+- optional browser rendering for JavaScript-heavy pages;
+- TTL/LRU semantic-layer cache with singleflight and per-caller abort;
 - claim-level citation support assessment;
 - CLI, MCP stdio server, and DSH bundle adapter;
 - isolated provider failures with structured diagnostics;
@@ -65,6 +69,23 @@ const response = await orchestrator.search(
 console.log(response.items)
 ```
 
+## Evidence-bound answer
+
+```ts
+import { answerQuestion } from './dist/src/index.js'
+
+const answer = await answerQuestion({
+  query: 'What is sqlite-vec?',
+  evidence: response.items,
+})
+
+console.log(answer.text)      // sentences with [n] citations
+console.log(answer.citations) // verbatim, offset-validated quotes
+console.log(answer.claims)    // support / refute / neutral / unknown
+```
+
+The default answerer is deterministic and extractive. An optional local OpenAI-compatible model can be enabled, but every generated citation is revalidated and unsupported sentences fall back to evidence.
+
 ## CLI
 
 ```bash
@@ -74,6 +95,14 @@ node dist/src/cli.js crawl https://example.com --max-pages 20
 node dist/src/cli.js eval --qrels eval/qrels.json
 node dist/src/cli.js serve --port 8787
 ```
+
+## Demo
+
+```bash
+node dist/src/demo-server.js --host 127.0.0.1 --port 4173
+```
+
+Open `http://127.0.0.1:4173` for the zero-dependency search/research/evidence UI. `GET /api/metrics` exposes bounded latency, citation, reliability, and answer-success metrics without retaining query text or URLs.
 
 ## MCP
 
@@ -103,6 +132,16 @@ The standalone Host bundle lives in [`dsh-adapter/`](dsh-adapter/) and registers
 - Historical top results are candidates only; they are not promoted to relevance labels.
 - Live mode reports `UNVER` for missing configuration or upstream failure instead of hiding it as an algorithm failure.
 
+## Benchmark
+
+```bash
+node scripts/benchmark-v3.mjs --self-test
+node scripts/benchmark-v3.mjs --track offline --mode both --limit 8
+node scripts/benchmark-v3.mjs --track offline --mode both --ablation matrix
+```
+
+The public benchmark includes 138 frozen qrels, a 100/38 development/public-test split, schemas, manifests, base/enhanced comparison, A0–A9 ablations, latency, citation, claim, reliability, and stability metrics.
+
 ## Evidence rules
 
 - `author` is only emitted when the upstream explicitly identifies an author.
@@ -123,6 +162,10 @@ The standalone Host bundle lives in [`dsh-adapter/`](dsh-adapter/) and registers
 
 - [Architecture and contracts](docs/01-架构与契约.md)
 - [v0.2 architecture](docs/02-v2架构与契约.md)
+- [v0.3 gap analysis](docs/research/v0.3-gap.md)
+- [Answer engine](docs/research/answer-engine.md)
+- [Public benchmark](benchmark/v0.3/README.md)
+- [Star strategy](docs/research/star-strategy.md)
 - [Prior-art and license decisions](docs/research/prior-art.md)
 - [Project state](docs/state/STATE.md)
 - [Provider research and verification](docs/research/providers/)

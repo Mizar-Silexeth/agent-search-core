@@ -2,47 +2,44 @@
 
 ## 当前目标
 
-v0.2：独立爬虫/索引、真实 qrels、查询规划、语义检索、重排、多轮研究、claim citation、CLI/MCP/DSH。
+v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，做合法行为级逆向与干净室实现，完成产品化与 star 分发。
 
-## v0.1 基线
+## 已交付基线
 
-- 八条 vertical provider 已完成；
-- 116/116 单测；
-- offline eval 8/8；
-- core 独立复验 PASS；
-- 零运行时依赖；
-- 提交 `52a6f5b`, `7fc4ce8`。
+- v0.2.0 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0
+- v0.3 工作树当前：273/273 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
+- 官方 MCP SDK 互操作 PASS。
+- DSH 真实安装链与 GUI 安装 PASS。
+- 带 Bearer 鉴权的托管服务已上线。
 
-## v0.2 模块状态
+## v0.3 工作线
 
-| 模块 | 状态 | Owner | Task / 证据 |
+| 工作线 | 状态 | Owner | Task |
 |---|---|---|---|
-| 架构契约 | pass | lead | `docs/02-v2架构与契约.md` |
-| Crawler / frontier | pass（独立 PASS） | agent-7 | task-14；12/12 + probes |
-| Index / FTS5 / vectors | pass（独立 PASS） | agent-8 | task-15；12/12 + probes |
-| 真实 qrels / eval v2 | pass（独立 PASS） | bench-current-gap + search-history-miner | task-16；138 qrels + 150 queries |
-| Planner / hybrid / rerank | pass（独立 PASS） | bench-retrieval | task-17；20/20 + 边界 probes |
-| Research loop | pass（独立 PASS） | bench-ai-search | task-18；13/13 + schema probes |
-| Claim citation | pass（独立 PASS） | bench-agent-search | task-19；11/11 + 11 probes |
-| CLI / MCP / DSH | pass（独立 PASS） | search-stack-auditor | task-20；MCP/HTTPS/DNS/DSH probes |
-| 全链路集成 | pass | bench-retrieval | `v2-integration.md` |
-| 最终验收 | pass | lead | `v2-final-acceptance.md` |
+| Star 策略与分发 | pass | search-prior-art-scout | task-21；`star-strategy.md` |
+| 技术差距与可迁移能力 | pass | bench-ai-search | task-22；`v0.3-gap.md` |
+| 封闭产品行为级逆向规格 | pass | bench-agent-search | task-23；`closed-source-behavior.md` |
+| 公开 benchmark 与消融计划 | pass | bench-current-gap | task-24；`v0.3-benchmark-plan.md` |
+| 实现与产品化 | in_progress | lead + 老代理 | task-25..33 |
+| Answer Engine | pass | search-stack-auditor | task-25；9/9 |
+| 会话感知规划 | pass | bench-retrieval | task-26；6/6 |
+| 公开 Demo UI | pass | agent-4 | task-27；10/10 |
+| 公开 Benchmark 实现 | pass | bench-current-gap | task-28；self-test/replay PASS |
+| 可选浏览器渲染 | pass | agent-7 | task-30；crawler 19/19 |
+| Semantic-layer cache | pass | agent-8 | task-31；12/12 |
+| MCP Research 修复 | pass | bench-ai-search | task-29；MCP 8/8 |
+| Demo Answer 集成 | pass | agent-4 | task-32；demo 15/15 |
+| Observability | pass | bench-current-gap | task-33；8/8，已接入 `/api/metrics` |
 
-## 当前全量证据
+## 约束
 
-- `npm test`：208/208 PASS。
-- `npm run build` / `npm run typecheck`：PASS。
-- `npm run eval`：8/8 PASS。
-- `eval-v2 --self-test`：PASS。
-- 运行时依赖：0。
-- qrels：138 条；历史 exact 自动标签 0；candidates 不评分。
-- 未跑 138 条全量 live，避免限流；replay 与 targeted live smoke 通过。
-
-## 阻塞
-
-- 无。
+- 核心自建或 MIT/Apache-2.0/BSD；AGPL/GPL 不进入核心。
+- 封闭产品只做公开行为/协议级逆向与干净室重实现，不复制专有源码、不绕过访问控制、不调用付费 API。
+- 不重启 DSH Host，不打扰其他 agent；需要运行时验证使用隔离 profile/进程。
+- 每个新增层必须做消融，默认 off 直到证明增益。
 
 ## 下一步
 
-- 提交并打 tag `v0.2.0`。
-- 公开仓库/托管服务等待主人确认。
+1. 发布 v0.3.0 GitHub release 与 npm tarball。
+2. 保持公开 demo 与指标页在线。
+3. 根据外部反馈继续做 star 分发与 benchmark 迭代。

@@ -1,0 +1,9 @@
+{
+  "extends": "./providers.json",
+  "_preset": "enhanced",
+  "_mode": "enhanced",
+  "_maxVariants": 4,
+  "_fusion": "rrf",
+  "_dedupe": true,
+  "_includeContent": false
+}

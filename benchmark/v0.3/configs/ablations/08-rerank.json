@@ -1,0 +1,6 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A8-rerank",
+  "_status": "planned",
+  "_note": "Rerank ablation requires a pinned cross-encoder or listwise model."
+}

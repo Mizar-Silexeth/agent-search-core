@@ -2,7 +2,7 @@
 
 ## Decision
 
-Implement the crawler with Node standard-library modules only: `node:sqlite` for the persistent frontier, `node:dns`, `node:net`, `node:crypto`, and built-in `fetch`. No runtime package is added. The robots matcher and bounded HTML extractor are reimplemented; the SSRF and manual-redirect behavior adapts the already audited site-provider approach.
+Implement the crawler with Node standard-library modules only: `node:sqlite` for the persistent frontier, `node:dns`, `node:net`, `node:crypto`, and built-in `fetch`. The robots matcher and bounded HTML extractor are reimplemented; the SSRF and manual-redirect behavior adapts the already audited site-provider approach. Playwright is an optional, default-off browser renderer and is not required for static crawling.
 
 ## Candidates inspected
 
@@ -66,6 +66,38 @@ Implement the crawler with Node standard-library modules only: `node:sqlite` for
 - `SqliteFrontier` is exported for direct persistent-frontier use.
 - `parseRobots()` and `extractCrawlDocument()` are exported for deterministic unit tests.
 
+## Optional browser rendering
+
+### Playwright admission audit
+
+- Package: `playwright@1.65.2` and `playwright-core@1.65.2`.
+- Source level: A — official npm tarballs were downloaded and unpacked for inspection; no code was copied into the project.
+- License: Apache-2.0, verified in both package `LICENSE` files and package metadata.
+- Integrity:
+  - `playwright`: `sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==`
+  - `playwright-core`: `sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==`
+- Maintenance: Playwright repository commit feed latest entry `2026-12-01T20:31:33Z`.
+- Four checks:
+  - Screen/UI registration: none in the library import path.
+  - Remote content/self-update: no telemetry or self-update call in the library import/launch path. Browser download URLs in `playwright-core` are reached only by the explicit CLI install flow.
+  - Telemetry: no `sendBeacon`, PostHog, Sentry, or heartbeat call found in the inspected package sources.
+  - External domains: `cdn.playwright.dev`, `playwright.download.prss.microsoft.com`, and Microsoft Edge update endpoints exist only for explicit browser installation/update tooling.
+- Decision: **optional depend**. `playwright@1.65.2` is pinned as an exact devDependency and optional peerDependency; `peerDependenciesMeta.playwright.optional=true`. Static crawling does not import it.
+- Residual risk: browser binaries are not bundled by `npm install --ignore-scripts`; operators must install a matching Chromium build before enabling the built-in renderer. A missing binary produces a diagnostic and static fallback.
+
+### Renderer design
+
+- `createPlaywrightRenderer()` lazy-loads `playwright` only on first render, launches headless Chromium, blocks service workers, uses a per-render context, and closes the browser after an idle timeout.
+- The injected `BrowserRenderer` interface receives the URL, signal, timeout, byte limit, user agent, and a `validateUrl` callback.
+- The built-in renderer routes every request through `validateUrl` before `route.continue()`, covering navigations, redirects, and subresources. The crawler also validates the initial and final URLs itself.
+- The crawler wraps injected renderers with its own timeout/abort race, checks rendered HTML size, and falls back to static HTTP on render failure. External cancellation does not fall back.
+- Browser rendering is enabled only by `render: true`; providing a renderer alone leaves the static fast path unchanged.
+
+### Prior art for renderer lifecycle
+
+- Vane `src/lib/scraper.ts` at commit `348feca3e378fb4157b217724ed508dc707f853f`: inspected `initBrowser()`, `scheduleIdleKill()`, and `scrape()` for lazy browser launch, per-URL context, navigation timeout, and idle cleanup. Decision: **adapt lifecycle**, not code.
+- Playwright `packages/playwright-core/src/client/browserType.ts` and `server/browserType.ts` at tag `v1.65.2`: inspected `BrowserType.launch()` and `_prepareToLaunch()`; launch uses an installed executable and does not auto-download a missing browser. Decision: **depend on the public API**.
+
 ## Acceptance evidence
 
 ```text
@@ -73,11 +105,16 @@ npm run build
 exit 0
 
 node --test tests/crawler.test.mjs
-12 tests, 12 pass, 0 fail, 0 cancelled, 0 skipped
-duration_ms 317.781125
+19 tests, 19 pass, 0 fail, 0 cancelled, 0 skipped
+duration_ms 404.265208
 
 npm run typecheck
 exit 0
+
+npm test
+258 tests, 258 pass, 0 fail, 0 cancelled, 0 skipped
 ```
 
-The suite uses local loopback mock servers with `allowInsecureLocalhost: true` plus deterministic fetch fixtures. It covers normal fetch/extraction/link following, robots disallow, private/loopback blocking, in-scope and blocked redirects, timeout, response-size cap, content-hash deduplication, incremental skip/304, per-host rate limiting, SQLite reopen persistence, the single-URL adapter, and robots matching precedence.
+The suite uses local loopback mock servers with `allowInsecureLocalhost: true` plus deterministic fetch fixtures. It covers normal fetch/extraction/link following, robots disallow, private/loopback blocking, in-scope and blocked redirects, timeout, response-size cap, content-hash deduplication, incremental skip/304, per-host rate limiting, SQLite reopen persistence, the single-URL adapter, robots matching precedence, default-off browser behavior, injected rendering, browser failure/timeout/body-limit fallback, external cancellation, and browser redirect SSRF revalidation.
+
+A supplemental local smoke test used the installed Chromium binary and a delayed JavaScript fixture; the renderer returned `renderer: "browser"` with the updated DOM text. A separate missing-binary run produced `crawl_browser_render_failed` and successfully fell back to static HTTP. No live external site was used.

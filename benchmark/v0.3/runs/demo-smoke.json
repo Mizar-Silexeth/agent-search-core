@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "runId": "demo-1796136985696",
+  "track": "demo",
+  "dataset": {
+    "file": "qrels.json",
+    "sha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+    "count": 138,
+    "license": "CC-BY-4.0",
+    "grading": {
+      "exactUrl": 3,
+      "urlIncludes": 2,
+      "domain": 1,
+      "title": 3,
+      "textIncludes": 3,
+      "candidate": 0
+    }
+  },
+  "options": {
+    "mode": "both",
+    "repeat": 1,
+    "ablation": "none",
+    "split": "all",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "total": 4,
+    "authFailureRate": 0.25,
+    "rateLimitRate": 0.25,
+    "serverErrorRate": 0,
+    "latency": {
+      "p50Ms": 2,
+      "p95Ms": 240,
+      "p99Ms": 240
+    },
+    "citation": {
+      "precision": 0.6666666666666666,
+      "coverage": 0.25
+    },
+    "claims": {
+      "unsupportedRate": 0.2,
+      "uncitedRate": 0.2
+    },
+    "reliability": {
+      "providerFailureRate": 0.25
+    }
+  },
+  "comparison": {
+    "regression": false
+  },
+  "rows": []
+}

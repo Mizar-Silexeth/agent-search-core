@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Search Core qrel",
+  "type": "object",
+  "required": ["schemaVersion", "cases"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "cases": {
+      "type": "array",
+      "minItems": 100,
+      "items": {
+        "type": "object",
+        "required": ["id", "query", "provider", "source", "annotation"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "query": { "type": "string", "minLength": 1 },
+          "provider": { "enum": ["github", "npm", "arxiv", "docs", "security", "news", "site", "knowledge"] },
+          "relevant": { "type": "array", "items": { "type": "object", "required": ["url", "grade"], "properties": { "url": { "type": "string" }, "grade": { "type": "integer", "minimum": 0, "maximum": 3 } } } },
+          "relevantDomains": { "type": "array", "items": { "type": "object", "required": ["domain", "grade"], "properties": { "domain": { "type": "string" }, "grade": { "type": "integer", "minimum": 0, "maximum": 3 } } } },
+          "relevantUrlIncludes": { "type": "array", "items": { "type": "object", "required": ["part", "grade"], "properties": { "part": { "type": "string" }, "grade": { "type": "integer", "minimum": 0, "maximum": 3 } } } },
+          "relevantTitles": { "type": "array", "items": { "type": "object", "required": ["title", "grade"], "properties": { "title": { "type": "string" }, "grade": { "type": "integer", "minimum": 0, "maximum": 3 } } } },
+          "relevantTextIncludes": { "type": "array", "items": { "type": "object", "required": ["text", "grade"], "properties": { "text": { "type": "string" }, "grade": { "type": "integer", "minimum": 0, "maximum": 3 } } } },
+          "candidates": { "type": "array", "items": { "type": "object", "required": ["url", "scored"], "properties": { "url": { "type": "string" }, "scored": { "const": false } } } },
+          "mustTitleTerms": { "type": "array", "items": { "type": "string" } },
+          "source": { "type": "object" },
+          "annotation": { "type": "object", "required": ["method", "confidence"] }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{"ts":"2026-12-01T00:00:00Z","route":"/search","status":200,"durationMs":120,"providerCalls":2,"providerFailures":0,"citationTotal":2,"citationValid":2,"claimTotal":3,"claimUnsupported":0,"claimUncited":0}
+{"ts":"2026-12-01T00:00:01Z","route":"/search","status":401,"durationMs":2,"providerCalls":0,"providerFailures":0,"citationTotal":0,"citationValid":0,"claimTotal":0,"claimUnsupported":0,"claimUncited":0}
+{"ts":"2026-12-01T00:00:02Z","route":"/search","status":429,"durationMs":1,"providerCalls":0,"providerFailures":0,"citationTotal":0,"citationValid":0,"claimTotal":0,"claimUnsupported":0,"claimUncited":0}
+{"ts":"2026-12-01T00:00:03Z","route":"/search","status":200,"durationMs":240,"providerCalls":2,"providerFailures":1,"citationTotal":1,"citationValid":0,"claimTotal":2,"claimUnsupported":1,"claimUncited":1}

@@ -51,3 +51,19 @@
 - `docs/research/interfaces.md` / `interfaces-independent.md`
 - `docs/research/v2-integration.md`
 - `docs/research/v2-final-acceptance.md`
+
+## v0.3 研究索引
+
+- `docs/research/star-strategy.md`：待 task-21。
+- `docs/research/v0.3-gap.md`：待 task-22。
+- `docs/research/closed-source-behavior.md`：待 task-23。
+- `docs/research/v0.3-benchmark-plan.md`：待 task-24。
+- `docs/research/answer-engine.md`：待 task-25。
+- `docs/research/conversation-planner.md`：待 task-26。
+- `docs/research/demo.md`：待 task-27。
+- `docs/research/benchmark-v3.md`：task-28。
+- `docs/research/mcp-research-fix.md`：task-29。
+- `docs/research/crawler.md`：task-30（browser rendering）。
+- `docs/research/semantic-cache.md`：task-31。
+- `docs/research/observability.md`：task-33。
+- `docs/research/v0.3-final-acceptance.md`：v0.3.0 最终验收。

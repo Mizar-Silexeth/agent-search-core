@@ -1,0 +1,9 @@
+{
+  "extends": "./providers.json",
+  "_preset": "base",
+  "_mode": "base",
+  "_maxVariants": 1,
+  "_fusion": "provider",
+  "_dedupe": false,
+  "_includeContent": false
+}
