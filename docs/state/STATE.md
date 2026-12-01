@@ -38,6 +38,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - README 已加入 search/answer 截图。
 - GitHub topics、homepage、Discussions 已启用；已创建 announcement 与 feedback discussion。
 - CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
+- `agent-search` npm bin、MCP Registry manifest、examples、npm publish workflow 已加入。
 - HN/Reddit/X launch 文案已准备，尚未代表主人发布。
 - npm 发布仍等待主人登录。
 

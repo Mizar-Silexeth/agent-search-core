@@ -299,16 +299,20 @@ test('crawler supports incremental skip and conditional 304 refresh', async t =>
 
 test('crawler rate-limits requests per host', async t => {
   const starts = []
-  const base = await startServer(t, (request, response) => {
-    starts.push(Date.now())
-    sendHtml(response, `<html><title>${request.url}</title><body>rate limit body</body></html>`)
+  const base = await startServer(t, (_request, response) => {
+    sendHtml(response, '<html><title>rate limit</title><body>rate limit body</body></html>')
   })
+  const originalFetch = globalThis.fetch
   const crawler = createCrawler({
     allowInsecureLocalhost: true,
     perHostDelayMs: 80,
     concurrency: 2,
     respectRobots: false,
     followLinks: false,
+    fetchImpl: async (...args) => {
+      starts.push(Date.now())
+      return originalFetch(...args)
+    },
   })
   closeCrawler(t, crawler)
   await crawler.crawl([`${base}/a`, `${base}/b`])

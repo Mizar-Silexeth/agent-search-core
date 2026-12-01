@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict'
-import { mkdtemp, rm, writeFile } from 'node:fs/promises'
+import { execFile } from 'node:child_process'
+import { mkdtemp, rm, symlink, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
+import { promisify } from 'node:util'
 import { createHttpServer, main, runEvalFile, runSearch } from '../dist/src/cli.js'
 import { fetchPublicDocument } from '../dist/src/mcp/runtime.js'
 
@@ -25,6 +28,20 @@ test('CLI help lists search, crawl, eval, and serve', async () => {
   assert.match(capture.stdout, /eval/)
   assert.match(capture.stdout, /serve/)
   assert.match(capture.stdout, /--api-token/)
+})
+
+test('CLI bin executes through an npm-style symlink', async () => {
+  const directory = await mkdtemp(path.join(tmpdir(), 'agent-search-bin-'))
+  const link = path.join(directory, 'agent-search')
+  const cli = fileURLToPath(new URL('../dist/src/cli.js', import.meta.url))
+  await symlink(cli, link)
+  try {
+    const { stdout } = await promisify(execFile)(process.execPath, [link, '--help'])
+    assert.match(stdout, /agent-search — local-first evidence search core/)
+    assert.match(stdout, /Usage:/)
+  } finally {
+    await rm(directory, { recursive: true, force: true })
+  }
 })
 
 test('CLI serve refuses non-loopback bind without an API token', async () => {
