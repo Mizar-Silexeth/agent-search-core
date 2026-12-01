@@ -31,6 +31,16 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 | Demo Answer 集成 | pass | agent-4 | task-32；demo 15/15 |
 | Observability | pass | bench-current-gap | task-33；8/8，已接入 `/api/metrics` |
 
+## 分发状态
+
+- GitHub v0.3.0 release 已发布，CI success。
+- 公开 demo 与 `/api/metrics` 已上线并验证。
+- README 已加入 search/answer 截图。
+- GitHub topics、homepage、Discussions 已启用；已创建 announcement 与 feedback discussion。
+- CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
+- HN/Reddit/X launch 文案已准备，尚未代表主人发布。
+- npm 发布仍等待主人登录。
+
 ## 约束
 
 - 核心自建或 MIT/Apache-2.0/BSD；AGPL/GPL 不进入核心。
@@ -40,6 +50,6 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 
 ## 下一步
 
-1. 发布 v0.3.0 GitHub release 与 npm tarball。
-2. 保持公开 demo 与指标页在线。
-3. 根据外部反馈继续做 star 分发与 benchmark 迭代。
+1. npm 登录发布 `agent-search-core@0.3.0`。
+2. 审核并发布 HN/Reddit/X launch 文案。
+3. 根据 Discussions 外部反馈继续迭代。
