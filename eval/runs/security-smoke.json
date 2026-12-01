@@ -1,0 +1,927 @@
+{
+  "generatedAt": "2026-12-01T03:33:22.568Z",
+  "qrels": {
+    "total": 138,
+    "byProvider": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 31,
+      "news": 13,
+      "npm": 11,
+      "site": 35,
+      "security": 3,
+      "knowledge": 5
+    },
+    "byMethod": {
+      "dsh_history_expected_domain": 130,
+      "provider_test_anchor": 8
+    }
+  },
+  "options": {
+    "mode": "both",
+    "config": "eval/provider-config.json",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "base": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@3": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@5": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@10": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 0.40370370370370373,
+          "ndcg": 0.5300316073272897
+        },
+        "@20": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 0.40370370370370373,
+          "ndcg": 0.5300316073272897
+        }
+      }
+    },
+    "enhanced": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@3": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@5": {
+          "evaluated": 3,
+          "recall": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.3333333333333333
+        },
+        "@10": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 0.40370370370370373,
+          "ndcg": 0.5300316073272897
+        },
+        "@20": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 0.40370370370370373,
+          "ndcg": 0.5300316073272897
+        }
+      }
+    },
+    "delta": {
+      "@1": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@3": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@5": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@10": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@20": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q-security-cve-2024-3400",
+      "provider": "security",
+      "query": "CVE-2024-3400",
+      "mode": "base",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 1912,
+      "items": [
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "A command injection as a result of arbitrary file creation vulnerability in the GlobalProtect feature of Palo Alto Networks PAN-OS software for specific PAN-OS versions and distinct feature configurations may enable an unauthenticated attacker to execute arbitrary code with root privileges on the firewall. Cloud NGFW, Panorama appliances, and Prisma Access are not impacted by this vulnerability.",
+          "score": 133.36
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-cve-2024-3400",
+        "query": "CVE-2024-3400",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 265
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-security-cve-2024-3400",
+      "provider": "security",
+      "query": "CVE-2024-3400",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 1229,
+      "items": [
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "A command injection as a result of arbitrary file creation vulnerability in the GlobalProtect feature of Palo Alto Networks PAN-OS software for specific PAN-OS versions and distinct feature configurations may enable an unauthenticated attacker to execute arbitrary code with root privileges on the firewall. Cloud NGFW, Panorama appliances, and Prisma Access are not impacted by this vulnerability.",
+          "score": 133.36
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-cve-2024-3400",
+        "query": "CVE-2024-3400",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 265
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-security-pan-os",
+      "provider": "security",
+      "query": "PAN-OS",
+      "mode": "base",
+      "status": "PASS",
+      "count": 14,
+      "durationMs": 725,
+      "items": [
+        {
+          "id": "0950e264180cb755ef73db9a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322",
+          "snippet": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
+          "score": 40.87
+        },
+        {
+          "id": "123f30492d7b5af379debbf2",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0257",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
+          "score": 40.49
+        },
+        {
+          "id": "a52ad63c3b5ceeef550efdc1",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0300",
+          "snippet": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
+          "score": 40.43
+        },
+        {
+          "id": "4c0e3ea952704fee33bdbd47",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS File Read Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0111",
+          "snippet": "Palo Alto Networks PAN-OS contains an external control of file name or path vulnerability. Successful exploitation enables an authenticated attacker with network access to the management web interface to read files on the PAN-OS filesystem that are readable by the “nobody” user.",
+          "score": 39.22
+        },
+        {
+          "id": "97788dc7753c8f8650f1fdea",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0108",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in its management web interface. This vulnerability allows an unauthenticated attacker with network access to the management web interface to bypass the authentication normally required and invoke certain PHP scripts.",
+          "score": 39.22
+        },
+        {
+          "id": "a0eb7f16ee38aa08bc8ad4c7",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3393",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in parsing and logging malicious DNS packets in the DNS Security feature that, when exploited, allows an unauthenticated attacker to remotely reboot the firewall. Repeated attempts to trigger this condition will cause the firewall to enter maintenance mode.",
+          "score": 39.08
+        },
+        {
+          "id": "d36f2b6394f46f4ce8045bee",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0012",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
+          "score": 38.96
+        },
+        {
+          "id": "2359892383a8b945af9ea90a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9474",
+          "snippet": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
+          "score": 38.96
+        },
+        {
+          "id": "d3dde198062a57497cb1bf90",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks Expedition OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9463",
+          "snippet": "Palo Alto Networks Expedition contains an OS command injection vulnerability that allows an unauthenticated attacker to run arbitrary OS commands as root in Expedition, resulting in disclosure of usernames, cleartext passwords, device configurations, and device API keys of PAN-OS firewalls.",
+          "score": 38.95
+        },
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Palo Alto Networks PAN-OS GlobalProtect feature contains a command injection vulnerability that allows an unauthenticated attacker to execute commands with root privileges on the firewall.",
+          "score": 38.36
+        },
+        {
+          "id": "8a6367272fa7ee8b660e2e78",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Reflected Amplification Denial-of-Service Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0028",
+          "snippet": "A Palo Alto Networks PAN-OS URL filtering policy misconfiguration could allow a network-based attacker to conduct reflected and amplified TCP denial-of-service (RDoS) attacks.",
+          "score": 36.72
+        },
+        {
+          "id": "76b48cb0f1b01b9a893372da",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15944",
+          "snippet": "Palo Alto Networks PAN-OS contains multiple, unspecified vulnerabilities which can allow for remote code execution when chained.",
+          "score": 36.71
+        },
+        {
+          "id": "91f39c79b49b067261109833",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-2021",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in SAML which allows an attacker to bypass authentication.",
+          "score": 36.31
+        },
+        {
+          "id": "2c5acf894f3164c0cf014ac5",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1579",
+          "snippet": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+          "score": 36.11
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-pan-os",
+        "query": "PAN-OS",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 141
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-security-pan-os",
+      "provider": "security",
+      "query": "PAN-OS",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 14,
+      "durationMs": 852,
+      "items": [
+        {
+          "id": "0950e264180cb755ef73db9a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322",
+          "snippet": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
+          "score": 40.87
+        },
+        {
+          "id": "123f30492d7b5af379debbf2",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0257",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
+          "score": 40.49
+        },
+        {
+          "id": "a52ad63c3b5ceeef550efdc1",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0300",
+          "snippet": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
+          "score": 40.43
+        },
+        {
+          "id": "4c0e3ea952704fee33bdbd47",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS File Read Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0111",
+          "snippet": "Palo Alto Networks PAN-OS contains an external control of file name or path vulnerability. Successful exploitation enables an authenticated attacker with network access to the management web interface to read files on the PAN-OS filesystem that are readable by the “nobody” user.",
+          "score": 39.22
+        },
+        {
+          "id": "97788dc7753c8f8650f1fdea",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0108",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in its management web interface. This vulnerability allows an unauthenticated attacker with network access to the management web interface to bypass the authentication normally required and invoke certain PHP scripts.",
+          "score": 39.22
+        },
+        {
+          "id": "a0eb7f16ee38aa08bc8ad4c7",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3393",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in parsing and logging malicious DNS packets in the DNS Security feature that, when exploited, allows an unauthenticated attacker to remotely reboot the firewall. Repeated attempts to trigger this condition will cause the firewall to enter maintenance mode.",
+          "score": 39.08
+        },
+        {
+          "id": "d36f2b6394f46f4ce8045bee",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0012",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
+          "score": 38.96
+        },
+        {
+          "id": "2359892383a8b945af9ea90a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9474",
+          "snippet": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
+          "score": 38.96
+        },
+        {
+          "id": "d3dde198062a57497cb1bf90",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks Expedition OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9463",
+          "snippet": "Palo Alto Networks Expedition contains an OS command injection vulnerability that allows an unauthenticated attacker to run arbitrary OS commands as root in Expedition, resulting in disclosure of usernames, cleartext passwords, device configurations, and device API keys of PAN-OS firewalls.",
+          "score": 38.95
+        },
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Palo Alto Networks PAN-OS GlobalProtect feature contains a command injection vulnerability that allows an unauthenticated attacker to execute commands with root privileges on the firewall.",
+          "score": 38.36
+        },
+        {
+          "id": "8a6367272fa7ee8b660e2e78",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Reflected Amplification Denial-of-Service Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0028",
+          "snippet": "A Palo Alto Networks PAN-OS URL filtering policy misconfiguration could allow a network-based attacker to conduct reflected and amplified TCP denial-of-service (RDoS) attacks.",
+          "score": 36.72
+        },
+        {
+          "id": "76b48cb0f1b01b9a893372da",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15944",
+          "snippet": "Palo Alto Networks PAN-OS contains multiple, unspecified vulnerabilities which can allow for remote code execution when chained.",
+          "score": 36.71
+        },
+        {
+          "id": "91f39c79b49b067261109833",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-2021",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in SAML which allows an attacker to bypass authentication.",
+          "score": 36.31
+        },
+        {
+          "id": "2c5acf894f3164c0cf014ac5",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1579",
+          "snippet": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+          "score": 36.11
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-pan-os",
+        "query": "PAN-OS",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 141
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-security-vendor-product",
+      "provider": "security",
+      "query": "vendor:\"Palo Alto Networks\" product:\"PAN-OS\"",
+      "mode": "base",
+      "status": "PASS",
+      "count": 13,
+      "durationMs": 996,
+      "items": [
+        {
+          "id": "0950e264180cb755ef73db9a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322",
+          "snippet": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
+          "score": 80.87
+        },
+        {
+          "id": "123f30492d7b5af379debbf2",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0257",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
+          "score": 80.49
+        },
+        {
+          "id": "a52ad63c3b5ceeef550efdc1",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0300",
+          "snippet": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
+          "score": 80.43
+        },
+        {
+          "id": "4c0e3ea952704fee33bdbd47",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS File Read Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0111",
+          "snippet": "Palo Alto Networks PAN-OS contains an external control of file name or path vulnerability. Successful exploitation enables an authenticated attacker with network access to the management web interface to read files on the PAN-OS filesystem that are readable by the “nobody” user.",
+          "score": 79.22
+        },
+        {
+          "id": "97788dc7753c8f8650f1fdea",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0108",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in its management web interface. This vulnerability allows an unauthenticated attacker with network access to the management web interface to bypass the authentication normally required and invoke certain PHP scripts.",
+          "score": 79.22
+        },
+        {
+          "id": "a0eb7f16ee38aa08bc8ad4c7",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3393",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in parsing and logging malicious DNS packets in the DNS Security feature that, when exploited, allows an unauthenticated attacker to remotely reboot the firewall. Repeated attempts to trigger this condition will cause the firewall to enter maintenance mode.",
+          "score": 79.08
+        },
+        {
+          "id": "d36f2b6394f46f4ce8045bee",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0012",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
+          "score": 78.96
+        },
+        {
+          "id": "2359892383a8b945af9ea90a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9474",
+          "snippet": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
+          "score": 78.96
+        },
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Palo Alto Networks PAN-OS GlobalProtect feature contains a command injection vulnerability that allows an unauthenticated attacker to execute commands with root privileges on the firewall.",
+          "score": 78.36
+        },
+        {
+          "id": "8a6367272fa7ee8b660e2e78",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Reflected Amplification Denial-of-Service Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0028",
+          "snippet": "A Palo Alto Networks PAN-OS URL filtering policy misconfiguration could allow a network-based attacker to conduct reflected and amplified TCP denial-of-service (RDoS) attacks.",
+          "score": 76.72
+        },
+        {
+          "id": "76b48cb0f1b01b9a893372da",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15944",
+          "snippet": "Palo Alto Networks PAN-OS contains multiple, unspecified vulnerabilities which can allow for remote code execution when chained.",
+          "score": 76.71
+        },
+        {
+          "id": "91f39c79b49b067261109833",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-2021",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in SAML which allows an attacker to bypass authentication.",
+          "score": 76.31
+        },
+        {
+          "id": "2c5acf894f3164c0cf014ac5",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1579",
+          "snippet": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+          "score": 76.11
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-vendor-product",
+        "query": "vendor:\"Palo Alto Networks\" product:\"PAN-OS\"",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 165
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "Q-security-vendor-product",
+      "provider": "security",
+      "query": "vendor:\"Palo Alto Networks\" product:\"PAN-OS\"",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 13,
+      "durationMs": 3092,
+      "items": [
+        {
+          "id": "0950e264180cb755ef73db9a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Code Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0322",
+          "snippet": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
+          "score": 80.87
+        },
+        {
+          "id": "123f30492d7b5af379debbf2",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0257",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
+          "score": 80.49
+        },
+        {
+          "id": "a52ad63c3b5ceeef550efdc1",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0300",
+          "snippet": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
+          "score": 80.43
+        },
+        {
+          "id": "4c0e3ea952704fee33bdbd47",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS File Read Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0111",
+          "snippet": "Palo Alto Networks PAN-OS contains an external control of file name or path vulnerability. Successful exploitation enables an authenticated attacker with network access to the management web interface to read files on the PAN-OS filesystem that are readable by the “nobody” user.",
+          "score": 79.22
+        },
+        {
+          "id": "97788dc7753c8f8650f1fdea",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0108",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in its management web interface. This vulnerability allows an unauthenticated attacker with network access to the management web interface to bypass the authentication normally required and invoke certain PHP scripts.",
+          "score": 79.22
+        },
+        {
+          "id": "a0eb7f16ee38aa08bc8ad4c7",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3393",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in parsing and logging malicious DNS packets in the DNS Security feature that, when exploited, allows an unauthenticated attacker to remotely reboot the firewall. Repeated attempts to trigger this condition will cause the firewall to enter maintenance mode.",
+          "score": 79.08
+        },
+        {
+          "id": "d36f2b6394f46f4ce8045bee",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0012",
+          "snippet": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
+          "score": 78.96
+        },
+        {
+          "id": "2359892383a8b945af9ea90a",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9474",
+          "snippet": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
+          "score": 78.96
+        },
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Command Injection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Palo Alto Networks PAN-OS GlobalProtect feature contains a command injection vulnerability that allows an unauthenticated attacker to execute commands with root privileges on the firewall.",
+          "score": 78.36
+        },
+        {
+          "id": "8a6367272fa7ee8b660e2e78",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Reflected Amplification Denial-of-Service Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0028",
+          "snippet": "A Palo Alto Networks PAN-OS URL filtering policy misconfiguration could allow a network-based attacker to conduct reflected and amplified TCP denial-of-service (RDoS) attacks.",
+          "score": 76.72
+        },
+        {
+          "id": "76b48cb0f1b01b9a893372da",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15944",
+          "snippet": "Palo Alto Networks PAN-OS contains multiple, unspecified vulnerabilities which can allow for remote code execution when chained.",
+          "score": 76.71
+        },
+        {
+          "id": "91f39c79b49b067261109833",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-2021",
+          "snippet": "Palo Alto Networks PAN-OS contains a vulnerability in SAML which allows an attacker to bypass authentication.",
+          "score": 76.31
+        },
+        {
+          "id": "2c5acf894f3164c0cf014ac5",
+          "provider": "security",
+          "kind": "security",
+          "title": "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1579",
+          "snippet": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+          "score": 76.11
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "no_matches",
+          "message": "No security advisories matched \"vendor:\\\"Palo Alto\"",
+          "provider": "security",
+          "metadata": {
+            "query": "vendor:\"Palo Alto",
+            "candidates": 1810
+          }
+        }
+      ],
+      "stability": {
+        "variants": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-security-vendor-product",
+        "query": "vendor:\"Palo Alto Networks\" product:\"PAN-OS\"",
+        "provider": "security",
+        "relevant": [
+          {
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "provider_test_anchor",
+          "file": "tests/providers/security.test.mjs",
+          "line": 165
+        },
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "annotation": {
+          "method": "provider_test_anchor",
+          "confidence": "high",
+          "note": "Security query and anchor are taken from an existing provider test fixture and reproduced by the security provider contract."
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    }
+  ]
+}

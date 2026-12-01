@@ -1,0 +1,2145 @@
+{
+  "generatedAt": "2026-12-01T03:33:13.423Z",
+  "qrels": {
+    "total": 138,
+    "byProvider": {
+      "arxiv": 20,
+      "docs": 20,
+      "github": 31,
+      "news": 13,
+      "npm": 11,
+      "site": 35,
+      "security": 3,
+      "knowledge": 5
+    },
+    "byMethod": {
+      "dsh_history_expected_domain": 130,
+      "provider_test_anchor": 8
+    }
+  },
+  "options": {
+    "mode": "both",
+    "config": "eval/provider-config.json",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "base": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      }
+    },
+    "enhanced": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0,
+      "unver": 0,
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      },
+      "metrics": {
+        "@1": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 3,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      }
+    },
+    "delta": {
+      "@1": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@3": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@5": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@10": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      },
+      "@20": {
+        "recall": 0,
+        "mrr": 0,
+        "ndcg": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "Q-HQ-104",
+      "provider": "npm",
+      "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+      "mode": "base",
+      "status": "PASS",
+      "count": 20,
+      "durationMs": 1849,
+      "items": [
+        {
+          "id": "bc5e0d61e9f8a88ec7fe896d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static",
+          "url": "https://www.npmjs.com/package/ffmpeg-static",
+          "snippet": "ffmpeg binaries for macOS, Linux and Windows",
+          "score": 364.43973
+        },
+        {
+          "id": "b2ec05437298b895a17cf59a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/ffmpeg",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/ffmpeg",
+          "snippet": "Platform independent binary installer of FFmpeg for node projects",
+          "score": 240.10864
+        },
+        {
+          "id": "2fae6d17c3d7c09955c84f15",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 239.35387
+        },
+        {
+          "id": "1b761680e30a49016579729f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-arm64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-arm64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 214.17761
+        },
+        {
+          "id": "0a61f1da691757ddf158d9ee",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-ffprobe-static",
+          "url": "https://www.npmjs.com/package/ffmpeg-ffprobe-static",
+          "snippet": "ffmpeg and ffprobe static binaries for Mac OSX, Linux, and Windows",
+          "score": 206.5952
+        },
+        {
+          "id": "b5ab28ca4784d4a5c53ba384",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffprobe-static",
+          "url": "https://www.npmjs.com/package/ffprobe-static",
+          "snippet": "Static binaries for ffprobe.",
+          "score": 204.2368
+        },
+        {
+          "id": "6900f7d0b40eec591786d2d5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/win32-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/win32-x64",
+          "snippet": "Windows FFmpeg binary used by ffmpeg-installer",
+          "score": 204.0498
+        },
+        {
+          "id": "2ee4c4c4bb68b4dec01555f9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-ia32",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-ia32",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 196.56485
+        },
+        {
+          "id": "67e3a34f223b3ee1f8d49150",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/darwin-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/darwin-x64",
+          "snippet": "Mac OS X FFmpeg binary used by ffmpeg-installer",
+          "score": 196.50902
+        },
+        {
+          "id": "8199e0ac2e167889e53fa6eb",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/darwin-arm64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/darwin-arm64",
+          "snippet": "Mac OS X FFmpeg binary used by ffmpeg-installer",
+          "score": 195.68803
+        },
+        {
+          "id": "98e838ac75784d91597af9cf",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-arm",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-arm",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 190.61688
+        },
+        {
+          "id": "c26252e8269b14f04770cbb2",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/win32-ia32",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/win32-ia32",
+          "snippet": "Windows FFmpeg binary used by ffmpeg-installer",
+          "score": 187.84586
+        },
+        {
+          "id": "6056797a452e76dd5890516f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@diffusion-studio/ffmpeg-js",
+          "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
+          "snippet": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
+          "score": 174.27405
+        },
+        {
+          "id": "8c461d0c1794194977ad75ad",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@derhuerst/ffprobe-static",
+          "url": "https://www.npmjs.com/package/@derhuerst/ffprobe-static",
+          "snippet": "ffprobe binaries for macOS, Linux and Windows",
+          "score": 173.17189
+        },
+        {
+          "id": "d782cc061e06652d1d6858e0",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@types/fluent-ffmpeg",
+          "url": "https://www.npmjs.com/package/@types/fluent-ffmpeg",
+          "snippet": "TypeScript definitions for fluent-ffmpeg",
+          "score": 167.43127
+        },
+        {
+          "id": "e7ad9d6ac7cb217c1cddba98",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@davepagurek/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@davepagurek/ffmpeg-static",
+          "snippet": "ffmpeg binaries for macOS, Linux and Windows",
+          "score": 162.99701
+        },
+        {
+          "id": "1aef33c449ec9c2535e0a7c4",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "node-webcodecs",
+          "url": "https://www.npmjs.com/package/node-webcodecs",
+          "snippet": "Native WebCodecs API implementation for Node.js using FFmpeg",
+          "score": 160.66586
+        },
+        {
+          "id": "b12f6ffc75ab040defeced28",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@discord-player/ffmpeg",
+          "url": "https://www.npmjs.com/package/@discord-player/ffmpeg",
+          "snippet": "FFmpeg stream abstraction for discord-player",
+          "score": 159.44693
+        },
+        {
+          "id": "222de60850ea6f8bc922fb5d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@livekit/av",
+          "url": "https://www.npmjs.com/package/@livekit/av",
+          "snippet": "Prebuilt minimal FFmpeg for LiveKit Agents audio en/decoding. For internal use; no stability guarantees.",
+          "score": 156.97227
+        },
+        {
+          "id": "0aadf30e604ddb9ae82c0633",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-for-homebridge",
+          "url": "https://www.npmjs.com/package/ffmpeg-for-homebridge",
+          "snippet": "Static FFmpeg binaries for Homebridge camera plugins to support HomeKit video streaming (AAC-ELD and H.264) and hardware-accelerated transcoding (QSV, V4L2M2M, VideoToolbox).",
+          "score": 156.75594
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-104",
+        "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "FFmpeg",
+          "GitHub",
+          "ffmpeg-installer",
+          "license"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-104",
+          "time": "2026-11-27T10:36:19.038+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    },
+    {
+      "id": "Q-HQ-104",
+      "provider": "npm",
+      "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 55,
+      "durationMs": 1261,
+      "items": [
+        {
+          "id": "bc5e0d61e9f8a88ec7fe896d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static",
+          "url": "https://www.npmjs.com/package/ffmpeg-static",
+          "snippet": "ffmpeg binaries for macOS, Linux and Windows",
+          "score": 407.46222
+        },
+        {
+          "id": "2fae6d17c3d7c09955c84f15",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 884.42645
+        },
+        {
+          "id": "1b761680e30a49016579729f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-arm64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-arm64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 789.7045
+        },
+        {
+          "id": "b2ec05437298b895a17cf59a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/ffmpeg",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/ffmpeg",
+          "snippet": "Platform independent binary installer of FFmpeg for node projects",
+          "score": 364.25708
+        },
+        {
+          "id": "6900f7d0b40eec591786d2d5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/win32-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/win32-x64",
+          "snippet": "Windows FFmpeg binary used by ffmpeg-installer",
+          "score": 755.537
+        },
+        {
+          "id": "0a61f1da691757ddf158d9ee",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-ffprobe-static",
+          "url": "https://www.npmjs.com/package/ffmpeg-ffprobe-static",
+          "snippet": "ffmpeg and ffprobe static binaries for Mac OSX, Linux, and Windows",
+          "score": 206.5952
+        },
+        {
+          "id": "9b18ee61d702cfd3c9806e36",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron",
+          "snippet": "ffmpeg static binaries for Mac OSX and Linux and Windows",
+          "score": 467.872
+        },
+        {
+          "id": "b5ab28ca4784d4a5c53ba384",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffprobe-static",
+          "url": "https://www.npmjs.com/package/ffprobe-static",
+          "snippet": "Static binaries for ffprobe.",
+          "score": 204.2368
+        },
+        {
+          "id": "2ee4c4c4bb68b4dec01555f9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-ia32",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-ia32",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 718.79095
+        },
+        {
+          "id": "98e838ac75784d91597af9cf",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/linux-arm",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/linux-arm",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 701.92053
+        },
+        {
+          "id": "8c461d0c1794194977ad75ad",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@derhuerst/ffprobe-static",
+          "url": "https://www.npmjs.com/package/@derhuerst/ffprobe-static",
+          "snippet": "ffprobe binaries for macOS, Linux and Windows",
+          "score": 173.17189
+        },
+        {
+          "id": "8199e0ac2e167889e53fa6eb",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/darwin-arm64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/darwin-arm64",
+          "snippet": "Mac OS X FFmpeg binary used by ffmpeg-installer",
+          "score": 687.66046
+        },
+        {
+          "id": "67e3a34f223b3ee1f8d49150",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/darwin-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/darwin-x64",
+          "snippet": "Mac OS X FFmpeg binary used by ffmpeg-installer",
+          "score": 682.88336
+        },
+        {
+          "id": "c26252e8269b14f04770cbb2",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer/win32-ia32",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer/win32-ia32",
+          "snippet": "Windows FFmpeg binary used by ffmpeg-installer",
+          "score": 698.65686
+        },
+        {
+          "id": "1aef33c449ec9c2535e0a7c4",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "node-webcodecs",
+          "url": "https://www.npmjs.com/package/node-webcodecs",
+          "snippet": "Native WebCodecs API implementation for Node.js using FFmpeg",
+          "score": 160.66586
+        },
+        {
+          "id": "e7ad9d6ac7cb217c1cddba98",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@davepagurek/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@davepagurek/ffmpeg-static",
+          "snippet": "ffmpeg binaries for macOS, Linux and Windows",
+          "score": 162.99701
+        },
+        {
+          "id": "d782cc061e06652d1d6858e0",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@types/fluent-ffmpeg",
+          "url": "https://www.npmjs.com/package/@types/fluent-ffmpeg",
+          "snippet": "TypeScript definitions for fluent-ffmpeg",
+          "score": 167.43127
+        },
+        {
+          "id": "6056797a452e76dd5890516f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@diffusion-studio/ffmpeg-js",
+          "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
+          "snippet": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
+          "score": 174.27405
+        },
+        {
+          "id": "0aadf30e604ddb9ae82c0633",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-for-homebridge",
+          "url": "https://www.npmjs.com/package/ffmpeg-for-homebridge",
+          "snippet": "Static FFmpeg binaries for Homebridge camera plugins to support HomeKit video streaming (AAC-ELD and H.264) and hardware-accelerated transcoding (QSV, V4L2M2M, VideoToolbox).",
+          "score": 156.75594
+        },
+        {
+          "id": "222de60850ea6f8bc922fb5d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@livekit/av",
+          "url": "https://www.npmjs.com/package/@livekit/av",
+          "snippet": "Prebuilt minimal FFmpeg for LiveKit Agents audio en/decoding. For internal use; no stability guarantees.",
+          "score": 156.97227
+        },
+        {
+          "id": "f8dbee3470a294daaaa5a08a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-installer",
+          "url": "https://www.npmjs.com/package/ffmpeg-installer",
+          "snippet": "One-command FFmpeg build from source — installs x264, x265, VP9, AV1, AAC, MP3 and more on CentOS/RHEL so you don't have to.",
+          "score": 890.3968
+        },
+        {
+          "id": "b253d6f4d869d9c3f32b2321",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-win32-x64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-win32-x64",
+          "snippet": "ffmpeg static binary (win32 x64)",
+          "score": 393.74728
+        },
+        {
+          "id": "b262006b9f79ec3d26710724",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-linux-x64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-linux-x64",
+          "snippet": "ffmpeg static binary (linux x64)",
+          "score": 387.4308
+        },
+        {
+          "id": "888928f982c6247b9fa0484c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@qawolf/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@qawolf/ffmpeg-static",
+          "snippet": "ffmpeg static binaries for Mac OSX and Linux and Windows",
+          "score": 263.41574
+        },
+        {
+          "id": "96e9f00acb8e30c45f0dd55a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-darwin-arm64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-darwin-arm64",
+          "snippet": "ffmpeg static binary (darwin arm64)",
+          "score": 236.70679
+        },
+        {
+          "id": "03ff7a68b87f0e5b70b56b96",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "glimmervoid",
+          "url": "https://www.npmjs.com/package/glimmervoid",
+          "snippet": "See it before it's built. Every terminal coding agent shows its prototypes, architecture and plans on a whiteboard you mark up, and works in its own git worktree. Only the one that needs you asks for your attention.",
+          "score": 95.54327
+        },
+        {
+          "id": "6bb2a4289d41ecdd176e343f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-linux-arm64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-linux-arm64",
+          "snippet": "ffmpeg static binary (linux arm64)",
+          "score": 232.38483
+        },
+        {
+          "id": "1d53d1d49324f6cc036db81e",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "node-av",
+          "url": "https://www.npmjs.com/package/node-av",
+          "snippet": "FFmpeg bindings for Node.js",
+          "score": 92.25885
+        },
+        {
+          "id": "871d868a397b492fe999f756",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-darwin-x64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-darwin-x64",
+          "snippet": "ffmpeg static binary (darwin x64)",
+          "score": 230.23758
+        },
+        {
+          "id": "35b8f95199154879e274b912",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-win32-arm64",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-win32-arm64",
+          "snippet": "ffmpeg static binary (win32 arm64)",
+          "score": 225.2513
+        },
+        {
+          "id": "00d8068578eda44a0ee28cb0",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-win32-ia32",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-win32-ia32",
+          "snippet": "ffmpeg static binary (win32 ia32)",
+          "score": 225.2513
+        },
+        {
+          "id": "ab88dce785e4f907da8d9be1",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ohos-ports/ffmpeg-installer-linux-arm",
+          "url": "https://www.npmjs.com/package/@ohos-ports/ffmpeg-installer-linux-arm",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 252.69118
+        },
+        {
+          "id": "d0c6fd295e0dc679d1b5254f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5-linux-ia32",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5-linux-ia32",
+          "snippet": "ffmpeg static binary (linux ia32)",
+          "score": 224.24864
+        },
+        {
+          "id": "e31b3c5540b7fd136bd6d94b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ohos-ports/ffmpeg-installer-linux-openharmony-arm64",
+          "url": "https://www.npmjs.com/package/@ohos-ports/ffmpeg-installer-linux-openharmony-arm64",
+          "snippet": "OpenHarmony arm64 FFmpeg binary used by ffmpeg-installer (migrated from @ffmpeg-installer/linux-ia32)",
+          "score": 251.4436
+        },
+        {
+          "id": "155862a7845af27670e4164b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-v5",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-v5",
+          "snippet": "ffmpeg static binaries for macOS, Linux and Windows",
+          "score": 221.62758
+        },
+        {
+          "id": "b51f30287121fdf05c8a55c2",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ohos-ports/ffmpeg-installer-openharmony-arm64",
+          "url": "https://www.npmjs.com/package/@ohos-ports/ffmpeg-installer-openharmony-arm64",
+          "snippet": "HarmonyOS arm64 FFmpeg binary used by ffmpeg-installer (compiled from source)",
+          "score": 244.13663
+        },
+        {
+          "id": "11a4a76b82ca982f396ec1fd",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@bunchtogether/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@bunchtogether/ffmpeg-static",
+          "snippet": "FFmpeg static builds ====================",
+          "score": 211.81526
+        },
+        {
+          "id": "ff8c30a3a33ba3b304a1920f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ohos-ports/ffmpeg-installer-win32-ia32",
+          "url": "https://www.npmjs.com/package/@ohos-ports/ffmpeg-installer-win32-ia32",
+          "snippet": "HarmonyOS FFmpeg binary used by ffmpeg-installer",
+          "score": 237.4439
+        },
+        {
+          "id": "9fdb508d8034363c5ad2ff58",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@nosferatu500/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@nosferatu500/ffmpeg-static",
+          "snippet": "ffmpeg static binaries for MacOS and Windows",
+          "score": 210.1629
+        },
+        {
+          "id": "9e2443707232248f4f4304a7",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ytsave",
+          "url": "https://www.npmjs.com/package/ytsave",
+          "snippet": "A simple and powerful Node.js tool to download YouTube **videos** and **playlists** with ease. Works both as a **CLI tool** and as a **library**. 🎥🎶",
+          "score": 81.46798
+        },
+        {
+          "id": "fcebaa9ab4fd36bdad3fca06",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "node-ffmpeg-linux-x64",
+          "url": "https://www.npmjs.com/package/node-ffmpeg-linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 219.61353
+        },
+        {
+          "id": "a33a0f7606409176c31b9573",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-installer",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-installer",
+          "snippet": "ffmpeg static binaries for Mac OSX and Linux and Windows",
+          "score": 201.99165
+        },
+        {
+          "id": "92147bc6864b6ed89014231c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-installer-tl/linux-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-installer-tl/linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 219.19426
+        },
+        {
+          "id": "fa7ce20aa88c34adb168f0bd",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-updated",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-updated",
+          "snippet": "Updated ffmpeg static binaries for Mac OSX and Linux and Windows",
+          "score": 195.74742
+        },
+        {
+          "id": "32a641a71e846dac17ba6a17",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ffmpeg-auto-installer/linux-x64",
+          "url": "https://www.npmjs.com/package/@ffmpeg-auto-installer/linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 206.78978
+        },
+        {
+          "id": "1b3bd63eb85dc18ff27ffccf",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ffmpeg-static-electron-jdp",
+          "url": "https://www.npmjs.com/package/ffmpeg-static-electron-jdp",
+          "snippet": "(do not use) ffmpeg static binaries for Mac OSX and Linux and Windows",
+          "score": 193.56102
+        },
+        {
+          "id": "7ac8098e5b242be3525b797b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "serve-static",
+          "url": "https://www.npmjs.com/package/serve-static",
+          "snippet": "Serve static files",
+          "score": 78.671
+        },
+        {
+          "id": "8b9c20e1b50857fd2ead8215",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@ohos-ports/ffmpeg-installer-linux-x64",
+          "url": "https://www.npmjs.com/package/@ohos-ports/ffmpeg-installer-linux-x64",
+          "snippet": "FFmpeg binary compiled from source (n4.1) for openharmony-arm64, used by ffmpeg-installer",
+          "score": 203.98955
+        },
+        {
+          "id": "2b8735d74175cdcc3884c202",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@dylanvann/ffmpeg-static",
+          "url": "https://www.npmjs.com/package/@dylanvann/ffmpeg-static",
+          "snippet": "ffmpeg static binaries.",
+          "score": 183.0416
+        },
+        {
+          "id": "b12f6ffc75ab040defeced28",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@discord-player/ffmpeg",
+          "url": "https://www.npmjs.com/package/@discord-player/ffmpeg",
+          "snippet": "FFmpeg stream abstraction for discord-player",
+          "score": 159.44693
+        },
+        {
+          "id": "be6d00015987226f2398f0e7",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@seankit/ffmpeg-win32-x64",
+          "url": "https://www.npmjs.com/package/@seankit/ffmpeg-win32-x64",
+          "snippet": "Platform package of @seankit/ffmpeg: static ffmpeg binary (FFmpeg 9.0.2) for win32-x64. Install @seankit/ffmpeg instead.",
+          "score": 179.11023
+        },
+        {
+          "id": "3038b446cc2069bc63412a3a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@gdty/ffmpeg-linux-x64",
+          "url": "https://www.npmjs.com/package/@gdty/ffmpeg-linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 171.0702
+        },
+        {
+          "id": "f941721c5a7b54ca329f4b53",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@zapo-js/media-utils",
+          "url": "https://www.npmjs.com/package/@zapo-js/media-utils",
+          "snippet": "Media processing utilities for zapo-js (thumbnails, waveforms, probing)",
+          "score": 78.394356
+        },
+        {
+          "id": "2b7d791e443e3379a8319b29",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@seankit/ffmpeg-darwin-arm64",
+          "url": "https://www.npmjs.com/package/@seankit/ffmpeg-darwin-arm64",
+          "snippet": "Platform package of @seankit/ffmpeg: static ffmpeg binary (FFmpeg 9.0.2) for darwin-arm64. Install @seankit/ffmpeg instead.",
+          "score": 175.0121
+        },
+        {
+          "id": "b0a8a4b9872c33e201b9a63a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@drbearzay/ffmpeg-linux-x64",
+          "url": "https://www.npmjs.com/package/@drbearzay/ffmpeg-linux-x64",
+          "snippet": "Linux FFmpeg binary used by ffmpeg-installer",
+          "score": 155.48854
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 4,
+        "succeeded": 4,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-104",
+        "query": "FFmpeg static macOS npm ffmpeg-installer GitHub license",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "FFmpeg",
+          "GitHub",
+          "ffmpeg-installer",
+          "license"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-104",
+          "time": "2026-11-27T10:36:19.038+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    },
+    {
+      "id": "Q-HQ-106",
+      "provider": "npm",
+      "query": "\"seekable zstd\" npm",
+      "mode": "base",
+      "status": "PASS",
+      "count": 20,
+      "durationMs": 1455,
+      "items": [
+        {
+          "id": "3401faf0a3eefa7484e5617e",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@mongodb-js/zstd",
+          "url": "https://www.npmjs.com/package/@mongodb-js/zstd",
+          "snippet": "[![CI](https://github.com/mongodb-js/zstd/actions/workflows/test.yml/badge.svg)](https://github.com/mongodb-js/zstd/actions/workflows/test.yml)",
+          "score": 120.83814
+        },
+        {
+          "id": "edde51c842dce48a90a0e3f9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "body-parser",
+          "url": "https://www.npmjs.com/package/body-parser",
+          "snippet": "Node.js body parsing middleware",
+          "score": 101.00488
+        },
+        {
+          "id": "16f39a19d1948de364733d9b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-napi",
+          "url": "https://www.npmjs.com/package/zstd-napi",
+          "snippet": "Zstandard (zstd) compression library bindings with Node-API",
+          "score": 99.74103
+        },
+        {
+          "id": "1dab3bd1a92e57137509ba96",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstddec",
+          "url": "https://www.npmjs.com/package/zstddec",
+          "snippet": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
+          "score": 98.09739
+        },
+        {
+          "id": "517d3bc4900d2959cb333822",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@bokuweb/zstd-wasm",
+          "url": "https://www.npmjs.com/package/@bokuweb/zstd-wasm",
+          "snippet": "<img src=\"https://github.com/bokuweb/zstd-wasm/workflows/Continuous%20Integration/badge.svg\" alt=\"Build Status\" /> <a href=\"https://www.npmjs.com/package/@bokuweb/zstd-wasm\"><img src=\"https://img.shields.io/npm/v/@bokuweb/zstd-wasm.svg\" alt=\"Build Status\"",
+          "score": 96.3053
+        },
+        {
+          "id": "f81795af904ff36147c07f33",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "simple-zstd",
+          "url": "https://www.npmjs.com/package/simple-zstd",
+          "snippet": "Node.js interface to the system installed zstd.",
+          "score": 94.71643
+        },
+        {
+          "id": "26fcdfa60dc2264f81558763",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ts-ebml",
+          "url": "https://www.npmjs.com/package/ts-ebml",
+          "snippet": "ebml decoder and encoder",
+          "score": 84.487625
+        },
+        {
+          "id": "9b6c412ee0fc5b065557f429",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@hpcc-js/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@hpcc-js/wasm-zstd",
+          "snippet": "hpcc-js - WASM zstd",
+          "score": 83.652435
+        },
+        {
+          "id": "27cf4bf9f980958bc02f327a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@foxglove/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@foxglove/wasm-zstd",
+          "snippet": "https://github.com/facebook/zstd compiled to WebAssembly and exposed as a high-level TypeScript/JavaScript API . PRs welcome!",
+          "score": 81.281624
+        },
+        {
+          "id": "e664366f0deb90d291ffd942",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@oneidentity/zstd-js",
+          "url": "https://www.npmjs.com/package/@oneidentity/zstd-js",
+          "snippet": "Browser side compression library from the official Zstandard library.",
+          "score": 76.87669
+        },
+        {
+          "id": "411b37ec45efca1a5d53d051",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "decode-zstd",
+          "url": "https://www.npmjs.com/package/decode-zstd",
+          "snippet": "small, dependency-free JavaScript Zstandard decompressor",
+          "score": 73.98208
+        },
+        {
+          "id": "5dc8580528070f02fa992fb8",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@fastify/compress",
+          "url": "https://www.npmjs.com/package/@fastify/compress",
+          "snippet": "Fastify compression utils",
+          "score": 72.27641
+        },
+        {
+          "id": "7d3e7196cef27e85a40a2c51",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-wasm-decoder",
+          "url": "https://www.npmjs.com/package/zstd-wasm-decoder",
+          "snippet": "Tiny & performant decoder-only implementation of Zstandard",
+          "score": 70.516815
+        },
+        {
+          "id": "b6bd32eed7723cd19b946a0c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@lichtblick/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@lichtblick/wasm-zstd",
+          "snippet": "https://github.com/facebook/zstd compiled to WebAssembly and exposed as a high-level TypeScript/JavaScript API . PRs welcome!",
+          "score": 69.70736
+        },
+        {
+          "id": "2fc9218a0c460b231113afab",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@thewtex/zstddec",
+          "url": "https://www.npmjs.com/package/@thewtex/zstddec",
+          "snippet": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
+          "score": 68.88171
+        },
+        {
+          "id": "644fc8ec39e7b98ff55fe0b2",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "gzipper",
+          "url": "https://www.npmjs.com/package/gzipper",
+          "snippet": "CLI for compressing files.",
+          "score": 67.052734
+        },
+        {
+          "id": "2b8108e67d5ccc16bf4c26a5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@dweb-browser/zstd-wasm",
+          "url": "https://www.npmjs.com/package/@dweb-browser/zstd-wasm",
+          "snippet": "build with [zstd-rs](https://github.com/gyscos/zstd-rs)",
+          "score": 65.686844
+        },
+        {
+          "id": "71199ffd629428a4fc91cae9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-stream",
+          "url": "https://www.npmjs.com/package/zstd-stream",
+          "snippet": "Simple and efficient Zstandard compression/decompression for Node.js and browsers",
+          "score": 65.531586
+        },
+        {
+          "id": "7c0b21ed9b8621f639235b54",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@toondepauw/node-zstd",
+          "url": "https://www.npmjs.com/package/@toondepauw/node-zstd",
+          "snippet": "Node.js addon for native Zstandard encoding and decoding with support for dictionaries.",
+          "score": 64.42753
+        },
+        {
+          "id": "a90484462341a46ca466a085",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "decompress-maybe",
+          "url": "https://www.npmjs.com/package/decompress-maybe",
+          "snippet": "Transform stream that decompress its input if it's compressed, and echoes it if not",
+          "score": 63.435863
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-106",
+        "query": "\"seekable zstd\" npm",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "seekable zstd",
+          "seekable",
+          "zstd"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-106",
+          "time": "2026-11-27T16:51:33.381+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    },
+    {
+      "id": "Q-HQ-106",
+      "provider": "npm",
+      "query": "\"seekable zstd\" npm",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 21,
+      "durationMs": 621,
+      "items": [
+        {
+          "id": "3401faf0a3eefa7484e5617e",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@mongodb-js/zstd",
+          "url": "https://www.npmjs.com/package/@mongodb-js/zstd",
+          "snippet": "[![CI](https://github.com/mongodb-js/zstd/actions/workflows/test.yml/badge.svg)](https://github.com/mongodb-js/zstd/actions/workflows/test.yml)",
+          "score": 120.83814
+        },
+        {
+          "id": "16f39a19d1948de364733d9b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-napi",
+          "url": "https://www.npmjs.com/package/zstd-napi",
+          "snippet": "Zstandard (zstd) compression library bindings with Node-API",
+          "score": 99.74103
+        },
+        {
+          "id": "edde51c842dce48a90a0e3f9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "body-parser",
+          "url": "https://www.npmjs.com/package/body-parser",
+          "snippet": "Node.js body parsing middleware",
+          "score": 101.00488
+        },
+        {
+          "id": "f81795af904ff36147c07f33",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "simple-zstd",
+          "url": "https://www.npmjs.com/package/simple-zstd",
+          "snippet": "Node.js interface to the system installed zstd.",
+          "score": 94.71643
+        },
+        {
+          "id": "1dab3bd1a92e57137509ba96",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstddec",
+          "url": "https://www.npmjs.com/package/zstddec",
+          "snippet": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
+          "score": 98.09739
+        },
+        {
+          "id": "517d3bc4900d2959cb333822",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@bokuweb/zstd-wasm",
+          "url": "https://www.npmjs.com/package/@bokuweb/zstd-wasm",
+          "snippet": "<img src=\"https://github.com/bokuweb/zstd-wasm/workflows/Continuous%20Integration/badge.svg\" alt=\"Build Status\" /> <a href=\"https://www.npmjs.com/package/@bokuweb/zstd-wasm\"><img src=\"https://img.shields.io/npm/v/@bokuweb/zstd-wasm.svg\" alt=\"Build Status\"",
+          "score": 96.3053
+        },
+        {
+          "id": "26fcdfa60dc2264f81558763",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ts-ebml",
+          "url": "https://www.npmjs.com/package/ts-ebml",
+          "snippet": "ebml decoder and encoder",
+          "score": 84.487625
+        },
+        {
+          "id": "9b6c412ee0fc5b065557f429",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@hpcc-js/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@hpcc-js/wasm-zstd",
+          "snippet": "hpcc-js - WASM zstd",
+          "score": 83.652435
+        },
+        {
+          "id": "27cf4bf9f980958bc02f327a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@foxglove/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@foxglove/wasm-zstd",
+          "snippet": "https://github.com/facebook/zstd compiled to WebAssembly and exposed as a high-level TypeScript/JavaScript API . PRs welcome!",
+          "score": 81.281624
+        },
+        {
+          "id": "e664366f0deb90d291ffd942",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@oneidentity/zstd-js",
+          "url": "https://www.npmjs.com/package/@oneidentity/zstd-js",
+          "snippet": "Browser side compression library from the official Zstandard library.",
+          "score": 76.87669
+        },
+        {
+          "id": "411b37ec45efca1a5d53d051",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "decode-zstd",
+          "url": "https://www.npmjs.com/package/decode-zstd",
+          "snippet": "small, dependency-free JavaScript Zstandard decompressor",
+          "score": 73.98208
+        },
+        {
+          "id": "7d3e7196cef27e85a40a2c51",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-wasm-decoder",
+          "url": "https://www.npmjs.com/package/zstd-wasm-decoder",
+          "snippet": "Tiny & performant decoder-only implementation of Zstandard",
+          "score": 70.51683
+        },
+        {
+          "id": "b6bd32eed7723cd19b946a0c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@lichtblick/wasm-zstd",
+          "url": "https://www.npmjs.com/package/@lichtblick/wasm-zstd",
+          "snippet": "https://github.com/facebook/zstd compiled to WebAssembly and exposed as a high-level TypeScript/JavaScript API . PRs welcome!",
+          "score": 69.70736
+        },
+        {
+          "id": "5dc8580528070f02fa992fb8",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@fastify/compress",
+          "url": "https://www.npmjs.com/package/@fastify/compress",
+          "snippet": "Fastify compression utils",
+          "score": 72.27641
+        },
+        {
+          "id": "2b8108e67d5ccc16bf4c26a5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@dweb-browser/zstd-wasm",
+          "url": "https://www.npmjs.com/package/@dweb-browser/zstd-wasm",
+          "snippet": "build with [zstd-rs](https://github.com/gyscos/zstd-rs)",
+          "score": 65.68686
+        },
+        {
+          "id": "644fc8ec39e7b98ff55fe0b2",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "gzipper",
+          "url": "https://www.npmjs.com/package/gzipper",
+          "snippet": "CLI for compressing files.",
+          "score": 67.052734
+        },
+        {
+          "id": "2fc9218a0c460b231113afab",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@thewtex/zstddec",
+          "url": "https://www.npmjs.com/package/@thewtex/zstddec",
+          "snippet": "ZSTD (Zstandard) decoder for Web and Node.js, using WebAssembly",
+          "score": 68.88171
+        },
+        {
+          "id": "a90484462341a46ca466a085",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "decompress-maybe",
+          "url": "https://www.npmjs.com/package/decompress-maybe",
+          "snippet": "Transform stream that decompress its input if it's compressed, and echoes it if not",
+          "score": 63.435863
+        },
+        {
+          "id": "71199ffd629428a4fc91cae9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zstd-stream",
+          "url": "https://www.npmjs.com/package/zstd-stream",
+          "snippet": "Simple and efficient Zstandard compression/decompression for Node.js and browsers",
+          "score": 65.531586
+        },
+        {
+          "id": "7c0b21ed9b8621f639235b54",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@toondepauw/node-zstd",
+          "url": "https://www.npmjs.com/package/@toondepauw/node-zstd",
+          "snippet": "Node.js addon for native Zstandard encoding and decoding with support for dictionaries.",
+          "score": 64.42753
+        },
+        {
+          "id": "6165b1b1b55a5885534a3b87",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@toondepauw/node-zstd-linux-x64-gnu",
+          "url": "https://www.npmjs.com/package/@toondepauw/node-zstd-linux-x64-gnu",
+          "snippet": "Node.js addon for native Zstandard encoding and decoding with support for dictionaries.",
+          "score": 62.28772
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 2,
+        "succeeded": 2,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-106",
+        "query": "\"seekable zstd\" npm",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "seekable zstd",
+          "seekable",
+          "zstd"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-106",
+          "time": "2026-11-27T16:51:33.381+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    },
+    {
+      "id": "Q-HQ-107",
+      "provider": "npm",
+      "query": "canonicalize 5.1.0 npm source github license",
+      "mode": "base",
+      "status": "PASS",
+      "count": 20,
+      "durationMs": 1381,
+      "items": [
+        {
+          "id": "a196fc3c67a2a4fa09419b46",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "canonicalize",
+          "url": "https://www.npmjs.com/package/canonicalize",
+          "snippet": "JSON canonicalize function",
+          "score": 145.42937
+        },
+        {
+          "id": "9de3d6dbb20899fb816819ed",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tufjs/canonical-json",
+          "url": "https://www.npmjs.com/package/@tufjs/canonical-json",
+          "snippet": "OLPC JSON canonicalization",
+          "score": 128.5127
+        },
+        {
+          "id": "9aa6d0eaef69e3908e3a3f48",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "json-canonicalize",
+          "url": "https://www.npmjs.com/package/json-canonicalize",
+          "snippet": "JSON canonicalize function",
+          "score": 114.572914
+        },
+        {
+          "id": "3e072b3104eeff4bbcda9fc3",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "json-canon",
+          "url": "https://www.npmjs.com/package/json-canon",
+          "snippet": "Serialize JSON into a canonical format.",
+          "score": 104.97325
+        },
+        {
+          "id": "d519777bbbe07eb73f8b6594",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "string-collapse-leading-whitespace",
+          "url": "https://www.npmjs.com/package/string-collapse-leading-whitespace",
+          "snippet": "Collapse the leading and trailing whitespace of a string",
+          "score": 101.26422
+        },
+        {
+          "id": "e6a7208ac4c148b37ae70c52",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ranges-push",
+          "url": "https://www.npmjs.com/package/ranges-push",
+          "snippet": "Gather string index ranges",
+          "score": 101.18395
+        },
+        {
+          "id": "c5dc0acf9550f15ab57d188c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ranges-apply",
+          "url": "https://www.npmjs.com/package/ranges-apply",
+          "snippet": "Take an array of string index ranges, delete/replace the string according to them",
+          "score": 98.75124
+        },
+        {
+          "id": "0c28bde53914f04be0adc29c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "bcp-47-normalize",
+          "url": "https://www.npmjs.com/package/bcp-47-normalize",
+          "snippet": "Normalize, canonicalize, and format BCP 47 tags",
+          "score": 89.52614
+        },
+        {
+          "id": "197ae5caf87d0ad184ffefa9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "array-pull-all-with-glob",
+          "url": "https://www.npmjs.com/package/array-pull-all-with-glob",
+          "snippet": "Remove array entries using whole-string wildcard patterns",
+          "score": 84.26305
+        },
+        {
+          "id": "a3c51dae70069d7df8e35cf5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "is-core-module",
+          "url": "https://www.npmjs.com/package/is-core-module",
+          "snippet": "Is this specifier a node.js core module?",
+          "score": 82.34821
+        },
+        {
+          "id": "f2db10f2caa9339d88bc78b3",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tailwindcss/node",
+          "url": "https://www.npmjs.com/package/@tailwindcss/node",
+          "snippet": "A utility-first CSS framework for rapidly building custom user interfaces.",
+          "score": 79.734344
+        },
+        {
+          "id": "c587a93a55d1350da53b7a57",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "parse-github-url",
+          "url": "https://www.npmjs.com/package/parse-github-url",
+          "snippet": "Parse a github URL into an object.",
+          "score": 77.54531
+        },
+        {
+          "id": "cb5c2f8486e837998c050110",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "tailwindcss",
+          "url": "https://www.npmjs.com/package/tailwindcss",
+          "snippet": "A utility-first CSS framework for rapidly building custom user interfaces.",
+          "score": 76.62994
+        },
+        {
+          "id": "ed41536cc4f18c2a3d635637",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@digitalbazaar/pdf417-dl-canonicalizer",
+          "url": "https://www.npmjs.com/package/@digitalbazaar/pdf417-dl-canonicalizer",
+          "snippet": "Driver's License PDF417 Canonicalizer",
+          "score": 75.93972
+        },
+        {
+          "id": "a419415adc877c19caf085ef",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "hono",
+          "url": "https://www.npmjs.com/package/hono",
+          "snippet": "Web framework built on Web Standards",
+          "score": 75.46447
+        },
+        {
+          "id": "161161e04d5bf4412bb91f9f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "currency-symbol-map",
+          "url": "https://www.npmjs.com/package/currency-symbol-map",
+          "snippet": "A function to lookup the currency symbol for a given currency code",
+          "score": 75.199524
+        },
+        {
+          "id": "52e1947984d0358a6a4a3305",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "expo",
+          "url": "https://www.npmjs.com/package/expo",
+          "snippet": "The Expo SDK",
+          "score": 74.20566
+        },
+        {
+          "id": "7a2f837cdafbf99fcebb64e4",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@octokit/oauth-authorization-url",
+          "url": "https://www.npmjs.com/package/@octokit/oauth-authorization-url",
+          "snippet": "Universal library to retrieve GitHubâs identity URL for the OAuth web flow",
+          "score": 73.56873
+        },
+        {
+          "id": "d5514794a283d3e8f393df2d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tailwindcss/postcss",
+          "url": "https://www.npmjs.com/package/@tailwindcss/postcss",
+          "snippet": "PostCSS plugin for Tailwind CSS, a utility-first CSS framework for rapidly building custom user interfaces",
+          "score": 73.2813
+        },
+        {
+          "id": "e58134fadab0724f881d1e17",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@config-plugins/react-native-adjust",
+          "url": "https://www.npmjs.com/package/@config-plugins/react-native-adjust",
+          "snippet": "Config plugin to auto configure Adjust SDK on prebuild",
+          "score": 71.731094
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-107",
+        "query": "canonicalize 5.1.0 npm source github license",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "canonicalize",
+          "license"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-107",
+          "time": "2026-11-29T03:19:23.451+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    },
+    {
+      "id": "Q-HQ-107",
+      "provider": "npm",
+      "query": "canonicalize 5.1.0 npm source github license",
+      "mode": "enhanced",
+      "status": "PASS",
+      "count": 50,
+      "durationMs": 3588,
+      "items": [
+        {
+          "id": "a196fc3c67a2a4fa09419b46",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "canonicalize",
+          "url": "https://www.npmjs.com/package/canonicalize",
+          "snippet": "JSON canonicalize function",
+          "score": 145.42937
+        },
+        {
+          "id": "9de3d6dbb20899fb816819ed",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tufjs/canonical-json",
+          "url": "https://www.npmjs.com/package/@tufjs/canonical-json",
+          "snippet": "OLPC JSON canonicalization",
+          "score": 128.5127
+        },
+        {
+          "id": "9aa6d0eaef69e3908e3a3f48",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "json-canonicalize",
+          "url": "https://www.npmjs.com/package/json-canonicalize",
+          "snippet": "JSON canonicalize function",
+          "score": 114.572914
+        },
+        {
+          "id": "3e072b3104eeff4bbcda9fc3",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "json-canon",
+          "url": "https://www.npmjs.com/package/json-canon",
+          "snippet": "Serialize JSON into a canonical format.",
+          "score": 104.97325
+        },
+        {
+          "id": "d519777bbbe07eb73f8b6594",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "string-collapse-leading-whitespace",
+          "url": "https://www.npmjs.com/package/string-collapse-leading-whitespace",
+          "snippet": "Collapse the leading and trailing whitespace of a string",
+          "score": 101.26422
+        },
+        {
+          "id": "e6a7208ac4c148b37ae70c52",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ranges-push",
+          "url": "https://www.npmjs.com/package/ranges-push",
+          "snippet": "Gather string index ranges",
+          "score": 101.18395
+        },
+        {
+          "id": "c5dc0acf9550f15ab57d188c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ranges-apply",
+          "url": "https://www.npmjs.com/package/ranges-apply",
+          "snippet": "Take an array of string index ranges, delete/replace the string according to them",
+          "score": 98.75124
+        },
+        {
+          "id": "197ae5caf87d0ad184ffefa9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "array-pull-all-with-glob",
+          "url": "https://www.npmjs.com/package/array-pull-all-with-glob",
+          "snippet": "Remove array entries using whole-string wildcard patterns",
+          "score": 84.26305
+        },
+        {
+          "id": "161161e04d5bf4412bb91f9f",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "currency-symbol-map",
+          "url": "https://www.npmjs.com/package/currency-symbol-map",
+          "snippet": "A function to lookup the currency symbol for a given currency code",
+          "score": 75.199524
+        },
+        {
+          "id": "e58134fadab0724f881d1e17",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@config-plugins/react-native-adjust",
+          "url": "https://www.npmjs.com/package/@config-plugins/react-native-adjust",
+          "snippet": "Config plugin to auto configure Adjust SDK on prebuild",
+          "score": 71.731094
+        },
+        {
+          "id": "4da19023ba061c7348f8c9a5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "homegraph-ohos-api-db-5.1.0",
+          "url": "https://www.npmjs.com/package/homegraph-ohos-api-db-5.1.0",
+          "snippet": "Prebuilt HomeGraph OHOS API database for SDK 5.1.0",
+          "score": 254.03557
+        },
+        {
+          "id": "6e730ad1d9080bebe5aae950",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@schemastore/abc-inventory-module-data-5.1.0",
+          "url": "https://www.npmjs.com/package/@schemastore/abc-inventory-module-data-5.1.0",
+          "snippet": "TypeScript definitions for abc-inventory-module-data-5.1.0.",
+          "score": 103.001305
+        },
+        {
+          "id": "f9b577cef166b257d1701bf1",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@schemastore/abc-clinical-demand-forecast-5.1.0",
+          "url": "https://www.npmjs.com/package/@schemastore/abc-clinical-demand-forecast-5.1.0",
+          "snippet": "TypeScript definitions for abc-clinical-demand-forecast-5.1.0.",
+          "score": 96.105934
+        },
+        {
+          "id": "0f01e7e83a8d6c6085f6519d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@sidesuit/pkg-merging-video",
+          "url": "https://www.npmjs.com/package/@sidesuit/pkg-merging-video",
+          "snippet": "antd:5.1.0 以上",
+          "score": 92.76398
+        },
+        {
+          "id": "a940569c45220e5280cfce4b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@xgbuils/pickle-lint-with-gherkin-5-test",
+          "url": "https://www.npmjs.com/package/@xgbuils/pickle-lint-with-gherkin-5-test",
+          "snippet": "e2e tests using gherkin@5.1.0 as a parser",
+          "score": 92.67145
+        },
+        {
+          "id": "f074ea4c5639821a4a0c4bdd",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "arcaneaegisbw",
+          "url": "https://www.npmjs.com/package/arcaneaegisbw",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 88.79941
+        },
+        {
+          "id": "a311b4572bd308c8f8119ab9",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "celestialcipher",
+          "url": "https://www.npmjs.com/package/celestialcipher",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 85.26624
+        },
+        {
+          "id": "0c28bde53914f04be0adc29c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "bcp-47-normalize",
+          "url": "https://www.npmjs.com/package/bcp-47-normalize",
+          "snippet": "Normalize, canonicalize, and format BCP 47 tags",
+          "score": 89.52614
+        },
+        {
+          "id": "7c2b11734e219d878da4366c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "whisperingwhorl",
+          "url": "https://www.npmjs.com/package/whisperingwhorl",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 84.305046
+        },
+        {
+          "id": "429d796537e9042fe51babe0",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "ngx-dynamic-outlet",
+          "url": "https://www.npmjs.com/package/ngx-dynamic-outlet",
+          "snippet": "An implementation of dynamic template wrapper at Angular > 5.1.0. AoT mode support.",
+          "score": 83.159676
+        },
+        {
+          "id": "1b9f8e79599c2bb0b1265f5e",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@smthrs/canonical",
+          "url": "https://www.npmjs.com/package/@smthrs/canonical",
+          "snippet": "RFC 8785 canonical JSON as an Effect Schema",
+          "score": 63.28369
+        },
+        {
+          "id": "a3c51dae70069d7df8e35cf5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "is-core-module",
+          "url": "https://www.npmjs.com/package/is-core-module",
+          "snippet": "Is this specifier a node.js core module?",
+          "score": 82.34821
+        },
+        {
+          "id": "a8323da3d81a7688c0fb9b89",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "velvetvortex",
+          "url": "https://www.npmjs.com/package/velvetvortex",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 82.0758
+        },
+        {
+          "id": "d89a91d296c948d2479d05c5",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@strapi-community/plugin-rest-cache",
+          "url": "https://www.npmjs.com/package/@strapi-community/plugin-rest-cache",
+          "snippet": "Speed-up HTTP requests with LRU cache",
+          "score": 62.572823
+        },
+        {
+          "id": "d6d06630bf6ac84f7db5049d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@unicode/unicode-5.1.0",
+          "url": "https://www.npmjs.com/package/@unicode/unicode-5.1.0",
+          "snippet": "JavaScript-compatible Unicode data. Arrays of code points, arrays of symbols, and regular expressions for Unicode v5.1.0’s categories, scripts, blocks, bidi, and other properties.",
+          "score": 81.76062
+        },
+        {
+          "id": "f2db10f2caa9339d88bc78b3",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tailwindcss/node",
+          "url": "https://www.npmjs.com/package/@tailwindcss/node",
+          "snippet": "A utility-first CSS framework for rapidly building custom user interfaces.",
+          "score": 79.734344
+        },
+        {
+          "id": "d80cc6e8aa1b007df70b53a8",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "luminousloom",
+          "url": "https://www.npmjs.com/package/luminousloom",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 81.49012
+        },
+        {
+          "id": "c587a93a55d1350da53b7a57",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "parse-github-url",
+          "url": "https://www.npmjs.com/package/parse-github-url",
+          "snippet": "Parse a github URL into an object.",
+          "score": 77.54531
+        },
+        {
+          "id": "387625499b33cb3db1f1fdab",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "tunnel-ssh",
+          "url": "https://www.npmjs.com/package/tunnel-ssh",
+          "snippet": "Easy extendable SSH tunnel",
+          "score": 59.97809
+        },
+        {
+          "id": "92ba68e1befaa69b215414fd",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "zephyrzealot",
+          "url": "https://www.npmjs.com/package/zephyrzealot",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 77.97812
+        },
+        {
+          "id": "cb5c2f8486e837998c050110",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "tailwindcss",
+          "url": "https://www.npmjs.com/package/tailwindcss",
+          "snippet": "A utility-first CSS framework for rapidly building custom user interfaces.",
+          "score": 76.62994
+        },
+        {
+          "id": "ed41536cc4f18c2a3d635637",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@digitalbazaar/pdf417-dl-canonicalizer",
+          "url": "https://www.npmjs.com/package/@digitalbazaar/pdf417-dl-canonicalizer",
+          "snippet": "Driver's License PDF417 Canonicalizer",
+          "score": 75.93972
+        },
+        {
+          "id": "bc1e6ed24ad072dc5e1e2310",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "lunalinguistv",
+          "url": "https://www.npmjs.com/package/lunalinguistv",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 75.10978
+        },
+        {
+          "id": "e0279a6b731a176ee604c783",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@barney-media/crap-typescript-vitest",
+          "url": "https://www.npmjs.com/package/@barney-media/crap-typescript-vitest",
+          "snippet": "Vitest integration for crap-typescript.",
+          "score": 55.36156
+        },
+        {
+          "id": "a419415adc877c19caf085ef",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "hono",
+          "url": "https://www.npmjs.com/package/hono",
+          "snippet": "Web framework built on Web Standards",
+          "score": 75.46447
+        },
+        {
+          "id": "f965c51d38eb9fb9b322ab4b",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "pixelpioneer222",
+          "url": "https://www.npmjs.com/package/pixelpioneer222",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 74.73456
+        },
+        {
+          "id": "4ba771ca4bbfcaa286d13a30",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@deepseek-ai/dsh-util-workspace-path",
+          "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-util-workspace-path",
+          "snippet": "Browser-safe Workspace path and display helpers",
+          "score": 51.658157
+        },
+        {
+          "id": "0605a489bf992398be8a1b49",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "udrzfpyagtwsjx",
+          "url": "https://www.npmjs.com/package/udrzfpyagtwsjx",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 74.73456
+        },
+        {
+          "id": "c668eca0af4e5ffe717b23a8",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@vitejs/plugin-vue",
+          "url": "https://www.npmjs.com/package/@vitejs/plugin-vue",
+          "snippet": "The official plugin for Vue SFC support in Vite.",
+          "score": 51.6451
+        },
+        {
+          "id": "4eceec0da1e84c5c778dde09",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "quantumquest1212",
+          "url": "https://www.npmjs.com/package/quantumquest1212",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 74.69996
+        },
+        {
+          "id": "52e1947984d0358a6a4a3305",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "expo",
+          "url": "https://www.npmjs.com/package/expo",
+          "snippet": "The Expo SDK",
+          "score": 74.20566
+        },
+        {
+          "id": "14128f82cbe1ef23f412db0a",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "serverless-plugin-include-dependencies",
+          "url": "https://www.npmjs.com/package/serverless-plugin-include-dependencies",
+          "snippet": "A Serverless plugin that reduces your packaged function size",
+          "score": 50.060883
+        },
+        {
+          "id": "7a2f837cdafbf99fcebb64e4",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@octokit/oauth-authorization-url",
+          "url": "https://www.npmjs.com/package/@octokit/oauth-authorization-url",
+          "snippet": "Universal library to retrieve GitHubâs identity URL for the OAuth web flow",
+          "score": 73.56873
+        },
+        {
+          "id": "29026000ec9c709547b329f0",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "omjpsubdcatygv",
+          "url": "https://www.npmjs.com/package/omjpsubdcatygv",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 72.596634
+        },
+        {
+          "id": "8ff3ecab6c3b1185d9fb9aed",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@common.js/filter-obj",
+          "url": "https://www.npmjs.com/package/@common.js/filter-obj",
+          "snippet": "filter-obj package exported as CommonJS modules",
+          "score": 49.26704
+        },
+        {
+          "id": "d5514794a283d3e8f393df2d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@tailwindcss/postcss",
+          "url": "https://www.npmjs.com/package/@tailwindcss/postcss",
+          "snippet": "PostCSS plugin for Tailwind CSS, a utility-first CSS framework for rapidly building custom user interfaces",
+          "score": 73.2813
+        },
+        {
+          "id": "ac155bb1e6863a62d385bb1e",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "dlfrmzvoixauny",
+          "url": "https://www.npmjs.com/package/dlfrmzvoixauny",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 72.41506
+        },
+        {
+          "id": "95e022e0a7d329a490b0e9ef",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "screenfull",
+          "url": "https://www.npmjs.com/package/screenfull",
+          "snippet": "Simple wrapper for cross-browser usage of the JavaScript Fullscreen API, which lets you bring the page or any element into fullscreen.",
+          "score": 49.1271
+        },
+        {
+          "id": "59a2c009c4fdb2827855b76d",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "jidyesrpltcwuz",
+          "url": "https://www.npmjs.com/package/jidyesrpltcwuz",
+          "snippet": "- CDH 5.1.0 - HBase 0.98 - ElasticSearch 1.5.0",
+          "score": 72.025734
+        },
+        {
+          "id": "ae0cb3c69d8ec63f37451e17",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@provex/manifest",
+          "url": "https://www.npmjs.com/package/@provex/manifest",
+          "snippet": "Pure helpers for Provex release manifests — the standardized `version.json` a decentralized application serves to declare a release.",
+          "score": 48.771336
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "error",
+          "code": "npm_http_error",
+          "message": "npm registry returned HTTP 429",
+          "provider": "npm",
+          "durationMs": 826,
+          "metadata": {
+            "retryable": true
+          }
+        }
+      ],
+      "stability": {
+        "variants": 4,
+        "succeeded": 4,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "Q-HQ-107",
+        "query": "canonicalize 5.1.0 npm source github license",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [
+          {
+            "domain": "npmjs.com",
+            "grade": 1
+          }
+        ],
+        "relevantUrlIncludes": [],
+        "mustTitleTerms": [
+          "canonicalize",
+          "license"
+        ],
+        "source": {
+          "type": "dsh_history",
+          "file": "eval/qrels/history-queries.json",
+          "id": "HQ-107",
+          "time": "2026-11-29T03:19:23.451+08:00",
+          "evidenceStrength": 3,
+          "expectedSourceBasis": "query explicitly names npm"
+        },
+        "annotation": {
+          "method": "dsh_history_expected_domain",
+          "confidence": "high",
+          "note": "Domain-level qrel comes from explicit query constraints or follow-up evidence; historical topResults are unscored candidates."
+        }
+      },
+      "qrelGrades": [
+        1
+      ]
+    }
+  ]
+}

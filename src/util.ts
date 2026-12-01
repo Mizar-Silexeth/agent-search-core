@@ -194,7 +194,7 @@ export function applyCharBudget(items: readonly SearchEvidence[], maxChars: numb
     truncated = true
     if (kept.length > 0) break
     const fixed = item.title.length + (item.url?.length ?? 0)
-    if (fixed >= budget) break
+    if (fixed > budget) break
     const snippetRoom = budget - fixed
     const { content: _content, ...rest } = item
     kept.push({

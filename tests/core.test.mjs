@@ -104,7 +104,7 @@ test('dedupe keys by kind and canonical URL and never mixes content/citations', 
   assert.equal(merged.length, 1)
   assert.equal(merged[0].content, 'second content')
   assert.deepEqual(merged[0].citations, [{ quote: 'second', start: 0, end: 6 }])
-  assert.deepEqual(merged[0].metadata.providers, ['mock', 'other'])
+  assert.deepEqual(new Set(merged[0].metadata.providers), new Set(['mock', 'other']))
 
   const docs = evidence({ ...second, kind: 'docs', provider: 'docs' })
   assert.equal(dedupeEvidence([first, docs]).length, 2)

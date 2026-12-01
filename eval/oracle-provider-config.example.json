@@ -1,0 +1,22 @@
+{
+  "_note": "Oracle track only. Keep this configuration independent of individual qrels and report results separately from the default fixed-config ablation.",
+  "github": {},
+  "npm": {},
+  "arxiv": {},
+  "docs": {
+    "roots": ["https://openai.com/", "https://support.apple.com/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  },
+  "security": {},
+  "news": {},
+  "site": {
+    "domains": ["https://www.fbi.gov/", "https://www.bilibili.com/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  },
+  "knowledge": {
+    "roots": ["./eval/knowledge"],
+    "engine": "memory"
+  }
+}

@@ -1,0 +1,6 @@
+- insert:
+    - id: agent-search-core-dsh
+      name: '@local/agent-search-core-dsh'
+      config:
+        limit: 8
+        maxChars: 12000

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent Search Core",
+    "description": "Register the local-first evidence search core as a DSH web search provider.",
+    "detail": "docs/DETAIL.md"
+  }
+}
