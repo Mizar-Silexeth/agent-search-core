@@ -1,0 +1,7 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A4-dedupe",
+  "_maxVariants": 4,
+  "_fusion": "rrf",
+  "_dedupe": true
+}

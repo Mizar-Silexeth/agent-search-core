@@ -18,6 +18,47 @@ test('MCP handler exposes four tools and preserves search results', async () => 
   assert.equal(JSON.parse(called.result.content[0].text).query.text, 'x')
 })
 
+test('MCP research tool runs the real planner/retriever research loop', async () => {
+  const calls = []
+  const orchestrator = {
+    search: async query => {
+      calls.push(query)
+      return {
+        items: [{
+          id: 'research-smoke',
+          provider: 'mock',
+          kind: 'web',
+          title: 'Alpha beta evidence',
+          url: 'https://example.com/alpha-beta',
+          snippet: 'alpha beta',
+          score: 1,
+          citations: [],
+          metadata: {},
+        }],
+        diagnostics: [],
+      }
+    },
+  }
+  const response = await handleRpcMessage({
+    jsonrpc: '2.0',
+    id: 3,
+    method: 'tools/call',
+    params: { name: 'research', arguments: { query: 'alpha beta', limit: 4, maxRounds: 2 } },
+  }, { orchestrator })
+
+  assert.equal(response.result.isError, false)
+  const result = JSON.parse(response.result.content[0].text)
+  assert.equal(result.query.text, 'alpha beta')
+  assert.equal(result.query.limit, 4)
+  assert.equal(result.stopReason, 'coverage_target')
+  assert.equal(result.rounds.length, 1)
+  assert.equal(result.items.length, 1)
+  assert.equal(result.items[0].id, 'research-smoke')
+  assert.equal(result.strategy, undefined)
+  assert.ok(!result.diagnostics.some(item => item.code === 'research_unavailable'))
+  assert.equal(calls.length, 1)
+})
+
 test('MCP initialize negotiates a supported protocol version instead of echoing arbitrary input', async () => {
   const orchestrator = { search: async () => ({ items: [], diagnostics: [] }) }
   const unsupported = await handleRpcMessage({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2099-01-01' } }, { orchestrator })

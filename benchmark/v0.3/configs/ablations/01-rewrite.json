@@ -1,0 +1,7 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A1-rewrite",
+  "_maxVariants": 2,
+  "_fusion": "provider",
+  "_dedupe": false
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Search Core benchmark run",
+  "type": "object",
+  "required": ["schemaVersion", "runId", "track", "dataset", "options", "summary", "rows"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "runId": { "type": "string" },
+    "track": { "enum": ["offline", "live", "demo", "replay"] },
+    "dataset": { "type": "object" },
+    "options": { "type": "object" },
+    "summary": { "type": "object" },
+    "rows": { "type": "array", "items": { "type": "object" } }
+  }
+}

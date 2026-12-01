@@ -1,0 +1,6 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A7-hybrid",
+  "_status": "planned",
+  "_note": "Hybrid retrieval ablation requires a frozen local corpus and embedding model."
+}

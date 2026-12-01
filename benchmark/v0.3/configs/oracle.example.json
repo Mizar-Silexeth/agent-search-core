@@ -1,0 +1,19 @@
+{
+  "extends": "./providers.json",
+  "_preset": "oracle-example",
+  "_note": "Oracle track only. Never mix these results with the default fixed-config leaderboard.",
+  "_mode": "both",
+  "_maxVariants": 4,
+  "_fusion": "rrf",
+  "_dedupe": true,
+  "docs": {
+    "roots": ["https://openai.com/", "https://support.apple.com/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  },
+  "site": {
+    "domains": ["https://www.fbi.gov/", "https://www.bilibili.com/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  }
+}

@@ -30,3 +30,18 @@
 | 2026-12-01 | v0.2 Interfaces 独立复验 | bench-agent-search | HTTPS/DNS/DSH probes | PASS | `interfaces-independent.md` |
 | 2026-12-01 | v0.2 全链路集成 | bench-retrieval | crawl→index→retrieve→research→claim | PASS | `v2-integration.md` |
 | 2026-12-01 | v0.2 最终验收 | lead | build/test/typecheck/eval | PASS | `v2-final-acceptance.md`；208/208 |
+| 2026-12-01 | 公开发布与托管 | lead + 老代理 | GitHub/MCP/DSH/GUI/hosting | PASS | repo `Mizar-Silexeth/agent-search-core` |
+| 2026-12-01 | v0.3 Star 策略 | search-prior-art-scout | task-21 | in_progress | — |
+| 2026-12-01 | v0.3 技术差距 | bench-ai-search | task-22 | in_progress | — |
+| 2026-12-01 | v0.3 封闭行为规格 | bench-agent-search | task-23 | in_progress | — |
+| 2026-12-01 | v0.3 Benchmark | bench-current-gap | task-24 | in_progress | — |
+| 2026-12-01 | v0.3 Answer Engine | search-stack-auditor | task-25 | in_progress | — |
+| 2026-12-01 | v0.3 会话感知规划 | bench-retrieval | task-26 | in_progress | — |
+| 2026-12-01 | v0.3 Demo UI | agent-4 | task-27 | in_progress | — |
+| 2026-12-01 | v0.3 Benchmark 实现 | bench-current-gap | task-28 | in_progress | — |
+| 2026-12-01 | MCP Research 修复 | bench-ai-search | task-29 | PASS | 239/239 |
+| 2026-12-01 | 浏览器渲染 | agent-7 | task-30 | PASS | crawler 19/19 |
+| 2026-12-01 | Semantic cache | agent-8 | task-31 | PASS | 12/12 |
+| 2026-12-01 | Demo Answer | agent-4 | task-32 | PASS | demo 15/15 |
+| 2026-12-01 | Observability | bench-current-gap | task-33 | PASS | 8/8，全量 273/273 |
+| 2026-12-01 | v0.3 最终验收 | lead | build/test/eval/benchmark/demo | PASS | `v0.3-final-acceptance.md` |

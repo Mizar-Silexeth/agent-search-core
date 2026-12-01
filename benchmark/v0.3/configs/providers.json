@@ -1,0 +1,21 @@
+{
+  "github": {},
+  "npm": {},
+  "arxiv": {},
+  "docs": {
+    "roots": ["https://docs.searxng.org/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  },
+  "security": {},
+  "news": {},
+  "site": {
+    "domains": ["https://www.wikipedia.org/"],
+    "includeContent": true,
+    "timeoutMs": 8000
+  },
+  "knowledge": {
+    "roots": ["./benchmark/v0.3/fixtures/knowledge"],
+    "engine": "memory"
+  }
+}

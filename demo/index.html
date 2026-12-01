@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A local-first, evidence-backed search and research demo for agent-search-core.">
+    <meta name="color-scheme" content="light">
+    <title>Evidence Desk — agent-search-core demo</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2317201d'/%3E%3Cpath d='M16 14h24v8H24v10h16v8H24v14h-8z' fill='%23f3efe6'/%3E%3Crect x='42' y='42' width='10' height='10' fill='%23c64b2c'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="brand-lockup" aria-label="Evidence Desk">
+        <span class="brand-mark" aria-hidden="true">ED</span>
+        <span class="brand-copy">
+          <span class="brand-name">Evidence Desk</span>
+          <span class="brand-subtitle">agent-search-core / public demo</span>
+        </span>
+      </div>
+      <div class="header-meta">
+        <span class="version-tag">v0.3</span>
+        <span class="local-badge"><span class="status-dot" aria-hidden="true"></span>Local fixture</span>
+      </div>
+    </header>
+
+    <div class="page-shell">
+      <main id="main">
+        <section class="intro" aria-labelledby="intro-title">
+          <p class="eyebrow">Search with receipts</p>
+          <h1 id="intro-title">Every answer should show its work.</h1>
+          <p class="intro-copy">
+            Explore deterministic search, multi-round research, and grounded answers. Each card keeps the source,
+            the exact quote, and the diagnostics that shaped the result.
+          </p>
+        </section>
+
+        <div class="workspace">
+          <aside class="query-panel" aria-labelledby="query-heading">
+            <div class="panel-heading">
+              <p class="section-index">01 / Ask</p>
+              <h2 id="query-heading">Run a query</h2>
+            </div>
+
+            <form id="search-form" novalidate>
+              <fieldset class="mode-fieldset">
+                <legend>Mode</legend>
+                <div class="segmented-control">
+                  <input type="radio" id="mode-search" name="mode" value="search" checked>
+                  <label for="mode-search">Search</label>
+                  <input type="radio" id="mode-research" name="mode" value="research">
+                  <label for="mode-research">Research</label>
+                  <input type="radio" id="mode-answer" name="mode" value="answer">
+                  <label for="mode-answer">Answer</label>
+                </div>
+              </fieldset>
+
+              <div class="field-group">
+                <label for="query">Question or keywords</label>
+                <textarea id="query" name="query" rows="4" maxlength="500" required aria-describedby="query-help">local-first evidence</textarea>
+                <p id="query-help" class="field-help">Up to 500 characters. The demo never contacts live providers.</p>
+              </div>
+
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="kind">Source kind</label>
+                  <select id="kind" name="kind">
+                    <option value="all">All kinds</option>
+                    <option value="docs">Documentation</option>
+                    <option value="github">GitHub</option>
+                    <option value="npm">npm</option>
+                    <option value="arxiv">Arxiv</option>
+                    <option value="security">Security</option>
+                    <option value="knowledge">Knowledge</option>
+                    <option value="news">News</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label for="limit">Result limit</label>
+                  <select id="limit" name="limit">
+                    <option value="3">3</option>
+                    <option value="6" selected>6</option>
+                    <option value="10">10</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button id="submit-button" class="primary-button" type="submit">Run search</button>
+                <button id="cancel-button" class="secondary-button" type="button" hidden>Stop</button>
+              </div>
+              <p id="form-error" class="form-error" role="alert" hidden></p>
+            </form>
+
+            <div class="examples" aria-labelledby="examples-heading">
+              <h3 id="examples-heading">Try a trail</h3>
+              <div class="example-list">
+                <button class="example-button" type="button" data-query="local-first evidence">local-first evidence</button>
+                <button class="example-button" type="button" data-query="sitemap citations">sitemap citations</button>
+                <button class="example-button" type="button" data-query="AbortSignal timeout">AbortSignal timeout</button>
+              </div>
+            </div>
+
+            <div class="panel-note">
+              <span class="note-label">Demo contract</span>
+              <p>Fixtures are deterministic. No API keys, CDN assets, trackers, or live network calls.</p>
+            </div>
+          </aside>
+
+          <section id="results-panel" class="results-panel" aria-labelledby="results-heading" aria-busy="false">
+            <div class="results-toolbar">
+              <div>
+                <p class="section-index">02 / Inspect</p>
+                <h2 id="results-heading">Evidence workspace</h2>
+              </div>
+              <span id="result-mode" class="result-mode">Search</span>
+            </div>
+
+            <div id="status" class="status-message" role="status" aria-live="polite">Ready when you are.</div>
+
+            <dl id="stats" class="stats-grid" hidden>
+              <div><dt>Candidates</dt><dd id="stat-candidates">0</dd></div>
+              <div><dt>Returned</dt><dd id="stat-returned">0</dd></div>
+              <div><dt>Duration</dt><dd id="stat-duration">0 ms</dd></div>
+              <div><dt>Providers</dt><dd id="stat-providers">0</dd></div>
+            </dl>
+
+            <section id="answer-panel" class="answer-panel" aria-labelledby="answer-heading" hidden>
+              <div class="subsection-heading">
+                <div>
+                  <p class="section-index">Grounded response</p>
+                  <h3 id="answer-heading">Answer with claim support</h3>
+                </div>
+                <span id="answer-strategy" class="result-mode">deterministic</span>
+              </div>
+              <div id="answer-fallback" class="fallback-banner" role="alert" hidden></div>
+              <ol id="answer-sentences" class="answer-sentences"></ol>
+              <div class="answer-sources-block">
+                <h4>Cited sources</h4>
+                <ol id="answer-sources" class="answer-sources"></ol>
+              </div>
+            </section>
+
+            <section id="research-panel" class="research-panel" aria-labelledby="research-heading" hidden>
+              <div class="subsection-heading">
+                <div>
+                  <p class="section-index">Research trace</p>
+                  <h3 id="research-heading">Rounds and coverage</h3>
+                </div>
+                <span id="coverage-badge" class="coverage-badge">0%</span>
+              </div>
+              <p id="stop-reason" class="stop-reason"></p>
+              <ol id="round-list" class="round-list"></ol>
+            </section>
+
+            <section class="evidence-section" aria-labelledby="evidence-heading">
+              <div class="subsection-heading">
+                <div>
+                  <p class="section-index">Source ledger</p>
+                  <h3 id="evidence-heading">Evidence cards</h3>
+                </div>
+                <span id="evidence-count" class="count-badge">0 items</span>
+              </div>
+
+              <div id="empty-state" class="empty-state">
+                <span class="empty-symbol" aria-hidden="true">◎</span>
+                <h4>No evidence on the desk yet.</h4>
+                <p>Run a search or research pass to populate the ledger.</p>
+              </div>
+              <div id="evidence-list" class="evidence-list"></div>
+            </section>
+
+            <section id="diagnostics-section" class="diagnostics-section" aria-labelledby="diagnostics-heading" hidden>
+              <div class="subsection-heading">
+                <div>
+                  <p class="section-index">Signal check</p>
+                  <h3 id="diagnostics-heading">Diagnostics</h3>
+                </div>
+                <span id="diagnostics-count" class="count-badge">0 signals</span>
+              </div>
+              <ul id="diagnostics-list" class="diagnostics-list"></ul>
+            </section>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <p>Built for inspectable answers. Static assets, local server, zero runtime dependencies.</p>
+        <p class="footer-code">agent-search-core / demo / 2026</p>
+      </footer>
+    </div>
+
+    <noscript>
+      <div class="noscript-note">This demo needs JavaScript for query controls. The API remains available at <code>/api/health</code>.</div>
+    </noscript>
+  </body>
+</html>

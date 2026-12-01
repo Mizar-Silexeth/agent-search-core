@@ -5,6 +5,7 @@ import type { IncomingHttpHeaders } from 'node:http'
 import type { LookupFunction } from 'node:net'
 import { assertUrlNetworkPolicy, classifyIpAddress } from '../crawler/network.js'
 import {
+  DeterministicQueryPlanner,
   SearchOrchestrator,
   createArxivProvider,
   createDocsProvider,
@@ -14,6 +15,9 @@ import {
   createNpmProvider,
   createSecurityProvider,
   createSiteProvider,
+  retrieverFromSearch,
+  runResearch,
+  type ResearchPlanner,
 } from '../index.js'
 import type { SearchContext, SearchProvider, SearchQuery } from '../types.js'
 import { canonicalUrl } from '../util.js'
@@ -260,27 +264,28 @@ export interface ResearchOptions {
 }
 
 export async function research(query: string, options: ResearchOptions = {}): Promise<unknown> {
-  const module = await loadOptional('../research/index.js')
-  if (module !== undefined) {
-    for (const name of ['runResearch', 'research']) {
-      const fn = asFunction(module[name])
-      if (fn !== undefined) return await fn(query, options)
-    }
-    const create = asFunction(module.createResearchLoop)
-    if (create !== undefined) {
-      const loop = await create(options) as UnknownRecord
-      const fn = asFunction(loop.run) ?? asFunction(loop.research)
-      if (fn !== undefined) return await fn.call(loop, query, options)
-    }
-  }
   const signal = options.signal ?? new AbortController().signal
   const orchestrator = options.orchestrator ?? createDefaultOrchestrator()
-  const result = await orchestrator.search({ text: query, limit: options.limit ?? 8 }, coreContext(signal, 'research-fallback'))
-  return {
-    ...result,
-    strategy: 'single-search-fallback',
-    diagnostics: [{ level: 'warn', code: 'research_unavailable', message: 'v0.2 research module is not installed; returned one search pass', provider: 'core' }, ...result.diagnostics],
+  const planner = new DeterministicQueryPlanner()
+  const researchPlanner: ResearchPlanner = {
+    async plan(input) {
+      return await planner.plan({
+        text: input.query.text,
+        ...(input.query.kinds === undefined ? {} : { kinds: input.query.kinds }),
+        ...(input.query.filters === undefined ? {} : { filters: input.query.filters }),
+        ...(input.query.locale === undefined ? {} : { locale: input.query.locale }),
+      }, { signal: input.context.signal })
+    },
   }
+  const retriever = retrieverFromSearch(orchestrator)
+  const context = coreContext(signal, 'mcp-research')
+  return await runResearch(
+    researchPlanner,
+    retriever,
+    { text: query, limit: options.limit ?? 8 },
+    context,
+    { maxRounds: options.maxRounds ?? 3 },
+  )
 }
 
 export interface QrelCase {

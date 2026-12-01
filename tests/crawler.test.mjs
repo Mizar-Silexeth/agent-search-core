@@ -353,6 +353,209 @@ test('crawler frontier persists across reopen', async t => {
   assert.equal(hits, 1)
 })
 
+test('browser rendering is disabled by default even when a renderer is injected', async t => {
+  let rendererCalls = 0
+  const base = await startServer(t, (_request, response) => {
+    sendHtml(response, '<html><title>Static</title><body>Static fast path.</body></html>')
+  })
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    renderer: {
+      async render() {
+        rendererCalls += 1
+        return { html: '<html><title>Browser</title><body>Browser content.</body></html>', finalUrl: `${base}/page` }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${base}/page`])
+
+  assert.equal(rendererCalls, 0)
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].metadata.renderer, 'static')
+})
+
+test('crawler uses an injected browser renderer when explicitly enabled', async t => {
+  let staticHits = 0
+  const validated = []
+  const base = await startServer(t, (_request, response) => {
+    staticHits += 1
+    sendHtml(response, '<html><title>Shell</title><body><div id="root"></div></body></html>')
+  })
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    renderer: {
+      async render(request) {
+        validated.push(request.url)
+        await request.validateUrl(new URL(request.url))
+        return {
+          html: '<html><head><title>Rendered</title></head><body><p>JavaScript rendered content.</p></body></html>',
+          finalUrl: `${base}/rendered`,
+        }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${base}/page`])
+
+  assert.equal(staticHits, 0)
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].title, 'Rendered')
+  assert.match(result.documents[0].content, /JavaScript rendered content/)
+  assert.equal(result.documents[0].metadata.renderer, 'browser')
+  assert.deepEqual(validated, [`${base}/page`])
+})
+
+test('crawler falls back to static HTTP when browser rendering fails', async t => {
+  let staticHits = 0
+  const base = await startServer(t, (_request, response) => {
+    staticHits += 1
+    sendHtml(response, '<html><title>Fallback</title><body>Static fallback content.</body></html>')
+  })
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    renderer: {
+      async render() {
+        throw new Error('browser crashed')
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${base}/page`])
+
+  assert.equal(staticHits, 1)
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].metadata.renderer, 'static')
+  assert.ok(result.diagnostics.some(entry => entry.code === 'crawl_browser_render_failed'))
+})
+
+test('crawler enforces browser timeout and falls back to static HTTP', async t => {
+  const base = await startServer(t, (_request, response) => {
+    sendHtml(response, '<html><title>Timeout fallback</title><body>Static after browser timeout.</body></html>')
+  })
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    browserTimeoutMs: 10,
+    renderer: {
+      async render() {
+        await new Promise(resolve => setTimeout(resolve, 100))
+        return { html: '<html><title>Late</title><body>late browser</body></html>', finalUrl: `${base}/page` }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${base}/page`])
+
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].metadata.renderer, 'static')
+  assert.ok(result.diagnostics.some(entry => entry.code === 'crawl_browser_render_failed'))
+})
+
+test('crawler enforces rendered body limits and falls back to static HTTP', async t => {
+  const base = await startServer(t, (_request, response) => {
+    sendHtml(response, '<html><title>Small</title><body>small static body</body></html>')
+  })
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    maxResponseBytes: 1_024,
+    renderer: {
+      async render() {
+        return { html: `<html><body>${'x'.repeat(2_048)}</body></html>`, finalUrl: `${base}/page` }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${base}/page`])
+
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].metadata.renderer, 'static')
+  assert.ok(result.diagnostics.some(entry => entry.code === 'crawl_browser_render_failed'))
+})
+
+test('crawler cancels browser rendering without static fallback on external abort', async t => {
+  let staticHits = 0
+  const base = await startServer(t, (_request, response) => {
+    staticHits += 1
+    sendHtml(response, '<html><title>Static</title><body>static</body></html>')
+  })
+  const controller = new AbortController()
+  const crawler = createCrawler({
+    allowInsecureLocalhost: true,
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    renderer: {
+      async render(request) {
+        await new Promise((_resolve, reject) => {
+          request.signal.addEventListener('abort', () => reject(request.signal.reason), { once: true })
+        })
+        return { html: '', finalUrl: request.url }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const pending = crawler.crawl([`${base}/page`], { signal: controller.signal })
+  setTimeout(() => controller.abort(new Error('cancel browser')), 10)
+  const result = await pending
+
+  assert.equal(staticHits, 0)
+  assert.deepEqual(result.documents, [])
+  assert.equal(result.items[0]?.state, 'failed')
+  assert.ok(result.diagnostics.some(entry => entry.code === 'crawl_aborted'))
+})
+
+test('crawler revalidates browser redirect targets against SSRF policy', async t => {
+  const fetched = []
+  const origin = 'https://93.184.216.34'
+  const crawler = createCrawler({
+    perHostDelayMs: 0,
+    respectRobots: false,
+    followLinks: false,
+    render: true,
+    fetchImpl: async input => {
+      const url = new URL(String(input))
+      fetched.push(url.toString())
+      return new Response('<html><title>Static public</title><body>Public static fallback.</body></html>', {
+        status: 200,
+        headers: { 'content-type': 'text/html' },
+      })
+    },
+    renderer: {
+      async render(request) {
+        await request.validateUrl(new URL('http://127.0.0.1/steal'))
+        return { html: '<html><title>Bad</title><body>bad</body></html>', finalUrl: request.url }
+      },
+    },
+  })
+  closeCrawler(t, crawler)
+  const result = await crawler.crawl([`${origin}/page`])
+
+  assert.deepEqual(fetched, [`${origin}/page`])
+  assert.equal(result.documents.length, 1)
+  assert.equal(result.documents[0].metadata.renderer, 'static')
+  assert.ok(result.diagnostics.some(entry => entry.code === 'crawl_browser_render_failed'))
+})
+
 test('robots matcher implements longest match, allow tie-break, wildcard, and end anchor', () => {
   const robots = parseRobots(`User-agent: *
 Disallow: /

@@ -1,0 +1,8 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A5-enrich",
+  "_maxVariants": 4,
+  "_fusion": "rrf",
+  "_dedupe": true,
+  "_includeContent": true
+}

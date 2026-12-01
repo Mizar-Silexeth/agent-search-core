@@ -1,0 +1,6 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A6-planner",
+  "_status": "planned",
+  "_note": "Planner ablation is reserved for the v0.3.1 integration benchmark."
+}

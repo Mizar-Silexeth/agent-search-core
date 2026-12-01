@@ -43,3 +43,19 @@
 - 证据：208/208 单测、offline eval 8/8、eval-v2 self-test PASS、六组独立复验 PASS、全链路集成 PASS、零运行时依赖。
 - 选择：提交并打 tag `v0.2.0`；公开仓库/托管服务仍待主人确认。
 - 状态：accepted。
+
+## D-009 · v0.2.0 公开发布与托管（2026-12-01）
+- 证据：GitHub repo/release、CI success、MCP SDK interop、DSH/GUI 安装链、公网 health/auth probe。
+- 选择：公开 GitHub release；启用带 Bearer 鉴权的 quick tunnel 托管。
+- 状态：accepted。
+
+## D-010 · v0.3 第一梯队与 star 冲刺（2026-12-01）
+- 背景：主人要求继续学习第一梯队项目，迁移所有高价值能力，并对封闭产品做合法行为级逆向。
+- 选择：四条研究线先行；实现阶段只选择有基准收益和产品差异化的能力。
+- 边界：不复制专有源码、不绕过访问控制、不调用付费 API；star 是结果，不承诺数量。
+- 状态：accepted。
+
+## D-011 · v0.3.0 产品化验收（2026-12-01）
+- 证据：273/273 单测、build/typecheck、offline eval 8/8、benchmark self-test、demo answer/metrics 公网探针。
+- 选择：发布 v0.3.0；保留 synthetic demo 与 ephemeral quick tunnel；npm 发布等待登录。
+- 状态：accepted。

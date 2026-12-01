@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "name": "agent-search-core-public-benchmark",
+  "version": "v0.3.0",
+  "createdAt": "2026-12-01T14:46:53.230Z",
+  "dataset": {
+    "file": "qrels.json",
+    "sha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+    "count": 138,
+    "license": "CC-BY-4.0",
+    "grading": {
+      "exactUrl": 3,
+      "urlIncludes": 2,
+      "domain": 1,
+      "title": 3,
+      "textIncludes": 3,
+      "candidate": 0
+    }
+  },
+  "splits": {
+    "file": "splits.json",
+    "sha256": "94bfa5e4f58223f047b3b78f9681081ae18917375b1d17bd5da09bbcfdb6fccd",
+    "dev": 100,
+    "publicTest": 38,
+    "privateHoldout": 0
+  },
+  "code": {
+    "license": "MIT",
+    "node": ">=24.0.0",
+    "runtimeDependencies": 0
+  },
+  "tracks": {
+    "offline": "deterministic provider contract fixtures; no public network",
+    "live": "real provider calls against frozen qrels; UNVER is reported separately",
+    "demo": "aggregate privacy-preserving demo JSONL events"
+  },
+  "metrics": [
+    "recallAtK",
+    "mrrAtK",
+    "ndcgAtK",
+    "latencyP50P95P99",
+    "citationPrecision",
+    "citationCoverage",
+    "unsupportedClaimRate",
+    "providerFailureRate",
+    "timeoutRate",
+    "zeroResultRate"
+  ],
+  "exitCodes": {
+    "0": "completed",
+    "1": "quality regression against --baseline",
+    "2": "infrastructure or UNVER threshold exceeded",
+    "3": "manifest/schema/config mismatch"
+  }
+}

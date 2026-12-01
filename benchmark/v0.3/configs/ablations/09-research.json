@@ -1,0 +1,6 @@
+{
+  "extends": "../enhanced.json",
+  "_preset": "A9-research",
+  "_status": "planned",
+  "_note": "Research-loop ablation uses the multi-round research API and a separate claim benchmark."
+}

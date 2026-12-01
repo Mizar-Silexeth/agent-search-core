@@ -1,0 +1,1191 @@
+{
+  "schemaVersion": 1,
+  "runId": "offline-1796136808958",
+  "track": "offline",
+  "dataset": {
+    "file": "qrels.json",
+    "sha256": "9cbd8fe9d51382c47763b6835de17acf4ac9e0093a3c7f05c9a02e4077518b39",
+    "count": 138,
+    "license": "CC-BY-4.0",
+    "grading": {
+      "exactUrl": 3,
+      "urlIncludes": 2,
+      "domain": 1,
+      "title": 3,
+      "textIncludes": 3,
+      "candidate": 0
+    }
+  },
+  "options": {
+    "mode": "both",
+    "repeat": 1,
+    "ablation": "none",
+    "split": "all",
+    "k": [
+      1,
+      3,
+      5,
+      10,
+      20
+    ],
+    "timeoutMs": 20000,
+    "maxVariants": 4
+  },
+  "summary": {
+    "base": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0,
+      "unver": 0,
+      "retrieval": {
+        "@1": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "latency": {
+        "p50Ms": 3,
+        "p95Ms": 11,
+        "p99Ms": 11
+      },
+      "citation": {
+        "precision": 0.6666666666666666,
+        "coverage": 0.5,
+        "total": 6,
+        "valid": 4
+      },
+      "claims": {
+        "unsupportedRate": null,
+        "uncitedRate": null,
+        "note": "not_applicable_for_retrieval_only"
+      },
+      "reliability": {
+        "providerFailureRate": 0,
+        "timeoutRate": 0,
+        "zeroResultRate": 0
+      },
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      }
+    },
+    "enhanced": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0,
+      "unver": 0,
+      "retrieval": {
+        "@1": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@3": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@5": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@10": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        },
+        "@20": {
+          "evaluated": 8,
+          "recall": 1,
+          "mrr": 1,
+          "ndcg": 1
+        }
+      },
+      "latency": {
+        "p50Ms": 2,
+        "p95Ms": 6,
+        "p99Ms": 6
+      },
+      "citation": {
+        "precision": 1,
+        "coverage": 0.5,
+        "total": 4,
+        "valid": 4
+      },
+      "claims": {
+        "unsupportedRate": null,
+        "uncitedRate": null,
+        "note": "not_applicable_for_retrieval_only"
+      },
+      "reliability": {
+        "providerFailureRate": 0,
+        "timeoutRate": 0,
+        "zeroResultRate": 0
+      },
+      "stability": {
+        "variantSuccessRate": 1,
+        "variantErrorRate": 0
+      }
+    }
+  },
+  "comparison": {
+    "regression": false
+  },
+  "rows": [
+    {
+      "id": "github-sqlite-vec",
+      "provider": "github",
+      "query": "sqlite-vec incremental vector index",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 11,
+      "items": [
+        {
+          "id": "ea89037a8507ff4d3449e412",
+          "provider": "github",
+          "kind": "github",
+          "title": "asg017/sqlite-vec",
+          "url": "https://github.com/asg017/sqlite-vec",
+          "snippet": "A vector search extension for SQLite.",
+          "score": 1000,
+          "citations": [
+            {
+              "quote": "A vector search extension for SQLite.",
+              "start": 0,
+              "end": 37,
+              "locator": "repository description"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "github_code_search_skipped",
+          "message": "GitHub code search was skipped because GITHUB_TOKEN is not configured.",
+          "provider": "github"
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "github-sqlite-vec",
+        "query": "sqlite-vec incremental vector index",
+        "provider": "github",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "github.com/asg017/sqlite-vec",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "github-sqlite-vec",
+      "provider": "github",
+      "query": "sqlite-vec incremental vector index",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 6,
+      "items": [
+        {
+          "id": "ea89037a8507ff4d3449e412",
+          "provider": "github",
+          "kind": "github",
+          "title": "asg017/sqlite-vec",
+          "url": "https://github.com/asg017/sqlite-vec",
+          "snippet": "A vector search extension for SQLite.",
+          "score": 2000,
+          "citations": []
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "github_code_search_skipped",
+          "message": "GitHub code search was skipped because GITHUB_TOKEN is not configured.",
+          "provider": "github"
+        },
+        {
+          "level": "info",
+          "code": "github_code_search_skipped",
+          "message": "GitHub code search was skipped because GITHUB_TOKEN is not configured.",
+          "provider": "github"
+        },
+        {
+          "level": "info",
+          "code": "github_code_search_skipped",
+          "message": "GitHub code search was skipped because GITHUB_TOKEN is not configured.",
+          "provider": "github"
+        }
+      ],
+      "stability": {
+        "variants": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "github-sqlite-vec",
+        "query": "sqlite-vec incremental vector index",
+        "provider": "github",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "github.com/asg017/sqlite-vec",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "npm-task-board",
+      "provider": "npm",
+      "query": "dsh-client-ui-task-board",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "08a9d57d32817039be20f07c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@linxin666/dsh-client-ui-task-board",
+          "url": "https://www.npmjs.com/package/@linxin666/dsh-client-ui-task-board",
+          "snippet": "Task board UI client for DSH.",
+          "score": 0.91,
+          "citations": []
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "npm-task-board",
+        "query": "dsh-client-ui-task-board",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "npmjs.com/package/@linxin666/dsh-client-ui-task-board",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "npm-task-board",
+      "provider": "npm",
+      "query": "dsh-client-ui-task-board",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "08a9d57d32817039be20f07c",
+          "provider": "npm",
+          "kind": "npm",
+          "title": "@linxin666/dsh-client-ui-task-board",
+          "url": "https://www.npmjs.com/package/@linxin666/dsh-client-ui-task-board",
+          "snippet": "Task board UI client for DSH.",
+          "score": 0.91,
+          "citations": []
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "npm-task-board",
+        "query": "dsh-client-ui-task-board",
+        "provider": "npm",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "npmjs.com/package/@linxin666/dsh-client-ui-task-board",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "arxiv-beyond-goldfish",
+      "provider": "arxiv",
+      "query": "Beyond Goldfish Memory",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "884856a149a73aeba82cd004",
+          "provider": "arxiv",
+          "kind": "arxiv",
+          "title": "Beyond Goldfish Memory: Long-Term Open-Domain Conversation",
+          "url": "https://arxiv.org/abs/2107.07567",
+          "snippet": "Long-term conversation memory fixture.",
+          "score": 1,
+          "citations": []
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "arxiv_search_ok",
+          "message": "Returned 1 arXiv paper",
+          "provider": "arxiv",
+          "durationMs": 2,
+          "metadata": {}
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "arxiv-beyond-goldfish",
+        "query": "Beyond Goldfish Memory",
+        "provider": "arxiv",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "arxiv.org/abs/2107.07567",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "arxiv-beyond-goldfish",
+      "provider": "arxiv",
+      "query": "Beyond Goldfish Memory",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "884856a149a73aeba82cd004",
+          "provider": "arxiv",
+          "kind": "arxiv",
+          "title": "Beyond Goldfish Memory: Long-Term Open-Domain Conversation",
+          "url": "https://arxiv.org/abs/2107.07567",
+          "snippet": "Long-term conversation memory fixture.",
+          "score": 1,
+          "citations": []
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "arxiv_search_ok",
+          "message": "Returned 1 arXiv paper",
+          "provider": "arxiv",
+          "durationMs": 2,
+          "metadata": {}
+        },
+        {
+          "level": "info",
+          "code": "arxiv_search_ok",
+          "message": "Returned 1 arXiv paper",
+          "provider": "arxiv",
+          "durationMs": 2,
+          "metadata": {}
+        }
+      ],
+      "stability": {
+        "variants": 2,
+        "succeeded": 2,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "arxiv-beyond-goldfish",
+        "query": "Beyond Goldfish Memory",
+        "provider": "arxiv",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "arxiv.org/abs/2107.07567",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "docs-install",
+      "provider": "docs",
+      "query": "install",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "ed5b04a3b59c8fd636e848d5",
+          "provider": "docs",
+          "kind": "docs",
+          "title": "Install Guide",
+          "url": "http://127.0.0.1:61476/docs/guide/install",
+          "snippet": "Install Guide Install the package and verify the fixture.",
+          "content": "Install Guide Install the package and verify the fixture.",
+          "score": 16.081,
+          "citations": [
+            {
+              "quote": "Install Guide Install the package and verify the fixture.",
+              "start": 0,
+              "end": 57,
+              "locator": "Install Guide"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "docs-install",
+        "query": "install",
+        "provider": "docs",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "/guide/install",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "docs-install",
+      "provider": "docs",
+      "query": "install",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "ed5b04a3b59c8fd636e848d5",
+          "provider": "docs",
+          "kind": "docs",
+          "title": "Install Guide",
+          "url": "http://127.0.0.1:61476/docs/guide/install",
+          "snippet": "Install Guide Install the package and verify the fixture.",
+          "content": "Install Guide Install the package and verify the fixture.",
+          "score": 16.081,
+          "citations": [
+            {
+              "quote": "Install Guide Install the package and verify the fixture.",
+              "start": 0,
+              "end": 57,
+              "locator": "Install Guide"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "docs-install",
+        "query": "install",
+        "provider": "docs",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "/guide/install",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "security-cve-2024-3400",
+      "provider": "security",
+      "query": "CVE-2024-3400",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "PAN-OS Command Injection",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Command injection vulnerability.",
+          "score": 123.36,
+          "citations": [
+            {
+              "quote": "Command injection vulnerability.",
+              "locator": "CISA KEV CVE-2024-3400 shortDescription"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "security-cve-2024-3400",
+        "query": "CVE-2024-3400",
+        "provider": "security",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "security-cve-2024-3400",
+      "provider": "security",
+      "query": "CVE-2024-3400",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "c870fee9356edb9788b0d0a4",
+          "provider": "security",
+          "kind": "security",
+          "title": "PAN-OS Command Injection",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3400",
+          "snippet": "Command injection vulnerability.",
+          "score": 123.36,
+          "citations": []
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "security-cve-2024-3400",
+        "query": "CVE-2024-3400",
+        "provider": "security",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "CVE-2024-3400",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "news-rss-match",
+      "provider": "news",
+      "query": "local search release",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 2,
+      "items": [
+        {
+          "id": "e9f28c66b9866865d8d7f0c3",
+          "provider": "news",
+          "kind": "news",
+          "title": "Local search release",
+          "url": "https://example.test/local-search-release",
+          "snippet": "Local search release notes.",
+          "content": "Local search release notes.",
+          "score": 11,
+          "citations": [
+            {
+              "quote": "Local search release notes.",
+              "start": 0,
+              "end": 27,
+              "locator": "item:Local search release"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "news-rss-match",
+        "query": "local search release",
+        "provider": "news",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "relevantTitles": [
+          {
+            "title": "local search release",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "news-rss-match",
+      "provider": "news",
+      "query": "local search release",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "e9f28c66b9866865d8d7f0c3",
+          "provider": "news",
+          "kind": "news",
+          "title": "Local search release",
+          "url": "https://example.test/local-search-release",
+          "snippet": "Local search release notes.",
+          "content": "Local search release notes.",
+          "score": 11,
+          "citations": [
+            {
+              "quote": "Local search release notes.",
+              "start": 0,
+              "end": 27,
+              "locator": "item:Local search release"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 2,
+        "succeeded": 2,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "news-rss-match",
+        "query": "local search release",
+        "provider": "news",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "relevantTitles": [
+          {
+            "title": "local search release",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "site-docs-example",
+      "provider": "site",
+      "query": "install",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 5,
+      "items": [
+        {
+          "id": "c7f69a1bc400e06e478886f3",
+          "provider": "site",
+          "kind": "site",
+          "title": "Site Install Guide",
+          "url": "http://127.0.0.1:61476/site/guide/install",
+          "snippet": "Site Install Guide Install the site fixture.",
+          "content": "Site Install Guide Install the site fixture.",
+          "score": 19.491,
+          "citations": [
+            {
+              "quote": "Site Install Guide Install the site fixture.",
+              "start": 0,
+              "end": 44,
+              "locator": "Site Install Guide"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "site-docs-example",
+        "query": "install",
+        "provider": "site",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "/site/guide/install",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "site-docs-example",
+      "provider": "site",
+      "query": "install",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 3,
+      "items": [
+        {
+          "id": "c7f69a1bc400e06e478886f3",
+          "provider": "site",
+          "kind": "site",
+          "title": "Site Install Guide",
+          "url": "http://127.0.0.1:61476/site/guide/install",
+          "snippet": "Site Install Guide Install the site fixture.",
+          "content": "Site Install Guide Install the site fixture.",
+          "score": 19.491,
+          "citations": [
+            {
+              "quote": "Site Install Guide Install the site fixture.",
+              "start": 0,
+              "end": 44,
+              "locator": "Site Install Guide"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "site-docs-example",
+        "query": "install",
+        "provider": "site",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [
+          {
+            "part": "/site/guide/install",
+            "grade": 3
+          }
+        ],
+        "relevantTitles": [],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "knowledge-rollback",
+      "provider": "knowledge",
+      "query": "rollback",
+      "mode": "base",
+      "preset": "base",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 8,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1,
+          "citations": [
+            {
+              "quote": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+              "start": 0,
+              "end": 182,
+              "locator": "rollback.md:1-3 [# Rollback]"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 8,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "rollback"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "knowledge-rollback",
+        "query": "rollback",
+        "provider": "knowledge",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    },
+    {
+      "id": "knowledge-rollback",
+      "provider": "knowledge",
+      "query": "rollback",
+      "mode": "enhanced",
+      "preset": "enhanced",
+      "repeat": 0,
+      "status": "PASS",
+      "count": 1,
+      "durationMs": 1,
+      "items": [
+        {
+          "id": "660673f8d334a0e39b911ff2",
+          "provider": "knowledge",
+          "kind": "knowledge",
+          "title": "Rollback",
+          "snippet": "# Rollback A rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.",
+          "content": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+          "score": 1,
+          "citations": [
+            {
+              "quote": "# Rollback\n\nA rollback restores the last known-good release after a failed deployment. Keep the previous artifact available and verify the restored version before reopening traffic.\n",
+              "start": 0,
+              "end": 182,
+              "locator": "rollback.md:1-3 [# Rollback]"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "knowledge_search_complete",
+          "message": "Knowledge search used memory and returned 1 item(s).",
+          "provider": "knowledge",
+          "durationMs": 2,
+          "metadata": {
+            "engine": "memory",
+            "fileCount": 4,
+            "chunkCount": 4,
+            "returned": 1,
+            "queryTerms": [
+              "rollback"
+            ]
+          }
+        }
+      ],
+      "stability": {
+        "variants": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "errorRate": 0
+      },
+      "qrel": {
+        "id": "knowledge-rollback",
+        "query": "rollback",
+        "provider": "knowledge",
+        "relevant": [],
+        "relevantDomains": [],
+        "relevantUrlIncludes": [],
+        "relevantTitles": [
+          {
+            "title": "Rollback",
+            "grade": 3
+          }
+        ],
+        "source": {
+          "type": "offline_fixture"
+        },
+        "annotation": {
+          "method": "offline_fixture",
+          "confidence": "high"
+        }
+      },
+      "qrelGrades": [
+        3
+      ]
+    }
+  ]
+}
