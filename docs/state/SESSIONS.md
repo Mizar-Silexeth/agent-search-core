@@ -55,3 +55,5 @@
 | 2026-12-02 | MCP Directory 提交 | lead | TensorBlock awesome-mcp-servers PR | OPEN | PR #7604 |
 | 2026-12-02 | MCP Directory 合并 | lead | Sagargupta16 awesome-mcp-servers PR | MERGED | PR #667，全部 checks PASS |
 | 2026-12-02 | Homebrew tap | lead | formula/audit/style/install | PARTIAL | audit/style PASS；install UNVER（sandbox-exec） |
+| 2026-12-02 | v0.3.3 发布 | lead | MCP CLI command/examples | PASS | 279/279；GitHub npx MCP handshake |
+| 2026-12-02 | v0.3.4 发布 | lead | MCP version metadata | PASS | 279/279；serverInfo 0.3.4 |

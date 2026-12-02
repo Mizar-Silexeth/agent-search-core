@@ -1,6 +1,6 @@
 # Publication checklist
 
-This document records the public-release audit for `agent-search-core`. Version `v0.3.2` is published at https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.2.
+This document records the public-release audit for `agent-search-core`. Version `v0.3.4` is published at https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.4.
 
 ## 1. Public hygiene
 
@@ -34,7 +34,7 @@ This document records the public-release audit for `agent-search-core`. Version 
 | npm tarball | `dist/`, `README.md`, `LICENSE` per `package.json.files` | Run `npm run build`, then `npm pack --dry-run`; inspect the tarball file list before publishing. |
 | DSH bundle adapter | `dsh-adapter/` when populated | Review manifest and patch separately; it is not included in the npm `files` list. |
 | Evaluation evidence | `eval/qrels.json`, sanitized history, targeted smoke runs | Publish as reproducibility evidence, not as a claim of full live coverage. |
-| Changelog/tag | `v0.3.2` source tag | Published; GitHub release includes `agent-search-core-0.3.2.tgz` and source archive. |
+| Changelog/tag | `v0.3.4` source tag | Published; GitHub release includes `agent-search-core-0.3.4.tgz` and source archive. |
 
 Current `package.json` is public (`private: false`) and `npm publish --dry-run` passes. Actual npm publication is pending an authenticated `npm login`; the GitHub release already contains both the npm tarball and a source archive.
 
