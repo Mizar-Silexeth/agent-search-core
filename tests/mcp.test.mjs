@@ -65,6 +65,7 @@ test('MCP initialize negotiates a supported protocol version instead of echoing 
   assert.equal(unsupported.result.protocolVersion, '2024-11-05')
   const supported = await handleRpcMessage({ jsonrpc: '2.0', id: 2, method: 'initialize', params: { protocolVersion: '2025-03-26' } }, { orchestrator })
   assert.equal(supported.result.protocolVersion, '2025-03-26')
+  assert.equal(supported.result.serverInfo.version, '0.3.4')
 })
 
 test('MCP fetch rejects loopback through the shared crawler network policy', async () => {

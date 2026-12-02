@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.4
+
+- Align MCP `serverInfo.version` with the package release version.
+- Add regression assertions for MCP version metadata.
+
 ## v0.3.3
 
 - Add `agent-search mcp` stdio command and fix MCP client configuration examples.

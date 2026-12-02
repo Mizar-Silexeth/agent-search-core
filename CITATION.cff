@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "agent-search-core: local-first evidence search and grounded answers for AI agents"
-version: 0.3.3
+version: 0.3.4
 date-released: 2026-12-02
 license: MIT
 repository-code: "https://github.com/Mizar-Silexeth/agent-search-core"
