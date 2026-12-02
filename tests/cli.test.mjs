@@ -47,6 +47,7 @@ test('CLI mcp command starts the stdio JSON-RPC server', () => {
   const response = JSON.parse(output.trim().split('\n')[0])
   assert.equal(response.id, 1)
   assert.equal(response.result.protocolVersion, '2024-11-05')
+  assert.equal(response.result.serverInfo.version, '0.3.4')
 })
 
 test('CLI bin executes through an npm-style symlink', async () => {

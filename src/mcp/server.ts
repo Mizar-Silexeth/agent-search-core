@@ -4,6 +4,8 @@ import { pathToFileURL } from 'node:url'
 import type { SearchKind } from '../types.js'
 import { createDefaultOrchestrator, coreContext, crawlStatus, fetchPublicDocument, research } from './runtime.js'
 
+const MCP_SERVER_VERSION = '0.3.4'
+
 export const MCP_TOOLS = [
   {
     name: 'search',
@@ -103,7 +105,7 @@ export async function handleRpcMessage(message: unknown, runtime: McpRuntime = {
     return rpcResult(id, {
       protocolVersion,
       capabilities: { tools: {} },
-      serverInfo: { name: 'agent-search-core', version: '0.2.0' },
+      serverInfo: { name: 'agent-search-core', version: MCP_SERVER_VERSION },
     })
   }
   if (method === 'ping') return rpcResult(id, {})

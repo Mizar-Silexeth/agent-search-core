@@ -17,7 +17,7 @@ test('official MCP SDK client interoperates over stdio', { timeout: 15_000 }, as
     // JSON-RPC/protocol error rejects here, so reaching the assertions below is
     // itself the no-protocol-error check.
     await client.connect(transport)
-    assert.deepEqual(client.getServerVersion(), { name: 'agent-search-core', version: '0.2.0' })
+    assert.deepEqual(client.getServerVersion(), { name: 'agent-search-core', version: '0.3.4' })
 
     const listed = await client.listTools()
     assert.deepEqual(listed.tools.map(tool => tool.name), ['search', 'fetch', 'research', 'crawl_status'])
