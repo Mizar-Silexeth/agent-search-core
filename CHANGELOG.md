@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.3
+
+- Add `agent-search mcp` stdio command and fix MCP client configuration examples.
+- Verify CLI MCP initialize handshake through the packaged bin.
+- Add Glama ownership manifest and Homebrew tap distribution metadata.
+
 ## v0.3.2
 
 - Add GitHub Pages landing page and stable website URL.

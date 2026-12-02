@@ -97,12 +97,14 @@ function helpText(): string {
     '  agent-search crawl <url> [--depth N] [--json]',
     '  agent-search eval <qrels.json> [--limit N] [--json]',
     '  agent-search serve [--host 127.0.0.1] [--port 0] [--api-token TOKEN]',
+    '  agent-search mcp',
     '',
     'Commands:',
     '  search   Search the configured local providers',
     '  crawl    Crawl one URL through the v0.2 crawler, with a safe single-page fallback',
     '  eval     Evaluate a qrels JSON file (array or { cases: [...] })',
     '  serve    Expose the same operations over a local JSON HTTP API',
+    '  mcp      Run the MCP stdio JSON-RPC server',
   ].join('\n')
 }
 
@@ -278,6 +280,11 @@ export async function main(argv: readonly string[] = process.argv.slice(2), io: 
       if (path === undefined) throw new Error('eval requires a qrels JSON path')
       const result = await runEvalFile(path, { limit: numberFlag(flags, 'limit', 8) })
       printJson(io, result)
+      return 0
+    }
+    if (command === 'mcp') {
+      const { startMcpServer } = await import('./mcp/server.js')
+      await startMcpServer()
       return 0
     }
     if (command === 'serve') {

@@ -2,7 +2,7 @@
   "mcpServers": {
     "agent-search-core": {
       "command": "npx",
-      "args": ["-y", "agent-search-core", "serve"]
+      "args": ["-y", "agent-search-core", "mcp"]
     }
   }
 }
