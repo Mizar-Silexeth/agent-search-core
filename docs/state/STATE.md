@@ -46,6 +46,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
 - `agent-search` npm bin、MCP Registry manifest、examples、npm publish workflow 已加入。
 - 直接 GitHub `npx` 安装已验证：`npx -y github:Mizar-Silexeth/agent-search-core#v0.3.2 --help`。
+- Homebrew tap 已发布；`brew audit --strict` 与 `brew style` PASS，实际 install 受本机 `sandbox-exec` 策略阻断，标为 UNVER。
 - HN/Reddit/X launch 文案已准备，尚未代表主人发布。
 - 已提交 TensorBlock MCP directory PR：https://github.com/TensorBlock/awesome-mcp-servers/pull/7604 。
 - 已合并进入 Sagargupta16/awesome-mcp-servers：https://github.com/Sagargupta16/awesome-mcp-servers/pull/667 。

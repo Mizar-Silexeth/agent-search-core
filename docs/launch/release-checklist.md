@@ -21,6 +21,8 @@
 - [x] Usage examples and MCP client snippet
 - [x] Direct GitHub `npx` install verified
 - [x] npm publish workflow
+- [x] Homebrew tap published: https://github.com/Mizar-Silexeth/homebrew-agent-search-core
+- [ ] Verify Homebrew install on a host that permits Homebrew sandbox execution (local audit/style pass; install blocked by `sandbox-exec` policy)
 - [ ] Add `NPM_TOKEN` repository secret and publish `agent-search-core@0.3.2` through the release workflow, or authenticate locally with `npm login`.
 - [ ] Verify npm install and CLI/MCP entry points from the published tarball
 - [ ] Add npm badge and `npx` quick start after publication
