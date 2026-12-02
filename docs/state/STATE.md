@@ -9,7 +9,8 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - v0.2.0 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.2.0
 - v0.3.1 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.1
 - v0.3.2 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.2
-- v0.3 工作树当前：278/278 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
+- v0.3.4 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.4
+- v0.3 工作树当前：279/279 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
 - 官方 MCP SDK 互操作 PASS。
 - DSH 真实安装链与 GUI 安装 PASS。
 - 带 Bearer 鉴权的托管服务已上线。
