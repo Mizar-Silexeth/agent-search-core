@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { execFile } from 'node:child_process'
+import { execFile, execFileSync } from 'node:child_process'
 import { mkdtemp, rm, symlink, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -27,7 +27,26 @@ test('CLI help lists search, crawl, eval, and serve', async () => {
   assert.match(capture.stdout, /crawl/)
   assert.match(capture.stdout, /eval/)
   assert.match(capture.stdout, /serve/)
+  assert.match(capture.stdout, /mcp/)
   assert.match(capture.stdout, /--api-token/)
+})
+
+test('CLI mcp command starts the stdio JSON-RPC server', () => {
+  const cli = fileURLToPath(new URL('../dist/src/cli.js', import.meta.url))
+  const input = `${JSON.stringify({
+    jsonrpc: '2.0',
+    id: 1,
+    method: 'initialize',
+    params: {
+      protocolVersion: '2024-11-05',
+      capabilities: {},
+      clientInfo: { name: 'cli-test', version: '1.0.0' },
+    },
+  })}\n`
+  const output = execFileSync(process.execPath, [cli, 'mcp'], { input, encoding: 'utf8' })
+  const response = JSON.parse(output.trim().split('\n')[0])
+  assert.equal(response.id, 1)
+  assert.equal(response.result.protocolVersion, '2024-11-05')
 })
 
 test('CLI bin executes through an npm-style symlink', async () => {

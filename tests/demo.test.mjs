@@ -69,7 +69,7 @@ test('demo health endpoint reports deterministic local mode', async t => {
   assert.equal(response.status, 200)
   assert.equal(body.ok, true)
   assert.equal(body.service, 'agent-search-core-demo')
-  assert.equal(body.version, '0.3.2')
+  assert.equal(body.version, '0.3.3')
   assert.equal(body.mode, 'deterministic-fixture')
   assert.equal(body.liveNetwork, false)
 })

@@ -5,7 +5,7 @@
 ## Preconditions
 
 1. Publish `agent-search-core@0.3.1` to npm.
-2. Verify `npx -y agent-search-core serve` starts the MCP stdio server.
+2. Verify `npx -y agent-search-core mcp` starts the MCP stdio server.
 3. Keep `server.json` version aligned with the npm package version.
 
 ## Validate

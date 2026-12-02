@@ -98,7 +98,7 @@ The default answerer is deterministic and extractive. An optional local OpenAI-c
 ```bash
 npx -y agent-search search "sqlite-vec" --provider github --limit 5
 # Before npm publication, run directly from the tagged GitHub release:
-npx -y github:Mizar-Silexeth/agent-search-core#v0.3.2 search "sqlite-vec" --provider github --limit 5
+npx -y github:Mizar-Silexeth/agent-search-core#v0.3.3 search "sqlite-vec" --provider github --limit 5
 # Homebrew:
 brew tap Mizar-Silexeth/agent-search-core
 brew install agent-search-core
@@ -127,7 +127,9 @@ The stdio MCP server exposes:
 - `crawl_status`
 
 ```bash
-node dist/src/mcp/server.js
+npx -y agent-search-core mcp
+# or from a tagged GitHub release before npm publication:
+npx -y github:Mizar-Silexeth/agent-search-core#v0.3.3 mcp
 ```
 
 It uses newline-delimited JSON-RPC and has no runtime dependencies. A MCP Registry manifest is provided at [`server.json`](server.json).
