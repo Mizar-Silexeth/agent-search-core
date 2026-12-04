@@ -4,3 +4,8 @@ dist/
 *.tar.gz
 .DS_Store
 *.log
+__pycache__/
+*.py[cod]
+*.egg-info/
+sdk/python/dist/
+sdk/python/build/
