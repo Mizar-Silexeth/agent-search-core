@@ -10,7 +10,10 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - v0.3.1 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.1
 - v0.3.2 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.2
 - v0.3.4 已发布：https://github.com/Mizar-Silexeth/agent-search-core/releases/tag/v0.3.4
-- v0.3 工作树当前：279/279 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
+- v0.3 工作树当前：280/280 Node 单测、9/9 Python 单测；build/typecheck PASS；offline eval 8/8；benchmark self-test PASS。
+- 全站 web_search/web_fetch 真实调用复核：SearXNG 重启清除 suspended 状态后，Apple Time Machine `site:` 查询与 MacBook 查询均返回真实来源；`web_fetch https://example.com` 返回 200。
+- Homebrew 公式 audit/style PASS；实际 install 仍被本机 `sandbox-exec` 策略阻断，保持 UNVER。
+- npm 发布清单已写入 `docs/launch/npm-publication.md`；实际发布仍缺登录凭据。
 - 官方 MCP SDK 互操作 PASS。
 - DSH 真实安装链与 GUI 安装 PASS。
 - 带 Bearer 鉴权的托管服务已上线。
