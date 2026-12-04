@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import sys
+import time
 import unittest
 from pathlib import Path
 
@@ -68,6 +69,9 @@ class AgentSearchMCPTests(unittest.TestCase):
     def test_stderr_is_drained_while_request_is_in_flight(self) -> None:
         with client(timeout=2) as mcp:
             self.assertEqual(mcp.call_tool("stderr", timeout=2), {"ok": True})
+            deadline = time.monotonic() + 2
+            while not mcp.stderr_tail() and time.monotonic() < deadline:
+                time.sleep(0.01)
             tail = mcp.stderr_tail()
             self.assertEqual(len(tail), 1)
             self.assertEqual(len(tail[0]), 200_000)
