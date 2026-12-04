@@ -35,6 +35,8 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 | Observability | pass | bench-current-gap | task-33；8/8，已接入 `/api/metrics` |
 | GitHub Pages 落地页 | pass | agent-4 | task-34；Pages built，全部资产 200 |
 | Benchmark Leaderboard | pass | bench-current-gap | task-35；4/4，5 runs 渲染 |
+| Python MCP SDK | pass | bench-agent-search | task-36；9/9，真实 MCP smoke |
+| 版本一致性守卫 | pass | lead | npm/server/demo/MCP/citation/Python 全对齐 |
 
 ## 分发状态
 
@@ -43,7 +45,7 @@ v0.3：对标第一梯队 Agent 搜索/回答项目，迁移高价值能力，�
 - README 已加入 search/answer 截图。
 - GitHub Pages 已启用：https://mizar-silexeth.github.io/agent-search-core/ ，并设为仓库 homepage。
 - Benchmark leaderboard 已生成并提交。
-- GitHub topics、homepage、Discussions 已启用；已创建 announcement、feedback 与 roadmap discussion。
+- GitHub topics、homepage、Discussions 已启用；已创建 announcement、feedback、roadmap 与 v0.3.4 release discussion。
 - CONTRIBUTING、SECURITY、CODE_OF_CONDUCT、issue forms、PR template 已加入。
 - `agent-search` npm bin、MCP Registry manifest、examples、npm publish workflow 已加入。
 - 直接 GitHub `npx` 安装已验证：`npx -y github:Mizar-Silexeth/agent-search-core#v0.3.2 --help`。

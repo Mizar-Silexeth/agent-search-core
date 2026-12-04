@@ -57,3 +57,6 @@
 | 2026-12-02 | Homebrew tap | lead | formula/audit/style/install | PARTIAL | audit/style PASS；install UNVER（sandbox-exec） |
 | 2026-12-02 | v0.3.3 发布 | lead | MCP CLI command/examples | PASS | 279/279；GitHub npx MCP handshake |
 | 2026-12-02 | v0.3.4 发布 | lead | MCP version metadata | PASS | 279/279；serverInfo 0.3.4 |
+| 2026-12-02 | v0.3.4 社区公告 | lead | GitHub Discussions announcement | PASS | discussion #4 |
+| 2026-12-02 | Python SDK | bench-agent-search | task-36 | PASS | 9/9；真实 MCP smoke |
+| 2026-12-02 | 版本一致性守卫 | lead | check:versions + CI | PASS | 六处版本对齐 |

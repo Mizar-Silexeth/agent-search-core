@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-search-mcp"
+version = "0.3.4"
+description = "Zero-dependency synchronous MCP stdio client for agent-search-core"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Agent Search Core contributors" }]
+keywords = ["mcp", "search", "agent", "stdio", "client"]
+dependencies = []
+
+[project.optional-dependencies]
+test = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agent_search_mcp = ["py.typed"]

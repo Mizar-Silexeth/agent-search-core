@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add zero-dependency Python MCP SDK with search/research/fetch/crawl_status wrappers.
+- Add cross-language version consistency guard and CI check.
+- Add PyPI trusted-publishing workflow.
+
 ## v0.3.4
 
 - Align MCP `serverInfo.version` with the package release version.
