@@ -60,3 +60,5 @@
 | 2026-12-02 | v0.3.4 社区公告 | lead | GitHub Discussions announcement | PASS | discussion #4 |
 | 2026-12-02 | Python SDK | bench-agent-search | task-36 | PASS | 9/9；真实 MCP smoke |
 | 2026-12-02 | 版本一致性守卫 | lead | check:versions + CI | PASS | 六处版本对齐 |
+| 2026-12-04 | 全站搜索恢复复核 | lead | SearXNG restart + real web_search/web_fetch | PASS | Apple/MacBook 查询与 fetch 均成功 |
+| 2026-12-04 | Python SDK CI 修复 | lead | stderr drain test race | PASS | 10/10 stress；GitHub CI success |
