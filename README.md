@@ -134,6 +134,24 @@ npx -y github:Mizar-Silexeth/agent-search-core#v0.3.4 mcp
 
 It uses newline-delimited JSON-RPC and has no runtime dependencies. A MCP Registry manifest is provided at [`server.json`](server.json).
 
+## Python
+
+A zero-dependency synchronous MCP client is available in [`sdk/python/`](sdk/python/):
+
+```bash
+python -m pip install ./sdk/python
+```
+
+```python
+from agent_search_mcp import AgentSearchClient
+
+with AgentSearchClient() as client:
+    result = client.search("sqlite-vec", max_results=3, kinds=["github"])
+    print(result)
+```
+
+PyPI publication is prepared but still requires trusted-publisher configuration or credentials.
+
 ## DSH
 
 The standalone Host bundle lives in [`dsh-adapter/`](dsh-adapter/) and registers the core as a DSH web search provider. Install it as a local bundle after reviewing its manifest and patch.
