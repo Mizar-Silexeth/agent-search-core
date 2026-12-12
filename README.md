@@ -96,8 +96,8 @@ The default answerer is deterministic and extractive. An optional local OpenAI-c
 ## CLI
 
 ```bash
-npx -y agent-search search "sqlite-vec" --provider github --limit 5
-# Before npm publication, run directly from the tagged GitHub release:
+# Not published to npm yet: `npx -y agent-search` resolves to an unrelated third-party package.
+# Run it straight from the tagged GitHub release instead:
 npx -y github:Mizar-Silexeth/agent-search-core#v0.3.4 search "sqlite-vec" --provider github --limit 5
 # Homebrew:
 brew tap Mizar-Silexeth/agent-search-core
@@ -127,8 +127,7 @@ The stdio MCP server exposes:
 - `crawl_status`
 
 ```bash
-npx -y agent-search-core mcp
-# or from a tagged GitHub release before npm publication:
+# Same caveat: the bare npm name is not this project. Use the tagged GitHub release:
 npx -y github:Mizar-Silexeth/agent-search-core#v0.3.4 mcp
 ```
 
