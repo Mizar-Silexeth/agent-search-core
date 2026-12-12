@@ -9,7 +9,7 @@ This document records the public-release audit for `agent-search-core`. Version 
 | Repository license present | PASS | `LICENSE` is MIT; `package.json` declares `MIT`. |
 | Runtime dependencies | PASS | Zero runtime dependencies. Development-only dependencies are not part of the runtime package. |
 | Local absolute paths in `README.md` / `docs/**` | PASS | Workstation-specific absolute paths were removed or converted to repository-relative paths. |
-| Repository-wide local paths | PASS | Workstation-specific defaults were parameterized; public scan finds no `/Users/mac` paths. |
+| Repository-wide local paths | PASS | Workstation-specific defaults were parameterized; public scan finds no `/Users/you` paths. |
 | Internal prompt paths | PASS | Prompt acceptance commands now say “Run from the repository root” instead of embedding a workstation path. |
 | Session/call/evidence identifiers | PASS | No identifier values remain in public qrels metadata. Field names may appear in sanitation instructions, but no values are published. |
 | Credentials/private keys | PASS | No real API keys, tokens, passwords, private-key blocks, or bearer credentials were found. Examples use environment variables or empty placeholders. |
