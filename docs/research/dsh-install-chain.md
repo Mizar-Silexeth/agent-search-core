@@ -78,7 +78,7 @@ symlink 验证：
 
 ~~~text
 <isolated-profile>/agent-search-install-20261201/node_modules/@local/agent-search-core-dsh
--> ../../../../../local-workspace/项目源码/agent-search-core/dsh-adapter
+-> ../../../../../<本地工作区>/项目源码/agent-search-core/dsh-adapter
 ~~~
 
 ## 3. dump-config 与 provider 选择
